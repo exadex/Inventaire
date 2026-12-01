@@ -21796,7 +21796,7 @@
       "inventoryItemId": "web-1793027648443",
       "inventoryUnit": "Boite",
       "itemName": "Etiquettes cryo",
-      "requestedQuantity": 2,
+      "requestedQuantity": 1,
       "receivedQuantity": 0,
       "priority": "pas urgent",
       "notes": "",
@@ -21809,7 +21809,12 @@
       "receivedBy": "",
       "receivedAt": "",
       "receivedAtRaw": "",
-      "newItemData": null
+      "newItemData": null,
+      "reference": "53073",
+      "referenceType": "primary",
+      "referenceIndex": null,
+      "modifiedAtRaw": "2026-12-01T10:45:20.170Z",
+      "modifiedBy": "Enora"
     },
     {
       "id": "ord-1793024162332",
@@ -41293,6 +41298,12 @@
     }
   ],
   "history": [
+    {
+      "date": "01/12/2026 11:45",
+      "user": "Enora",
+      "action": "Demande modifiée",
+      "detail": "Enora a modifié la demande pour Etiquettes cryo (quantité : 2 → 1 ; priorité : pas urgent → pas urgent)."
+    },
     {
       "date": "01/12/2026 11:37",
       "user": "Enora",

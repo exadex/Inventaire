@@ -21864,7 +21864,7 @@
     },
     {
       "id": "ord-1793023943237",
-      "status": "requested",
+      "status": "ordered",
       "itemMode": "existing",
       "inventoryItemId": "itm-web-1783931436295-cvk4ll",
       "inventoryUnit": "Boite",
@@ -21876,9 +21876,9 @@
       "requestedBy": "Elina",
       "requestedAt": "26/10/2026 15:12",
       "requestedAtRaw": "2026-10-26T14:12:23.237Z",
-      "orderedBy": "",
-      "orderedAt": "",
-      "orderedAtRaw": "",
+      "orderedBy": "Enora",
+      "orderedAt": "01/12/2026 12:08",
+      "orderedAtRaw": "2026-12-01T11:08:03.070Z",
       "receivedBy": "",
       "receivedAt": "",
       "receivedAtRaw": "",
@@ -22036,7 +22036,7 @@
     },
     {
       "id": "ord-1793018744199",
-      "status": "requested",
+      "status": "ordered",
       "itemMode": "existing",
       "inventoryItemId": "itm-web-1783931436295-xcczxu",
       "inventoryUnit": "unités",
@@ -22048,9 +22048,9 @@
       "requestedBy": "Enora",
       "requestedAt": "26/10/2026 13:45",
       "requestedAtRaw": "2026-10-26T12:45:44.2Z",
-      "orderedBy": "",
-      "orderedAt": "",
-      "orderedAtRaw": "",
+      "orderedBy": "Enora",
+      "orderedAt": "01/12/2026 12:08",
+      "orderedAtRaw": "2026-12-01T11:08:03.070Z",
       "receivedBy": "",
       "receivedAt": "",
       "receivedAtRaw": "",
@@ -41298,6 +41298,18 @@
     }
   ],
   "history": [
+    {
+      "date": "01/12/2026 12:08",
+      "user": "Enora",
+      "action": "Commande effectuée",
+      "detail": "Enora a marqué Billes - Stainless steel beads 5mm comme commandé."
+    },
+    {
+      "date": "01/12/2026 12:08",
+      "user": "Enora",
+      "action": "Commande effectuée",
+      "detail": "Enora a marqué Qiazol comme commandé."
+    },
     {
       "date": "01/12/2026 11:54",
       "user": "Enora",

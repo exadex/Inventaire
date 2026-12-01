@@ -11432,8 +11432,7 @@
       "minStock": 0.5,
       "location": "Réserve",
       "locations": [
-        "Réserve",
-        "Laboratoire → Placards"
+        "Réserve"
       ],
       "tags": [
         "Eppendorf"
@@ -15397,7 +15396,7 @@
       "id": "itm-web-1783931436295-hx14gm",
       "name": "Film plaque qPCR",
       "category": "Biomol",
-      "quantity": 4,
+      "quantity": 5,
       "unit": "plaques",
       "minStock": 0,
       "location": "Laboratoire",
@@ -15452,7 +15451,13 @@
         "precision": 0,
         "closedByLocation": [],
         "closedContainers": [],
-        "openContainers": []
+        "openContainers": [],
+        "unitStates": {
+          "closed": 5,
+          "open": 0,
+          "updatedAt": "2026-12-01T10:37:09.620Z",
+          "updatedBy": "enora"
+        }
       },
       "aliquotTracking": {
         "version": 1,
@@ -41295,6 +41300,21 @@
   ],
   "history": [
     {
+      "id": "history-operation-mx4kbna5-1195922983-2744284341",
+      "operationId": "operation-mx4kbna5-1195922983-2744284341",
+      "date": "01/12/2026 11:37",
+      "action": "Comptage / Ajustement",
+      "detail": "Enora · Film plaque qPCR · Stock précédent : 4 plaques · Stock compté : 5 plaques · Écart : +1 plaques · Note : maj",
+      "user": "Enora",
+      "itemId": "itm-web-1783931436295-hx14gm",
+      "type": "recounted",
+      "previousQuantity": 4,
+      "countedQuantity": 5,
+      "difference": 1,
+      "unit": "plaques",
+      "note": "maj"
+    },
+    {
       "id": "history-operation-mx4ka687-3378583117-3146505303",
       "operationId": "operation-mx4ka687-3378583117-3146505303",
       "date": "01/12/2026 11:36",
@@ -57595,6 +57615,52 @@
       "toLocation": "Laboratoire → Placards",
       "comment": "maj",
       "correctionReason": ""
+    },
+    {
+      "id": "movement-mx4kbotw-975142050-3653759298",
+      "operationId": "operation-mx4kbna5-1195922983-2744284341",
+      "itemId": "itm-web-1783931436295-hx14gm",
+      "timestamp": "2026-12-01T10:37:09.620Z",
+      "userId": "enora",
+      "userName": "Enora",
+      "userEmoji": "🧪",
+      "userInitials": "",
+      "type": "recounted",
+      "entityType": "item",
+      "entityId": "",
+      "containerId": "",
+      "containerLabel": "",
+      "containerStatusBefore": "",
+      "containerStatusAfter": "",
+      "beforeQuantity": 4,
+      "afterQuantity": 5,
+      "beforeCapacity": null,
+      "afterCapacity": null,
+      "unitBefore": "",
+      "unitAfter": "",
+      "unitStatesBefore": null,
+      "unitStatesAfter": {
+        "closed": 5,
+        "open": 0,
+        "updatedAt": "2026-12-01T10:37:09.620Z",
+        "updatedBy": "enora"
+      },
+      "automatic": false,
+      "automaticOpen": false,
+      "automaticFinish": false,
+      "containerTransitions": [],
+      "preparationId": "",
+      "before": 4,
+      "after": 5,
+      "quantity": 5,
+      "difference": 1,
+      "unit": "plaques",
+      "sourceEquivalentConsumed": 0,
+      "sourceUnit": "",
+      "fromLocation": "",
+      "toLocation": "",
+      "comment": "maj",
+      "correctionReason": ""
     }
   ],
   "sourcingPatients": [],
@@ -58330,6 +58396,12 @@
       "itemId": "itm-web-1783931436295-wncvj7",
       "at": "2026-12-01T10:36:00.832Z",
       "type": "containers_recounted"
+    },
+    {
+      "operationId": "operation-mx4kbna5-1195922983-2744284341",
+      "itemId": "itm-web-1783931436295-hx14gm",
+      "at": "2026-12-01T10:37:09.620Z",
+      "type": "recounted"
     }
   ],
   "agentOperations": [
@@ -58418,5 +58490,5 @@
     "iv": "frNcX9CjeDYhX8Cw",
     "verifier": "GJAbEL/M9X7H9mcx+LWX4TDXKpSk+/UIUfa4m95aTN6iwpXZHu2F2863qskIAuDayj7Yiu1NziGcog=="
   },
-  "updatedAt": "2026-12-01T10:36:00.832Z"
+  "updatedAt": "2026-12-01T10:37:09.620Z"
 }

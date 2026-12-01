@@ -136,7 +136,7 @@
       "id": "web-1796119727935",
       "name": "Falcon 50",
       "category": "Culture Cell",
-      "quantity": 3.583333,
+      "quantity": 4.583333,
       "unit": "carton",
       "minStock": 1,
       "hasMinimumStock": true,
@@ -208,7 +208,7 @@
         "closedByLocation": [
           {
             "location": "Réserve",
-            "quantity": 2
+            "quantity": 3
           },
           {
             "location": "Culture L1 → Salle culture L1",
@@ -260,6 +260,28 @@
             "roomId": "room-reserve",
             "locationId": "",
             "sublocationId": ""
+          },
+          {
+            "id": "closed-container-mx4jeqwt-326730414-871323509",
+            "label": "carton fermé",
+            "location": "Réserve",
+            "roomId": "room-reserve",
+            "locationId": "",
+            "sublocationId": "",
+            "remaining": 300,
+            "capacity": 300,
+            "unitKey": "sachet",
+            "status": "closed",
+            "createdAt": "2026-12-01T10:11:32.669Z",
+            "createdBy": {
+              "userId": "enora",
+              "userName": "Enora",
+              "userEmoji": "🧪",
+              "userInitials": ""
+            },
+            "updatedAt": "2026-12-01T10:11:32.669Z",
+            "updatedBy": "enora",
+            "version": 1
           }
         ],
         "openContainers": [
@@ -41054,6 +41076,21 @@
   ],
   "history": [
     {
+      "id": "history-operation-mx4jepum-2435482371-2116334167",
+      "operationId": "operation-mx4jepum-2435482371-2116334167",
+      "date": "01/12/2026 11:11",
+      "action": "Comptage / Ajustement",
+      "detail": "Enora · Falcon 50 · Stock précédent : 3,583 cartons · Stock compté : 4,583 cartons · Écart : +1 cartons · Note : maj",
+      "user": "Enora",
+      "itemId": "web-1796119727935",
+      "type": "recounted",
+      "previousQuantity": 3.583333,
+      "countedQuantity": 4.583333,
+      "difference": 1,
+      "unit": "cartons",
+      "note": "maj"
+    },
+    {
       "id": "history-operation-mx4jcw4m-1965540366-2730407904",
       "operationId": "operation-mx4jcw4m-1965540366-2730407904",
       "date": "01/12/2026 11:10",
@@ -55254,6 +55291,68 @@
       "toLocation": "Réserve",
       "comment": "maj",
       "correctionReason": ""
+    },
+    {
+      "id": "movement-mx4jeqwt-3330986354-3943383119",
+      "operationId": "operation-mx4jepum-2435482371-2116334167-closed-container-mx4jeqwt-326730414-871323509",
+      "itemId": "web-1796119727935",
+      "timestamp": "2026-12-01T10:11:32.669Z",
+      "userId": "enora",
+      "userName": "Enora",
+      "userEmoji": "🧪",
+      "userInitials": "",
+      "type": "received",
+      "entityType": "container",
+      "entityId": "closed-container-mx4jeqwt-326730414-871323509",
+      "containerId": "closed-container-mx4jeqwt-326730414-871323509",
+      "containerLabel": "carton fermé",
+      "containerStatusBefore": "",
+      "containerStatusAfter": "closed",
+      "beforeQuantity": 0,
+      "afterQuantity": 12,
+      "beforeCapacity": 0,
+      "afterCapacity": 12,
+      "unitBefore": "",
+      "unitAfter": "sachets",
+      "unitStatesBefore": null,
+      "unitStatesAfter": null,
+      "automatic": false,
+      "automaticOpen": false,
+      "automaticFinish": false,
+      "containerTransitions": [],
+      "preparationId": "",
+      "before": null,
+      "after": {
+        "id": "closed-container-mx4jeqwt-326730414-871323509",
+        "label": "carton fermé",
+        "location": "Réserve",
+        "roomId": "room-reserve",
+        "locationId": "",
+        "sublocationId": "",
+        "remaining": 300,
+        "capacity": 300,
+        "unitKey": "sachet",
+        "status": "closed",
+        "createdAt": "2026-12-01T10:11:32.669Z",
+        "createdBy": {
+          "userId": "enora",
+          "userName": "Enora",
+          "userEmoji": "🧪",
+          "userInitials": ""
+        },
+        "updatedAt": "2026-12-01T10:11:32.669Z",
+        "updatedBy": "enora",
+        "version": 1
+      },
+      "quantity": 12,
+      "difference": 12,
+      "unit": "sachets",
+      "sourceEquivalentConsumed": 0,
+      "sourceUnit": "",
+      "fromLocation": "",
+      "toLocation": "Réserve",
+      "comment": "maj",
+      "correctionReason": ""
     }
   ],
   "sourcingPatients": [],
@@ -55899,6 +55998,12 @@
       "itemId": "web-1796119727935",
       "at": "2026-12-01T10:10:09.645Z",
       "type": "containers_recounted"
+    },
+    {
+      "operationId": "operation-mx4jepum-2435482371-2116334167",
+      "itemId": "web-1796119727935",
+      "at": "2026-12-01T10:11:32.669Z",
+      "type": "containers_recounted"
     }
   ],
   "agentOperations": [
@@ -55987,5 +56092,5 @@
     "iv": "frNcX9CjeDYhX8Cw",
     "verifier": "GJAbEL/M9X7H9mcx+LWX4TDXKpSk+/UIUfa4m95aTN6iwpXZHu2F2863qskIAuDayj7Yiu1NziGcog=="
   },
-  "updatedAt": "2026-12-01T10:10:09.645Z"
+  "updatedAt": "2026-12-01T10:11:32.669Z"
 }

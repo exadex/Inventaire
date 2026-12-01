@@ -2037,7 +2037,9 @@
         "Réserve"
       ],
       "location": "Réserve",
-      "tags": [],
+      "tags": [
+        "eppendorf"
+      ],
       "notes": "",
       "references": {
         "primary": {
@@ -2088,7 +2090,47 @@
             "updatedBy": "Elina"
           }
         ],
-        "closedContainers": null,
+        "closedContainers": [
+          {
+            "id": "closed-web-1791811100561-reserve-1",
+            "label": "carton fermé nº1",
+            "location": "Réserve",
+            "remaining": 5,
+            "capacity": 5,
+            "unitKey": "sachet",
+            "status": "closed",
+            "createdAt": "2026-10-12T13:18:20.564Z",
+            "updatedAt": "2026-10-12T13:18:20.564Z",
+            "updatedBy": "Elina",
+            "version": 1
+          },
+          {
+            "id": "closed-web-1791811100561-reserve-2",
+            "label": "carton fermé nº2",
+            "location": "Réserve",
+            "remaining": 5,
+            "capacity": 5,
+            "unitKey": "sachet",
+            "status": "closed",
+            "createdAt": "2026-10-12T13:18:20.564Z",
+            "updatedAt": "2026-10-12T13:18:20.564Z",
+            "updatedBy": "Elina",
+            "version": 1
+          },
+          {
+            "id": "closed-web-1791811100561-reserve-3",
+            "label": "carton fermé nº3",
+            "location": "Réserve",
+            "remaining": 5,
+            "capacity": 5,
+            "unitKey": "sachet",
+            "status": "closed",
+            "createdAt": "2026-10-12T13:18:20.564Z",
+            "updatedAt": "2026-10-12T13:18:20.564Z",
+            "updatedBy": "Elina",
+            "version": 1
+          }
+        ],
         "openContainers": []
       },
       "aliquotTracking": {
@@ -2096,7 +2138,8 @@
         "enabled": false,
         "preparations": []
       },
-      "source": "web"
+      "source": "web",
+      "hasMinimumStock": true
     },
     {
       "id": "web-1791810854422",
@@ -10179,8 +10222,7 @@
       "minStock": 0.5,
       "location": "Réserve",
       "locations": [
-        "Réserve",
-        "Culture L1 → Salle culture L1"
+        "Réserve"
       ],
       "tags": [
         "Pipette"
@@ -41220,6 +41262,12 @@
   ],
   "history": [
     {
+      "date": "01/12/2026 11:26",
+      "user": "Enora",
+      "action": "Item modifié",
+      "detail": "Enora a modifié Microtubes 0.5mL."
+    },
+    {
       "id": "history-operation-mx4jww94-1466185599-1614913943",
       "operationId": "operation-mx4jww94-1466185599-1614913943",
       "date": "01/12/2026 11:25",
@@ -57220,5 +57268,5 @@
     "iv": "frNcX9CjeDYhX8Cw",
     "verifier": "GJAbEL/M9X7H9mcx+LWX4TDXKpSk+/UIUfa4m95aTN6iwpXZHu2F2863qskIAuDayj7Yiu1NziGcog=="
   },
-  "updatedAt": "2026-12-01T10:25:41.051Z"
+  "updatedAt": "2026-12-01T10:26:44.450Z"
 }

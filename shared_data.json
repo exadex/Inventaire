@@ -21978,7 +21978,7 @@
     },
     {
       "id": "ord-1793017849132",
-      "status": "ordered",
+      "status": "requested",
       "itemMode": "existing",
       "inventoryItemId": "itm-web-1783931436295-cwj79e",
       "inventoryUnit": "cartons",
@@ -21990,9 +21990,9 @@
       "requestedBy": "Enora",
       "requestedAt": "26/10/2026 13:30",
       "requestedAtRaw": "2026-10-26T12:30:49.133Z",
-      "orderedBy": "Enora",
-      "orderedAt": "12/11/2026 16:32",
-      "orderedAtRaw": "2026-11-12T15:32:01.56Z",
+      "orderedBy": "",
+      "orderedAt": "",
+      "orderedAtRaw": "",
       "receivedBy": "",
       "receivedAt": "",
       "receivedAtRaw": "",
@@ -41074,6 +41074,12 @@
     }
   ],
   "history": [
+    {
+      "date": "01/12/2026 11:13",
+      "user": "Enora",
+      "action": "Commande rouverte",
+      "detail": "Enora a renvoyé Falcon 50 vers \"À demander\"."
+    },
     {
       "date": "01/12/2026 11:13",
       "user": "Enora",

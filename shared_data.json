@@ -15397,7 +15397,7 @@
       "name": "Film plaque qPCR",
       "category": "Biomol",
       "quantity": 5,
-      "unit": "film",
+      "unit": "boite",
       "minStock": 0,
       "location": "Laboratoire",
       "locations": [
@@ -15438,15 +15438,15 @@
         "packagingLevels": [
           {
             "id": "level-1",
-            "key": "custom-film",
-            "singular": "film",
-            "plural": "films",
+            "key": "boite",
+            "singular": "boîte",
+            "plural": "boîtes",
             "kind": "discrete",
             "contains": 1
           }
         ],
-        "trackingUnitKey": "plaque",
-        "trackingUnit": "plaques",
+        "trackingUnitKey": "custom-film",
+        "trackingUnit": "films",
         "quantityStep": 1,
         "precision": 0,
         "closedByLocation": [],
@@ -41300,6 +41300,12 @@
       "detail": "Enora a modifié Film plaque qPCR."
     },
     {
+      "date": "01/12/2026 11:37",
+      "user": "Enora",
+      "action": "Item modifié",
+      "detail": "Enora a modifié Film plaque qPCR."
+    },
+    {
       "id": "history-operation-mx4kbna5-1195922983-2744284341",
       "operationId": "operation-mx4kbna5-1195922983-2744284341",
       "date": "01/12/2026 11:37",
@@ -58490,5 +58496,5 @@
     "iv": "frNcX9CjeDYhX8Cw",
     "verifier": "GJAbEL/M9X7H9mcx+LWX4TDXKpSk+/UIUfa4m95aTN6iwpXZHu2F2863qskIAuDayj7Yiu1NziGcog=="
   },
-  "updatedAt": "2026-12-01T10:37:23.650Z"
+  "updatedAt": "2026-12-01T10:37:37.546Z"
 }

@@ -11763,31 +11763,70 @@
       ],
       "stockTracking": {
         "version": 1,
-        "mode": "simple",
+        "mode": "containers",
         "traceabilityMode": "detailed",
         "packagingLevels": [
           {
             "id": "level-1",
             "key": "unite",
-            "singular": "unités",
+            "singular": "unité",
             "plural": "unités",
             "kind": "discrete",
             "contains": 1
+          },
+          {
+            "id": "level-2",
+            "key": "bouteille",
+            "singular": "bouteille",
+            "plural": "bouteilles",
+            "kind": "discrete",
+            "contains": 250
           }
         ],
-        "trackingUnitKey": "unite",
-        "trackingUnit": "unités",
+        "trackingUnitKey": "bouteille",
+        "trackingUnit": "bouteilles",
         "quantityStep": 1,
         "precision": 0,
-        "closedByLocation": [],
-        "closedContainers": [],
-        "openContainers": []
+        "closedByLocation": [
+          {
+            "location": "Culture L1",
+            "quantity": 2,
+            "updatedAt": "2026-12-01T10:15:49.298Z",
+            "updatedBy": "enora"
+          }
+        ],
+        "closedContainers": null,
+        "openContainers": [
+          {
+            "id": "container-mx4jk8xe-2064514968-2990159721",
+            "label": "unité ouvert nº1",
+            "location": "Culture L1",
+            "remaining": 125,
+            "capacity": 250,
+            "status": "open",
+            "openedAt": "2026-12-01T10:15:49.298Z",
+            "openedBy": {
+              "userId": "enora",
+              "userName": "Enora",
+              "userEmoji": "🧪",
+              "userInitials": ""
+            },
+            "updatedAt": "2026-12-01T10:15:49.298Z",
+            "updatedBy": "enora",
+            "version": 1
+          }
+        ]
       },
       "aliquotTracking": {
         "version": 1,
         "enabled": false,
         "preparations": []
-      }
+      },
+      "hasMinimumStock": true,
+      "usageProfile": "routine",
+      "supplierContactId": "contact-1785239153980-6o71tv",
+      "createdAtRaw": "2026-12-01T10:15:49.307Z",
+      "createdAt": "01/12/2026 11:15"
     },
     {
       "id": "itm-web-1783931436295-zbiref",
@@ -41137,6 +41176,12 @@
   ],
   "history": [
     {
+      "date": "01/12/2026 11:15",
+      "user": "Enora",
+      "action": "Item modifié",
+      "detail": "Enora a modifié contenant 120ml (bouteilles bouchon jaune)."
+    },
+    {
       "date": "01/12/2026 11:13",
       "action": "Réception de commande",
       "detail": "Réception de commande : stock 1.8 → 2.8 (+1) · Commande ord-1793017784404",
@@ -55542,6 +55587,48 @@
       "correctionReason": "",
       "orderId": "ord-1793017784404",
       "orderReference": "ord-1793017784404"
+    },
+    {
+      "id": "movement-mx4jk8xo-665069854-824723521",
+      "operationId": "migration-mx4jk8xo-2063706460-1055137277",
+      "itemId": "itm-web-1783931436295-n1d52k",
+      "timestamp": "2026-12-01T10:15:49.308Z",
+      "userId": "enora",
+      "userName": "Enora",
+      "userEmoji": "🧪",
+      "userInitials": "",
+      "type": "configuration_changed",
+      "entityType": "item",
+      "entityId": "itm-web-1783931436295-n1d52k",
+      "before": {
+        "mode": "simple",
+        "quantity": 2.5
+      },
+      "after": {
+        "mode": "containers",
+        "equivalentQuantity": 2.5,
+        "closedByLocation": [
+          {
+            "location": "Culture L1",
+            "quantity": 2,
+            "updatedAt": "2026-12-01T10:15:49.298Z",
+            "updatedBy": "enora"
+          }
+        ],
+        "openContainers": [
+          {
+            "id": "container-mx4jk8xe-2064514968-2990159721",
+            "location": "Culture L1",
+            "remaining": 125
+          }
+        ]
+      },
+      "quantity": 0,
+      "unit": "unités",
+      "fromLocation": "",
+      "toLocation": "",
+      "comment": "Migration validée du suivi simple vers le suivi par contenants.",
+      "correctionReason": ""
     }
   ],
   "sourcingPatients": [],
@@ -56281,5 +56368,5 @@
     "iv": "frNcX9CjeDYhX8Cw",
     "verifier": "GJAbEL/M9X7H9mcx+LWX4TDXKpSk+/UIUfa4m95aTN6iwpXZHu2F2863qskIAuDayj7Yiu1NziGcog=="
   },
-  "updatedAt": "2026-12-01T10:13:56.829Z"
+  "updatedAt": "2026-12-01T10:15:49.317Z"
 }

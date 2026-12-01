@@ -2158,7 +2158,8 @@
         }
       ],
       "locations": [
-        "Réserve"
+        "Réserve",
+        "Culture L1 → Salle culture L1"
       ],
       "location": "Réserve",
       "tags": [],
@@ -2284,9 +2285,9 @@
           {
             "id": "closed-container-mv59xyh2-2062448911-3953396407",
             "label": "carton ouvert",
-            "location": "Réserve",
-            "roomId": "room-reserve",
-            "locationId": "",
+            "location": "Culture L1 → Salle culture L1",
+            "roomId": "room-culture-l1",
+            "locationId": "location-393c2f65-430c-41a3-b9be-8fdfaf9b9eef",
             "sublocationId": "",
             "remaining": 4,
             "capacity": 4,
@@ -2299,9 +2300,9 @@
               "userEmoji": "🔬",
               "userInitials": ""
             },
-            "updatedAt": "2026-10-12T13:14:54.278Z",
-            "updatedBy": "elina",
-            "version": 1,
+            "updatedAt": "2026-12-01T10:28:27.665Z",
+            "updatedBy": "enora",
+            "version": 2,
             "openedAt": "2026-10-12T13:14:54.278Z",
             "openedBy": {
               "userId": "elina",
@@ -9949,8 +9950,7 @@
       "minStock": 0.5,
       "location": "Réserve",
       "locations": [
-        "Réserve",
-        "Laboratoire → Placards"
+        "Réserve"
       ],
       "tags": [
         "Pasterette"
@@ -41265,6 +41265,21 @@
   ],
   "history": [
     {
+      "id": "history-operation-mx4k0gzr-2729419173-1288850335",
+      "operationId": "operation-mx4k0gzr-2729419173-1288850335",
+      "date": "01/12/2026 11:28",
+      "action": "Comptage / Ajustement",
+      "detail": "Enora · cônes 10uL filtrés · Stock précédent : 5,5 cartons · Stock compté : 5,5 cartons · Écart : 0 cartons · Note : maj",
+      "user": "Enora",
+      "itemId": "web-1791810854422",
+      "type": "recounted",
+      "previousQuantity": 5.5,
+      "countedQuantity": 5.5,
+      "difference": 0,
+      "unit": "cartons",
+      "note": "maj"
+    },
+    {
       "id": "history-operation-mx4jzv0v-340246331-3235742165",
       "operationId": "operation-mx4jzv0v-340246331-3235742165",
       "date": "01/12/2026 11:27",
@@ -56698,6 +56713,103 @@
       "toLocation": "Laboratoire → Placards",
       "comment": "maj",
       "correctionReason": ""
+    },
+    {
+      "id": "movement-mx4k0i35-3508912536-2345797461",
+      "operationId": "operation-mx4k0gzr-2729419173-1288850335-closed-container-mv59xyh2-2062448911-3953396407",
+      "itemId": "web-1791810854422",
+      "timestamp": "2026-12-01T10:28:27.665Z",
+      "userId": "enora",
+      "userName": "Enora",
+      "userEmoji": "🧪",
+      "userInitials": "",
+      "type": "recounted",
+      "entityType": "container",
+      "entityId": "closed-container-mv59xyh2-2062448911-3953396407",
+      "containerId": "closed-container-mv59xyh2-2062448911-3953396407",
+      "containerLabel": "carton ouvert",
+      "containerStatusBefore": "open",
+      "containerStatusAfter": "open",
+      "beforeQuantity": 4,
+      "afterQuantity": 4,
+      "beforeCapacity": 4,
+      "afterCapacity": 4,
+      "unitBefore": "boîtes",
+      "unitAfter": "boîtes",
+      "unitStatesBefore": null,
+      "unitStatesAfter": null,
+      "automatic": false,
+      "automaticOpen": false,
+      "automaticFinish": false,
+      "containerTransitions": [],
+      "preparationId": "",
+      "before": {
+        "id": "closed-container-mv59xyh2-2062448911-3953396407",
+        "label": "carton ouvert",
+        "location": "Réserve",
+        "roomId": "room-reserve",
+        "locationId": "",
+        "sublocationId": "",
+        "remaining": 4,
+        "capacity": 4,
+        "unitKey": "boite",
+        "status": "open",
+        "createdAt": "2026-10-12T13:14:54.278Z",
+        "createdBy": {
+          "userId": "elina",
+          "userName": "Elina",
+          "userEmoji": "🔬",
+          "userInitials": ""
+        },
+        "updatedAt": "2026-10-12T13:14:54.278Z",
+        "updatedBy": "elina",
+        "version": 1,
+        "openedAt": "2026-10-12T13:14:54.278Z",
+        "openedBy": {
+          "userId": "elina",
+          "userName": "Elina",
+          "userEmoji": "🔬",
+          "userInitials": ""
+        }
+      },
+      "after": {
+        "id": "closed-container-mv59xyh2-2062448911-3953396407",
+        "label": "carton ouvert",
+        "location": "Culture L1 → Salle culture L1",
+        "roomId": "room-culture-l1",
+        "locationId": "location-393c2f65-430c-41a3-b9be-8fdfaf9b9eef",
+        "sublocationId": "",
+        "remaining": 4,
+        "capacity": 4,
+        "unitKey": "boite",
+        "status": "open",
+        "createdAt": "2026-10-12T13:14:54.278Z",
+        "createdBy": {
+          "userId": "elina",
+          "userName": "Elina",
+          "userEmoji": "🔬",
+          "userInitials": ""
+        },
+        "updatedAt": "2026-12-01T10:28:27.665Z",
+        "updatedBy": "enora",
+        "version": 2,
+        "openedAt": "2026-10-12T13:14:54.278Z",
+        "openedBy": {
+          "userId": "elina",
+          "userName": "Elina",
+          "userEmoji": "🔬",
+          "userInitials": ""
+        }
+      },
+      "quantity": 4,
+      "difference": 0,
+      "unit": "boîtes",
+      "sourceEquivalentConsumed": 0,
+      "sourceUnit": "",
+      "fromLocation": "Réserve",
+      "toLocation": "Culture L1 → Salle culture L1",
+      "comment": "maj",
+      "correctionReason": ""
     }
   ],
   "sourcingPatients": [],
@@ -57397,6 +57509,12 @@
       "itemId": "itm-web-1783931436295-ytshf4",
       "at": "2026-12-01T10:27:59.135Z",
       "type": "containers_recounted"
+    },
+    {
+      "operationId": "operation-mx4k0gzr-2729419173-1288850335",
+      "itemId": "web-1791810854422",
+      "at": "2026-12-01T10:28:27.665Z",
+      "type": "containers_recounted"
     }
   ],
   "agentOperations": [
@@ -57485,5 +57603,5 @@
     "iv": "frNcX9CjeDYhX8Cw",
     "verifier": "GJAbEL/M9X7H9mcx+LWX4TDXKpSk+/UIUfa4m95aTN6iwpXZHu2F2863qskIAuDayj7Yiu1NziGcog=="
   },
-  "updatedAt": "2026-12-01T10:27:59.135Z"
+  "updatedAt": "2026-12-01T10:28:27.665Z"
 }

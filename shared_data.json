@@ -12162,7 +12162,8 @@
       "minStock": 1,
       "location": "Réserve",
       "locations": [
-        "Réserve"
+        "Réserve",
+        "Laboratoire → Placards"
       ],
       "tags": [
         "Falcon 15"
@@ -12224,23 +12225,10 @@
         "closedByLocation": [
           {
             "location": "Réserve",
-            "quantity": 5
+            "quantity": 4
           }
         ],
         "closedContainers": [
-          {
-            "id": "closed-itm-web-1783931436295-hsn9dp-reserve-1",
-            "label": "carton fermé nº1",
-            "location": "Réserve",
-            "remaining": 10,
-            "capacity": 10,
-            "unitKey": "sachet",
-            "status": "closed",
-            "createdAt": "2026-10-13T09:44:38.997Z",
-            "updatedAt": "2026-10-13T09:44:38.997Z",
-            "updatedBy": "elina",
-            "version": 1
-          },
           {
             "id": "closed-container-mwxgusw3-442095791-3232049525",
             "label": "carton fermé nº2",
@@ -12294,7 +12282,31 @@
             "version": 1
           }
         ],
-        "openContainers": []
+        "openContainers": [
+          {
+            "id": "closed-itm-web-1783931436295-hsn9dp-reserve-1",
+            "label": "carton fermé nº1",
+            "location": "Laboratoire → Placards",
+            "remaining": 10,
+            "capacity": 10,
+            "unitKey": "sachet",
+            "status": "open",
+            "createdAt": "2026-10-13T09:44:38.997Z",
+            "updatedAt": "2026-12-01T10:31:19.420Z",
+            "updatedBy": "enora",
+            "version": 2,
+            "roomId": "room-laboratoire",
+            "locationId": "location-122ecaf5-d904-4ca4-b655-40a8ffc70952",
+            "sublocationId": "",
+            "openedAt": "2026-12-01T10:31:19.420Z",
+            "openedBy": {
+              "userId": "enora",
+              "userName": "Enora",
+              "userEmoji": "🧪",
+              "userInitials": ""
+            }
+          }
+        ]
       },
       "aliquotTracking": {
         "version": 1,
@@ -12492,8 +12504,7 @@
       "minStock": 0,
       "location": "Réserve",
       "locations": [
-        "Réserve",
-        "Laboratoire → Placards"
+        "Réserve"
       ],
       "tags": [
         "Pointes"
@@ -41265,6 +41276,21 @@
   ],
   "history": [
     {
+      "id": "history-operation-mx4k4450-1714844986-2256987685",
+      "operationId": "operation-mx4k4450-1714844986-2256987685",
+      "date": "01/12/2026 11:31",
+      "action": "Comptage / Ajustement",
+      "detail": "Enora · Falcon 15 · Stock précédent : 5 cartons · Stock compté : 5 cartons · Écart : 0 cartons · Note : maj",
+      "user": "Enora",
+      "itemId": "itm-web-1783931436295-hsn9dp",
+      "type": "recounted",
+      "previousQuantity": 5,
+      "countedQuantity": 5,
+      "difference": 0,
+      "unit": "cartons",
+      "note": "maj"
+    },
+    {
       "id": "history-operation-mx4k38vh-2784994482-4067233116",
       "operationId": "operation-mx4k38vh-2784994482-4067233116",
       "date": "01/12/2026 11:30",
@@ -56981,6 +57007,81 @@
       "toLocation": "Réserve",
       "comment": "maj",
       "correctionReason": ""
+    },
+    {
+      "id": "movement-mx4k46m4-501901725-1367464445",
+      "operationId": "operation-mx4k4450-1714844986-2256987685-closed-itm-web-1783931436295-hsn9dp-reserve-1",
+      "itemId": "itm-web-1783931436295-hsn9dp",
+      "timestamp": "2026-12-01T10:31:19.420Z",
+      "userId": "enora",
+      "userName": "Enora",
+      "userEmoji": "🧪",
+      "userInitials": "",
+      "type": "recounted",
+      "entityType": "container",
+      "entityId": "closed-itm-web-1783931436295-hsn9dp-reserve-1",
+      "containerId": "closed-itm-web-1783931436295-hsn9dp-reserve-1",
+      "containerLabel": "carton fermé nº1",
+      "containerStatusBefore": "closed",
+      "containerStatusAfter": "open",
+      "beforeQuantity": 10,
+      "afterQuantity": 10,
+      "beforeCapacity": 10,
+      "afterCapacity": 10,
+      "unitBefore": "sachets",
+      "unitAfter": "sachets",
+      "unitStatesBefore": null,
+      "unitStatesAfter": null,
+      "automatic": false,
+      "automaticOpen": false,
+      "automaticFinish": false,
+      "containerTransitions": [],
+      "preparationId": "",
+      "before": {
+        "id": "closed-itm-web-1783931436295-hsn9dp-reserve-1",
+        "label": "carton fermé nº1",
+        "location": "Réserve",
+        "remaining": 10,
+        "capacity": 10,
+        "unitKey": "sachet",
+        "status": "closed",
+        "createdAt": "2026-10-13T09:44:38.997Z",
+        "updatedAt": "2026-10-13T09:44:38.997Z",
+        "updatedBy": "elina",
+        "version": 1
+      },
+      "after": {
+        "id": "closed-itm-web-1783931436295-hsn9dp-reserve-1",
+        "label": "carton fermé nº1",
+        "location": "Laboratoire → Placards",
+        "remaining": 10,
+        "capacity": 10,
+        "unitKey": "sachet",
+        "status": "open",
+        "createdAt": "2026-10-13T09:44:38.997Z",
+        "updatedAt": "2026-12-01T10:31:19.420Z",
+        "updatedBy": "enora",
+        "version": 2,
+        "roomId": "room-laboratoire",
+        "locationId": "location-122ecaf5-d904-4ca4-b655-40a8ffc70952",
+        "sublocationId": "",
+        "openedAt": "2026-12-01T10:31:19.420Z",
+        "openedBy": {
+          "userId": "enora",
+          "userName": "Enora",
+          "userEmoji": "🧪",
+          "userInitials": ""
+        }
+      },
+      "quantity": 10,
+      "difference": 0,
+      "unit": "sachets",
+      "sourceEquivalentConsumed": 0,
+      "sourceUnit": "",
+      "fromLocation": "Réserve",
+      "toLocation": "Laboratoire → Placards",
+      "comment": "maj",
+      "correctionReason": ""
     }
   ],
   "sourcingPatients": [],
@@ -57692,6 +57793,12 @@
       "itemId": "itm-web-1783931436295-kwjv0i",
       "at": "2026-12-01T10:30:37.820Z",
       "type": "containers_recounted"
+    },
+    {
+      "operationId": "operation-mx4k4450-1714844986-2256987685",
+      "itemId": "itm-web-1783931436295-hsn9dp",
+      "at": "2026-12-01T10:31:19.420Z",
+      "type": "containers_recounted"
     }
   ],
   "agentOperations": [
@@ -57780,5 +57887,5 @@
     "iv": "frNcX9CjeDYhX8Cw",
     "verifier": "GJAbEL/M9X7H9mcx+LWX4TDXKpSk+/UIUfa4m95aTN6iwpXZHu2F2863qskIAuDayj7Yiu1NziGcog=="
   },
-  "updatedAt": "2026-12-01T10:30:37.820Z"
+  "updatedAt": "2026-12-01T10:31:19.420Z"
 }

@@ -10179,7 +10179,8 @@
       "minStock": 0.5,
       "location": "Réserve",
       "locations": [
-        "Réserve"
+        "Réserve",
+        "Culture L1 → Salle culture L1"
       ],
       "tags": [
         "Pipette"
@@ -10238,23 +10239,14 @@
         "closedByLocation": [
           {
             "location": "Réserve",
-            "quantity": 2
+            "quantity": 1
+          },
+          {
+            "location": "Culture L1 → Salle culture L1",
+            "quantity": 1
           }
         ],
         "closedContainers": [
-          {
-            "id": "closed-itm-web-1783931436295-7pfrox-reserve-2",
-            "label": "carton fermé nº2",
-            "location": "Réserve",
-            "remaining": 500,
-            "capacity": 500,
-            "unitKey": "sachet",
-            "status": "closed",
-            "createdAt": "2026-07-17T14:41:40.818Z",
-            "updatedAt": "2026-07-17T14:41:40.818Z",
-            "updatedBy": "Caroline",
-            "version": 1
-          },
           {
             "id": "closed-container-mx4jhu58-2524190081-2792559976",
             "label": "carton fermé nº2",
@@ -10267,6 +10259,22 @@
             "updatedAt": "2026-12-01T10:13:56.828Z",
             "updatedBy": "enora",
             "version": 1
+          },
+          {
+            "id": "closed-itm-web-1783931436295-7pfrox-reserve-2",
+            "label": "carton fermé nº2",
+            "location": "Culture L1 → Salle culture L1",
+            "remaining": 500,
+            "capacity": 500,
+            "unitKey": "sachet",
+            "status": "closed",
+            "createdAt": "2026-07-17T14:41:40.818Z",
+            "updatedAt": "2026-12-01T10:25:41.051Z",
+            "updatedBy": "enora",
+            "version": 2,
+            "roomId": "room-culture-l1",
+            "locationId": "location-393c2f65-430c-41a3-b9be-8fdfaf9b9eef",
+            "sublocationId": ""
           }
         ],
         "openContainers": [
@@ -10343,8 +10351,7 @@
       "minStock": 1,
       "location": "Réserve",
       "locations": [
-        "Réserve",
-        "Laboratoire → Placards"
+        "Réserve"
       ],
       "tags": [
         "Pipette"
@@ -41213,6 +41220,21 @@
   ],
   "history": [
     {
+      "id": "history-operation-mx4jww94-1466185599-1614913943",
+      "operationId": "operation-mx4jww94-1466185599-1614913943",
+      "date": "01/12/2026 11:25",
+      "action": "Comptage / Ajustement",
+      "detail": "Enora · Pipette 5 ml · Stock précédent : 2,8 cartons · Stock compté : 2,8 cartons · Écart : 0 cartons · Note : maj",
+      "user": "Enora",
+      "itemId": "itm-web-1783931436295-7pfrox",
+      "type": "recounted",
+      "previousQuantity": 2.8,
+      "countedQuantity": 2.8,
+      "difference": 0,
+      "unit": "cartons",
+      "note": "maj"
+    },
+    {
       "id": "history-operation-mx4jw3zv-1395933831-3750680967",
       "operationId": "operation-mx4jw3zv-1395933831-3750680967",
       "date": "01/12/2026 11:25",
@@ -56355,6 +56377,74 @@
       "toLocation": "Laboratoire → Placards",
       "comment": "maj",
       "correctionReason": ""
+    },
+    {
+      "id": "movement-mx4jwxiz-2417915414-1679420127",
+      "operationId": "operation-mx4jww94-1466185599-1614913943-closed-itm-web-1783931436295-7pfrox-reserve-2",
+      "itemId": "itm-web-1783931436295-7pfrox",
+      "timestamp": "2026-12-01T10:25:41.051Z",
+      "userId": "enora",
+      "userName": "Enora",
+      "userEmoji": "🧪",
+      "userInitials": "",
+      "type": "recounted",
+      "entityType": "container",
+      "entityId": "closed-itm-web-1783931436295-7pfrox-reserve-2",
+      "containerId": "closed-itm-web-1783931436295-7pfrox-reserve-2",
+      "containerLabel": "carton fermé nº2",
+      "containerStatusBefore": "closed",
+      "containerStatusAfter": "closed",
+      "beforeQuantity": 10,
+      "afterQuantity": 10,
+      "beforeCapacity": 10,
+      "afterCapacity": 10,
+      "unitBefore": "sachets",
+      "unitAfter": "sachets",
+      "unitStatesBefore": null,
+      "unitStatesAfter": null,
+      "automatic": false,
+      "automaticOpen": false,
+      "automaticFinish": false,
+      "containerTransitions": [],
+      "preparationId": "",
+      "before": {
+        "id": "closed-itm-web-1783931436295-7pfrox-reserve-2",
+        "label": "carton fermé nº2",
+        "location": "Réserve",
+        "remaining": 500,
+        "capacity": 500,
+        "unitKey": "sachet",
+        "status": "closed",
+        "createdAt": "2026-07-17T14:41:40.818Z",
+        "updatedAt": "2026-07-17T14:41:40.818Z",
+        "updatedBy": "Caroline",
+        "version": 1
+      },
+      "after": {
+        "id": "closed-itm-web-1783931436295-7pfrox-reserve-2",
+        "label": "carton fermé nº2",
+        "location": "Culture L1 → Salle culture L1",
+        "remaining": 500,
+        "capacity": 500,
+        "unitKey": "sachet",
+        "status": "closed",
+        "createdAt": "2026-07-17T14:41:40.818Z",
+        "updatedAt": "2026-12-01T10:25:41.051Z",
+        "updatedBy": "enora",
+        "version": 2,
+        "roomId": "room-culture-l1",
+        "locationId": "location-393c2f65-430c-41a3-b9be-8fdfaf9b9eef",
+        "sublocationId": ""
+      },
+      "quantity": 10,
+      "difference": 0,
+      "unit": "sachets",
+      "sourceEquivalentConsumed": 0,
+      "sourceUnit": "",
+      "fromLocation": "Réserve",
+      "toLocation": "Culture L1 → Salle culture L1",
+      "comment": "maj",
+      "correctionReason": ""
     }
   ],
   "sourcingPatients": [],
@@ -57036,6 +57126,12 @@
       "itemId": "itm-web-1783931436295-yln0s3",
       "at": "2026-12-01T10:25:04.356Z",
       "type": "containers_recounted"
+    },
+    {
+      "operationId": "operation-mx4jww94-1466185599-1614913943",
+      "itemId": "itm-web-1783931436295-7pfrox",
+      "at": "2026-12-01T10:25:41.051Z",
+      "type": "containers_recounted"
     }
   ],
   "agentOperations": [
@@ -57124,5 +57220,5 @@
     "iv": "frNcX9CjeDYhX8Cw",
     "verifier": "GJAbEL/M9X7H9mcx+LWX4TDXKpSk+/UIUfa4m95aTN6iwpXZHu2F2863qskIAuDayj7Yiu1NziGcog=="
   },
-  "updatedAt": "2026-12-01T10:25:04.356Z"
+  "updatedAt": "2026-12-01T10:25:41.051Z"
 }

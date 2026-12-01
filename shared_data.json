@@ -133,6 +133,96 @@
   },
   "inventoryItems": [
     {
+      "id": "web-1796119727935",
+      "name": "Falcon 50",
+      "category": "Culture Cell",
+      "quantity": 4,
+      "unit": "carton",
+      "minStock": 1,
+      "hasMinimumStock": true,
+      "usageProfile": "routine",
+      "placements": [
+        {
+          "id": "placement-dcd9ed42-0bc1-4bef-8c11-cde33c8e86f2",
+          "roomId": "room-reserve",
+          "locationId": null,
+          "sublocationId": null
+        }
+      ],
+      "locations": [
+        "Réserve"
+      ],
+      "location": "Réserve",
+      "tags": [],
+      "notes": "",
+      "references": {
+        "primary": {
+          "supplier": "Sarstedt",
+          "reference": "62.547.254",
+          "link": "https://www.sarstedt.com/en/FRA/c/life-science/sample-handling/reagent-and-centrifuge-tubes/p/15-ml-50-ml-tubes/62.547.254",
+          "notes": "",
+          "price": "32",
+          "unitPrice": "",
+          "leadTime": ""
+        },
+        "secondary": []
+      },
+      "supplierContactId": "contact-1785239153980-6o71tv",
+      "createdAtRaw": "2026-12-01T10:08:47.935Z",
+      "createdAt": "01/12/2026 11:08",
+      "stockTracking": {
+        "version": 1,
+        "mode": "containers",
+        "traceabilityMode": "detailed",
+        "packagingLevels": [
+          {
+            "id": "level-1",
+            "key": "carton",
+            "singular": "carton",
+            "plural": "cartons",
+            "kind": "discrete",
+            "contains": 1
+          },
+          {
+            "id": "level-2",
+            "key": "sachet",
+            "singular": "sachet",
+            "plural": "sachets",
+            "kind": "discrete",
+            "contains": 12
+          },
+          {
+            "id": "level-3",
+            "key": "tube",
+            "singular": "tube",
+            "plural": "tubes",
+            "kind": "discrete",
+            "contains": 25
+          }
+        ],
+        "trackingUnitKey": "sachet",
+        "trackingUnit": "sachets",
+        "quantityStep": 1,
+        "precision": 0,
+        "closedByLocation": [
+          {
+            "location": "Réserve",
+            "quantity": 4,
+            "updatedAt": "2026-12-01T10:08:47.937Z",
+            "updatedBy": "Enora"
+          }
+        ],
+        "closedContainers": null,
+        "openContainers": []
+      },
+      "aliquotTracking": {
+        "version": 1,
+        "enabled": false,
+        "preparations": []
+      },
+      "source": "web"
+    },
+    {
       "id": "web-1795692582115",
       "name": "Pipette multicanaux 200µL",
       "category": "Procédé ExAdEx L2",
@@ -40891,6 +40981,12 @@
   ],
   "history": [
     {
+      "date": "01/12/2026 11:08",
+      "user": "Enora",
+      "action": "Item ajouté",
+      "detail": "Enora a ajouté Falcon 50 dans Culture Cell."
+    },
+    {
       "date": "01/12/2026 11:05",
       "user": "Enora",
       "action": "Item supprimé",
@@ -55586,5 +55682,5 @@
     "iv": "frNcX9CjeDYhX8Cw",
     "verifier": "GJAbEL/M9X7H9mcx+LWX4TDXKpSk+/UIUfa4m95aTN6iwpXZHu2F2863qskIAuDayj7Yiu1NziGcog=="
   },
-  "updatedAt": "2026-11-26T11:48:33.865Z"
+  "updatedAt": "2026-12-01T10:08:47.951Z"
 }

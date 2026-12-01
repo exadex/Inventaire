@@ -11432,7 +11432,8 @@
       "minStock": 0.5,
       "location": "Réserve",
       "locations": [
-        "Réserve"
+        "Réserve",
+        "Laboratoire → Placards"
       ],
       "tags": [
         "Eppendorf"
@@ -11491,36 +11492,14 @@
         "closedByLocation": [
           {
             "location": "Réserve",
-            "quantity": 4
+            "quantity": 2
+          },
+          {
+            "location": "Laboratoire → Placards",
+            "quantity": 2
           }
         ],
         "closedContainers": [
-          {
-            "id": "closed-itm-web-1783931436295-wncvj7-reserve-1",
-            "label": "carton fermé nº1",
-            "location": "Réserve",
-            "remaining": 5000,
-            "capacity": 5000,
-            "unitKey": "sachet",
-            "status": "closed",
-            "createdAt": "2026-07-17T14:51:40.242Z",
-            "updatedAt": "2026-07-17T14:51:40.242Z",
-            "updatedBy": "Caroline",
-            "version": 1
-          },
-          {
-            "id": "closed-container-mx4jhu4s-2635061565-13882679",
-            "label": "carton fermé nº2",
-            "location": "Réserve",
-            "remaining": 5000,
-            "capacity": 5000,
-            "unitKey": "sachet",
-            "status": "closed",
-            "createdAt": "2026-12-01T10:13:56.812Z",
-            "updatedAt": "2026-12-01T10:13:56.812Z",
-            "updatedBy": "enora",
-            "version": 1
-          },
           {
             "id": "closed-container-mx4jhu4t-3802073148-2563668908",
             "label": "carton fermé nº3",
@@ -11546,6 +11525,38 @@
             "updatedAt": "2026-12-01T10:13:56.812Z",
             "updatedBy": "enora",
             "version": 1
+          },
+          {
+            "id": "closed-itm-web-1783931436295-wncvj7-reserve-1",
+            "label": "carton fermé nº1",
+            "location": "Laboratoire → Placards",
+            "remaining": 5000,
+            "capacity": 5000,
+            "unitKey": "sachet",
+            "status": "closed",
+            "createdAt": "2026-07-17T14:51:40.242Z",
+            "updatedAt": "2026-12-01T10:36:00.832Z",
+            "updatedBy": "enora",
+            "version": 2,
+            "roomId": "room-laboratoire",
+            "locationId": "location-122ecaf5-d904-4ca4-b655-40a8ffc70952",
+            "sublocationId": ""
+          },
+          {
+            "id": "closed-container-mx4jhu4s-2635061565-13882679",
+            "label": "carton fermé nº2",
+            "location": "Laboratoire → Placards",
+            "remaining": 5000,
+            "capacity": 5000,
+            "unitKey": "sachet",
+            "status": "closed",
+            "createdAt": "2026-12-01T10:13:56.812Z",
+            "updatedAt": "2026-12-01T10:36:00.832Z",
+            "updatedBy": "enora",
+            "version": 2,
+            "roomId": "room-laboratoire",
+            "locationId": "location-122ecaf5-d904-4ca4-b655-40a8ffc70952",
+            "sublocationId": ""
           }
         ],
         "openContainers": [
@@ -11599,8 +11610,7 @@
       "minStock": 1,
       "location": "Réserve",
       "locations": [
-        "Réserve",
-        "Laboratoire → Placards"
+        "Réserve"
       ],
       "tags": [
         "eppendorf"
@@ -41285,6 +41295,21 @@
   ],
   "history": [
     {
+      "id": "history-operation-mx4ka687-3378583117-3146505303",
+      "operationId": "operation-mx4ka687-3378583117-3146505303",
+      "date": "01/12/2026 11:36",
+      "action": "Comptage / Ajustement",
+      "detail": "Enora · Microtube 1,5mL · Stock précédent : 4,3 cartons · Stock compté : 4,3 cartons · Écart : 0 cartons · Note : maj",
+      "user": "Enora",
+      "itemId": "itm-web-1783931436295-wncvj7",
+      "type": "recounted",
+      "previousQuantity": 4.3,
+      "countedQuantity": 4.3,
+      "difference": 0,
+      "unit": "cartons",
+      "note": "maj"
+    },
+    {
       "id": "history-operation-mx4k631v-1140989334-4044044581",
       "operationId": "operation-mx4k631v-1140989334-4044044581",
       "date": "01/12/2026 11:32",
@@ -57434,6 +57459,142 @@
       "toLocation": "Laboratoire → Placards",
       "comment": "maj",
       "correctionReason": ""
+    },
+    {
+      "id": "movement-mx4ka7r4-2404896509-134226094",
+      "operationId": "operation-mx4ka687-3378583117-3146505303-closed-itm-web-1783931436295-wncvj7-reserve-1",
+      "itemId": "itm-web-1783931436295-wncvj7",
+      "timestamp": "2026-12-01T10:36:00.832Z",
+      "userId": "enora",
+      "userName": "Enora",
+      "userEmoji": "🧪",
+      "userInitials": "",
+      "type": "recounted",
+      "entityType": "container",
+      "entityId": "closed-itm-web-1783931436295-wncvj7-reserve-1",
+      "containerId": "closed-itm-web-1783931436295-wncvj7-reserve-1",
+      "containerLabel": "carton fermé nº1",
+      "containerStatusBefore": "closed",
+      "containerStatusAfter": "closed",
+      "beforeQuantity": 10,
+      "afterQuantity": 10,
+      "beforeCapacity": 10,
+      "afterCapacity": 10,
+      "unitBefore": "sachets",
+      "unitAfter": "sachets",
+      "unitStatesBefore": null,
+      "unitStatesAfter": null,
+      "automatic": false,
+      "automaticOpen": false,
+      "automaticFinish": false,
+      "containerTransitions": [],
+      "preparationId": "",
+      "before": {
+        "id": "closed-itm-web-1783931436295-wncvj7-reserve-1",
+        "label": "carton fermé nº1",
+        "location": "Réserve",
+        "remaining": 5000,
+        "capacity": 5000,
+        "unitKey": "sachet",
+        "status": "closed",
+        "createdAt": "2026-07-17T14:51:40.242Z",
+        "updatedAt": "2026-07-17T14:51:40.242Z",
+        "updatedBy": "Caroline",
+        "version": 1
+      },
+      "after": {
+        "id": "closed-itm-web-1783931436295-wncvj7-reserve-1",
+        "label": "carton fermé nº1",
+        "location": "Laboratoire → Placards",
+        "remaining": 5000,
+        "capacity": 5000,
+        "unitKey": "sachet",
+        "status": "closed",
+        "createdAt": "2026-07-17T14:51:40.242Z",
+        "updatedAt": "2026-12-01T10:36:00.832Z",
+        "updatedBy": "enora",
+        "version": 2,
+        "roomId": "room-laboratoire",
+        "locationId": "location-122ecaf5-d904-4ca4-b655-40a8ffc70952",
+        "sublocationId": ""
+      },
+      "quantity": 10,
+      "difference": 0,
+      "unit": "sachets",
+      "sourceEquivalentConsumed": 0,
+      "sourceUnit": "",
+      "fromLocation": "Réserve",
+      "toLocation": "Laboratoire → Placards",
+      "comment": "maj",
+      "correctionReason": ""
+    },
+    {
+      "id": "movement-mx4ka7r4-3088396549-4006504986",
+      "operationId": "operation-mx4ka687-3378583117-3146505303-closed-container-mx4jhu4s-2635061565-13882679",
+      "itemId": "itm-web-1783931436295-wncvj7",
+      "timestamp": "2026-12-01T10:36:00.832Z",
+      "userId": "enora",
+      "userName": "Enora",
+      "userEmoji": "🧪",
+      "userInitials": "",
+      "type": "recounted",
+      "entityType": "container",
+      "entityId": "closed-container-mx4jhu4s-2635061565-13882679",
+      "containerId": "closed-container-mx4jhu4s-2635061565-13882679",
+      "containerLabel": "carton fermé nº2",
+      "containerStatusBefore": "closed",
+      "containerStatusAfter": "closed",
+      "beforeQuantity": 10,
+      "afterQuantity": 10,
+      "beforeCapacity": 10,
+      "afterCapacity": 10,
+      "unitBefore": "sachets",
+      "unitAfter": "sachets",
+      "unitStatesBefore": null,
+      "unitStatesAfter": null,
+      "automatic": false,
+      "automaticOpen": false,
+      "automaticFinish": false,
+      "containerTransitions": [],
+      "preparationId": "",
+      "before": {
+        "id": "closed-container-mx4jhu4s-2635061565-13882679",
+        "label": "carton fermé nº2",
+        "location": "Réserve",
+        "remaining": 5000,
+        "capacity": 5000,
+        "unitKey": "sachet",
+        "status": "closed",
+        "createdAt": "2026-12-01T10:13:56.812Z",
+        "updatedAt": "2026-12-01T10:13:56.812Z",
+        "updatedBy": "enora",
+        "version": 1
+      },
+      "after": {
+        "id": "closed-container-mx4jhu4s-2635061565-13882679",
+        "label": "carton fermé nº2",
+        "location": "Laboratoire → Placards",
+        "remaining": 5000,
+        "capacity": 5000,
+        "unitKey": "sachet",
+        "status": "closed",
+        "createdAt": "2026-12-01T10:13:56.812Z",
+        "updatedAt": "2026-12-01T10:36:00.832Z",
+        "updatedBy": "enora",
+        "version": 2,
+        "roomId": "room-laboratoire",
+        "locationId": "location-122ecaf5-d904-4ca4-b655-40a8ffc70952",
+        "sublocationId": ""
+      },
+      "quantity": 10,
+      "difference": 0,
+      "unit": "sachets",
+      "sourceEquivalentConsumed": 0,
+      "sourceUnit": "",
+      "fromLocation": "Réserve",
+      "toLocation": "Laboratoire → Placards",
+      "comment": "maj",
+      "correctionReason": ""
     }
   ],
   "sourcingPatients": [],
@@ -58163,6 +58324,12 @@
       "itemId": "itm-web-1783931436295-9a6sx8",
       "at": "2026-12-01T10:32:49.291Z",
       "type": "containers_recounted"
+    },
+    {
+      "operationId": "operation-mx4ka687-3378583117-3146505303",
+      "itemId": "itm-web-1783931436295-wncvj7",
+      "at": "2026-12-01T10:36:00.832Z",
+      "type": "containers_recounted"
     }
   ],
   "agentOperations": [
@@ -58251,5 +58418,5 @@
     "iv": "frNcX9CjeDYhX8Cw",
     "verifier": "GJAbEL/M9X7H9mcx+LWX4TDXKpSk+/UIUfa4m95aTN6iwpXZHu2F2863qskIAuDayj7Yiu1NziGcog=="
   },
-  "updatedAt": "2026-12-01T10:32:49.291Z"
+  "updatedAt": "2026-12-01T10:36:00.832Z"
 }

@@ -41163,8 +41163,8 @@
           "version": 2,
           "iterations": 600000,
           "salt": "ecD56K0k3JFMGHVEZ8zXvg==",
-          "iv": "xmdPj0CYgkM0gjZO",
-          "ciphertext": "r8bSD5UbISdMAbjsD2caI6FjyPhrPVjzZFHp9sAEIlFIaSSjzgn6lYIEXiQdugzSyOKxU1OVK+SkdvKl/3w/VtsdQYtl1o3+1U9w0YcHzS3Ts8AtEdWMPhCWoU8Nyp+H0TnMl2r6CkMzY1wW9DZdllU2nndvNaumq65KOipPHbgq/IHG+5u5fvJdS/xwMl0Qo7lhQd8ufkBfh+jh2gNExrbI3OII3uerfSaBAILTalc8jEhwSPRWhjeVHkZbtQfAtQYGzxAbmw=="
+          "iv": "/n/bkwhQRy5vjDFl",
+          "ciphertext": "0MH1MoQVNVkyLKJvjTIP+Ttm5j6lnmm+qGChJPSmAV9L9J9QWbybj8braBXJE9zCjNU5pozRDlDxHk39Xjb79qWOvt/IkmPEcUh720hFHvurMrch48iJxKbdw3iZZzpVmA+ET9iXbOhYBAAXQsXEYiZ8JClfD0EworNb//fzYwfweWltNV1E8ft0e377qSdH9mXsa+BkjLU7dS3aRLTAo0ue80D0OqQrWJ379bUv1qLykkYSvLNPDocOCPZNN6HGMs17783TKQ=="
         }
       ]
     },
@@ -41298,6 +41298,12 @@
     }
   ],
   "history": [
+    {
+      "date": "01/12/2026 11:54",
+      "user": "Enora",
+      "action": "Identifiant fournisseur modifié",
+      "detail": "Enora a modifié les identifiants du fournisseur Qiagen."
+    },
     {
       "date": "01/12/2026 11:51",
       "user": "Enora",

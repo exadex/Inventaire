@@ -9949,7 +9949,8 @@
       "minStock": 0.5,
       "location": "Réserve",
       "locations": [
-        "Réserve"
+        "Réserve",
+        "Laboratoire → Placards"
       ],
       "tags": [
         "Pasterette"
@@ -10003,7 +10004,7 @@
           {
             "id": "container-mrp35jh7-3207295670-3353019737",
             "label": "sac ouvert nº1",
-            "location": "Réserve",
+            "location": "Laboratoire → Placards",
             "remaining": 1000,
             "capacity": 1000,
             "status": "open",
@@ -10014,12 +10015,12 @@
               "userEmoji": "🧪",
               "userInitials": ""
             },
-            "updatedAt": "2026-10-12T12:47:42.164Z",
-            "updatedBy": "elina",
-            "version": 2,
+            "updatedAt": "2026-12-01T10:27:59.135Z",
+            "updatedBy": "enora",
+            "version": 3,
             "unitKey": "custom-pipette",
-            "roomId": "room-reserve",
-            "locationId": "",
+            "roomId": "room-laboratoire",
+            "locationId": "location-122ecaf5-d904-4ca4-b655-40a8ffc70952",
             "sublocationId": ""
           }
         ]
@@ -11432,8 +11433,7 @@
       "minStock": 0.5,
       "location": "Réserve",
       "locations": [
-        "Réserve",
-        "Laboratoire → Placards"
+        "Réserve"
       ],
       "tags": [
         "Eppendorf"
@@ -41265,6 +41265,21 @@
   ],
   "history": [
     {
+      "id": "history-operation-mx4jzv0v-340246331-3235742165",
+      "operationId": "operation-mx4jzv0v-340246331-3235742165",
+      "date": "01/12/2026 11:27",
+      "action": "Comptage / Ajustement",
+      "detail": "Enora · Pipette stérile Pasteur 3 ml (a commander de preference) · Stock précédent : 1 sacs · Stock compté : 1 sacs · Écart : 0 sacs · Note : maj",
+      "user": "Enora",
+      "itemId": "itm-web-1783931436295-ytshf4",
+      "type": "recounted",
+      "previousQuantity": 1,
+      "countedQuantity": 1,
+      "difference": 0,
+      "unit": "sacs",
+      "note": "maj"
+    },
+    {
       "id": "history-operation-mx4jz1ye-1393211528-3739939284",
       "operationId": "operation-mx4jz1ye-1393211528-3739939284",
       "date": "01/12/2026 11:27",
@@ -56600,6 +56615,89 @@
       "toLocation": "Laboratoire → Placards",
       "comment": "maj",
       "correctionReason": ""
+    },
+    {
+      "id": "movement-mx4jzw2n-761374465-2708045110",
+      "operationId": "operation-mx4jzv0v-340246331-3235742165-container-mrp35jh7-3207295670-3353019737",
+      "itemId": "itm-web-1783931436295-ytshf4",
+      "timestamp": "2026-12-01T10:27:59.135Z",
+      "userId": "enora",
+      "userName": "Enora",
+      "userEmoji": "🧪",
+      "userInitials": "",
+      "type": "recounted",
+      "entityType": "container",
+      "entityId": "container-mrp35jh7-3207295670-3353019737",
+      "containerId": "container-mrp35jh7-3207295670-3353019737",
+      "containerLabel": "sac ouvert nº1",
+      "containerStatusBefore": "open",
+      "containerStatusAfter": "open",
+      "beforeQuantity": 1000,
+      "afterQuantity": 1000,
+      "beforeCapacity": 1000,
+      "afterCapacity": 1000,
+      "unitBefore": "pipettes",
+      "unitAfter": "pipettes",
+      "unitStatesBefore": null,
+      "unitStatesAfter": null,
+      "automatic": false,
+      "automaticOpen": false,
+      "automaticFinish": false,
+      "containerTransitions": [],
+      "preparationId": "",
+      "before": {
+        "id": "container-mrp35jh7-3207295670-3353019737",
+        "label": "sac ouvert nº1",
+        "location": "Réserve",
+        "remaining": 1000,
+        "capacity": 1000,
+        "status": "open",
+        "openedAt": "2026-07-17T15:21:24.955Z",
+        "openedBy": {
+          "userId": "caroline",
+          "userName": "Caroline",
+          "userEmoji": "🧪",
+          "userInitials": ""
+        },
+        "updatedAt": "2026-10-12T12:47:42.164Z",
+        "updatedBy": "elina",
+        "version": 2,
+        "unitKey": "custom-pipette",
+        "roomId": "room-reserve",
+        "locationId": "",
+        "sublocationId": ""
+      },
+      "after": {
+        "id": "container-mrp35jh7-3207295670-3353019737",
+        "label": "sac ouvert nº1",
+        "location": "Laboratoire → Placards",
+        "remaining": 1000,
+        "capacity": 1000,
+        "status": "open",
+        "openedAt": "2026-07-17T15:21:24.955Z",
+        "openedBy": {
+          "userId": "caroline",
+          "userName": "Caroline",
+          "userEmoji": "🧪",
+          "userInitials": ""
+        },
+        "updatedAt": "2026-12-01T10:27:59.135Z",
+        "updatedBy": "enora",
+        "version": 3,
+        "unitKey": "custom-pipette",
+        "roomId": "room-laboratoire",
+        "locationId": "location-122ecaf5-d904-4ca4-b655-40a8ffc70952",
+        "sublocationId": ""
+      },
+      "quantity": 1000,
+      "difference": 0,
+      "unit": "pipettes",
+      "sourceEquivalentConsumed": 0,
+      "sourceUnit": "",
+      "fromLocation": "Réserve",
+      "toLocation": "Laboratoire → Placards",
+      "comment": "maj",
+      "correctionReason": ""
     }
   ],
   "sourcingPatients": [],
@@ -57293,6 +57391,12 @@
       "itemId": "itm-web-1783931436295-wncvj7",
       "at": "2026-12-01T10:27:21.404Z",
       "type": "containers_recounted"
+    },
+    {
+      "operationId": "operation-mx4jzv0v-340246331-3235742165",
+      "itemId": "itm-web-1783931436295-ytshf4",
+      "at": "2026-12-01T10:27:59.135Z",
+      "type": "containers_recounted"
     }
   ],
   "agentOperations": [
@@ -57381,5 +57485,5 @@
     "iv": "frNcX9CjeDYhX8Cw",
     "verifier": "GJAbEL/M9X7H9mcx+LWX4TDXKpSk+/UIUfa4m95aTN6iwpXZHu2F2863qskIAuDayj7Yiu1NziGcog=="
   },
-  "updatedAt": "2026-12-01T10:27:21.404Z"
+  "updatedAt": "2026-12-01T10:27:59.135Z"
 }

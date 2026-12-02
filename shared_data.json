@@ -21661,7 +21661,7 @@
     },
     {
       "id": "ord-1794906326864",
-      "status": "requested",
+      "status": "ordered",
       "itemMode": "existing",
       "inventoryItemId": "itm-web-1783931436294-8xgtpz",
       "inventoryUnit": "Pot",
@@ -21676,9 +21676,9 @@
       "requestedBy": "Elina",
       "requestedAt": "17/11/2026 10:05",
       "requestedAtRaw": "2026-11-17T09:05:26.865Z",
-      "orderedBy": "",
-      "orderedAt": "",
-      "orderedAtRaw": "",
+      "orderedBy": "Enora",
+      "orderedAt": "02/12/2026 14:43",
+      "orderedAtRaw": "2026-12-02T13:43:57.054Z",
       "receivedBy": "",
       "receivedAt": "",
       "receivedAtRaw": "",
@@ -22480,7 +22480,7 @@
     },
     {
       "id": "ord-1792742834368",
-      "status": "requested",
+      "status": "ordered",
       "itemMode": "existing",
       "inventoryItemId": "itm-CSV-0123",
       "inventoryUnit": "unités",
@@ -22492,9 +22492,9 @@
       "requestedBy": "Enora",
       "requestedAt": "23/10/2026 10:07",
       "requestedAtRaw": "2026-10-23T08:07:14.369Z",
-      "orderedBy": "",
-      "orderedAt": "",
-      "orderedAtRaw": "",
+      "orderedBy": "Enora",
+      "orderedAt": "02/12/2026 14:43",
+      "orderedAtRaw": "2026-12-02T13:43:57.054Z",
       "receivedBy": "",
       "receivedAt": "",
       "receivedAtRaw": "",
@@ -41298,6 +41298,18 @@
     }
   ],
   "history": [
+    {
+      "date": "02/12/2026 14:43",
+      "user": "Enora",
+      "action": "Commande effectuée",
+      "detail": "Enora a marqué BSA free fatty acid comme commandé."
+    },
+    {
+      "date": "02/12/2026 14:43",
+      "user": "Enora",
+      "action": "Commande effectuée",
+      "detail": "Enora a marqué XTT Cell Proliferation Kit II comme commandé."
+    },
     {
       "date": "02/12/2026 14:27",
       "user": "Enora",

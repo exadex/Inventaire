@@ -484,10 +484,10 @@
       "references": {
         "primary": {
           "supplier": "Dutscher",
-          "reference": "53073",
+          "reference": "188428",
           "link": "",
-          "notes": "",
-          "price": "106,14",
+          "notes": "55e promo",
+          "price": "55",
           "unitPrice": "",
           "leadTime": ""
         },
@@ -41299,6 +41299,12 @@
   ],
   "history": [
     {
+      "date": "02/12/2026 14:21",
+      "user": "Enora",
+      "action": "Item modifié",
+      "detail": "Enora a modifié Etiquettes cryo."
+    },
+    {
       "date": "02/12/2026 14:20",
       "user": "Enora",
       "action": "Commande rouverte",
@@ -58627,5 +58633,5 @@
     "iv": "frNcX9CjeDYhX8Cw",
     "verifier": "GJAbEL/M9X7H9mcx+LWX4TDXKpSk+/UIUfa4m95aTN6iwpXZHu2F2863qskIAuDayj7Yiu1NziGcog=="
   },
-  "updatedAt": "2026-12-01T10:37:37.546Z"
+  "updatedAt": "2026-12-02T13:21:59.222Z"
 }

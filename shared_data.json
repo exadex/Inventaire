@@ -21610,6 +21610,31 @@
   ],
   "orders": [
     {
+      "id": "ord-1796740474032",
+      "status": "requested",
+      "itemMode": "existing",
+      "inventoryItemId": "itm-web-1783931436294-hbrov0",
+      "inventoryUnit": "mg",
+      "itemName": "Liraglutide",
+      "reference": "SML3925-5mg",
+      "referenceType": "primary",
+      "referenceIndex": null,
+      "requestedQuantity": 1,
+      "receivedQuantity": 0,
+      "priority": "critique",
+      "notes": "",
+      "requestedBy": "Elina",
+      "requestedAt": "08/12/2026 15:34",
+      "requestedAtRaw": "2026-12-08T14:34:34.043Z",
+      "orderedBy": "",
+      "orderedAt": "",
+      "orderedAtRaw": "",
+      "receivedBy": "",
+      "receivedAt": "",
+      "receivedAtRaw": "",
+      "newItemData": null
+    },
+    {
       "id": "ord-1794911729167",
       "status": "requested",
       "itemMode": "existing",
@@ -41298,6 +41323,12 @@
     }
   ],
   "history": [
+    {
+      "date": "08/12/2026 15:34",
+      "user": "Elina",
+      "action": "Demande créée",
+      "detail": "Elina a créé une demande pour Liraglutide."
+    },
     {
       "date": "03/12/2026 10:21",
       "user": "Enora",

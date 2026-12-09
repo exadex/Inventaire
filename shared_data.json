@@ -21636,7 +21636,7 @@
     },
     {
       "id": "ord-1796740474032",
-      "status": "received",
+      "status": "ordered",
       "itemMode": "existing",
       "inventoryItemId": "itm-web-1783931436294-hbrov0",
       "inventoryUnit": "mg",
@@ -21645,7 +21645,7 @@
       "referenceType": "primary",
       "referenceIndex": null,
       "requestedQuantity": 1,
-      "receivedQuantity": 1,
+      "receivedQuantity": 0,
       "priority": "critique",
       "notes": "",
       "requestedBy": "Elina",
@@ -21654,9 +21654,9 @@
       "orderedBy": "Elina",
       "orderedAt": "08/12/2026 15:34",
       "orderedAtRaw": "2026-12-08T14:34:48.459Z",
-      "receivedBy": "Enora",
-      "receivedAt": "09/12/2026 14:25",
-      "receivedAtRaw": "2026-12-09T13:25:25.887Z",
+      "receivedBy": "",
+      "receivedAt": "",
+      "receivedAtRaw": "",
       "newItemData": null,
       "invoiceReceivedAt": "",
       "invoiceReceivedAtRaw": "",
@@ -41370,6 +41370,12 @@
     }
   ],
   "history": [
+    {
+      "date": "09/12/2026 14:34",
+      "user": "Enora",
+      "action": "Réception annulée",
+      "detail": "Enora a renvoyé Liraglutide vers \"Commandé\"."
+    },
     {
       "date": "09/12/2026 14:34",
       "user": "Enora",

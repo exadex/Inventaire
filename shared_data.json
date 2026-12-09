@@ -529,7 +529,7 @@
       "id": "web-1793019406291",
       "name": "Sabot de pesée",
       "category": "Procédé ExAdEx L2",
-      "quantity": 0,
+      "quantity": 1,
       "unit": "Carton",
       "minStock": 0,
       "hasMinimumStock": true,
@@ -578,7 +578,7 @@
           }
         ],
         "trackingUnitKey": "carton",
-        "trackingUnit": "Carton",
+        "trackingUnit": "cartons",
         "quantityStep": 1,
         "precision": 0,
         "closedByLocation": [],
@@ -22116,7 +22116,23 @@
       "receivedAtRaw": "2026-12-09T13:27:30.269Z",
       "newItemData": null,
       "modifiedAtRaw": "2026-10-26T15:02:09.684Z",
-      "modifiedBy": "Elina"
+      "modifiedBy": "Elina",
+      "inventoryReceiptTargetQuantity": 1,
+      "addedToInventoryQuantity": 1,
+      "addedToInventory": true,
+      "addedToInventoryAtRaw": "2026-12-09T13:37:56.857Z",
+      "addedToInventoryAt": "09/12/2026 14:37",
+      "inventoryReceiptOperations": [
+        {
+          "operationId": "order-receipt-ord-1793019441837-1796823475427-czcdnrq98hq",
+          "quantity": 1,
+          "before": 0,
+          "after": 1,
+          "at": "2026-12-09T13:37:56.857Z",
+          "user": "Enora",
+          "orderId": "ord-1793019441837"
+        }
+      ]
     },
     {
       "id": "ord-1793018841540",
@@ -41506,6 +41522,18 @@
     {
       "date": "09/12/2026 14:37",
       "action": "Réception de commande",
+      "detail": "Réception de commande : stock 0 → 1 (+1) · Commande ord-1793019441837",
+      "user": "Enora",
+      "itemId": "web-1793019406291",
+      "orderId": "ord-1793019441837",
+      "operationId": "order-receipt-ord-1793019441837-1796823475427-czcdnrq98hq",
+      "before": 0,
+      "quantity": 1,
+      "after": 1
+    },
+    {
+      "date": "09/12/2026 14:37",
+      "action": "Réception de commande",
       "detail": "Réception de commande : stock 2 → 4 (+2) · Commande ord-1793018524226",
       "user": "Enora",
       "itemId": "itm-CSV-0023",
@@ -58573,6 +58601,49 @@
       "correctionReason": "",
       "orderId": "ord-1793018524226",
       "orderReference": "ord-1793018524226"
+    },
+    {
+      "id": "movement-mxg6azy1-3184568705-2598180439",
+      "operationId": "order-receipt-ord-1793019441837-1796823475427-czcdnrq98hq",
+      "itemId": "web-1793019406291",
+      "timestamp": "2026-12-09T13:37:56.857Z",
+      "userId": "enora",
+      "userName": "Enora",
+      "userEmoji": "🧪",
+      "userInitials": "",
+      "type": "order_received",
+      "entityType": "item",
+      "entityId": "",
+      "containerId": "",
+      "containerLabel": "",
+      "containerStatusBefore": "",
+      "containerStatusAfter": "",
+      "beforeQuantity": null,
+      "afterQuantity": null,
+      "beforeCapacity": null,
+      "afterCapacity": null,
+      "unitBefore": "",
+      "unitAfter": "",
+      "unitStatesBefore": null,
+      "unitStatesAfter": null,
+      "automatic": false,
+      "automaticOpen": false,
+      "automaticFinish": false,
+      "containerTransitions": [],
+      "preparationId": "",
+      "before": 0,
+      "after": 1,
+      "quantity": 1,
+      "difference": 1,
+      "unit": "cartons",
+      "sourceEquivalentConsumed": 0,
+      "sourceUnit": "",
+      "fromLocation": "",
+      "toLocation": "",
+      "comment": "Réception de commande — Stock 0 → 1 (+1) — Commande ord-1793019441837",
+      "correctionReason": "",
+      "orderId": "ord-1793019441837",
+      "orderReference": "ord-1793019441837"
     }
   ],
   "sourcingPatients": [],
@@ -59402,5 +59473,5 @@
     "iv": "frNcX9CjeDYhX8Cw",
     "verifier": "GJAbEL/M9X7H9mcx+LWX4TDXKpSk+/UIUfa4m95aTN6iwpXZHu2F2863qskIAuDayj7Yiu1NziGcog=="
   },
-  "updatedAt": "2026-12-09T13:37:19.624Z"
+  "updatedAt": "2026-12-09T13:37:56.857Z"
 }

@@ -22233,13 +22233,13 @@
     },
     {
       "id": "ord-1793017798690",
-      "status": "ordered",
+      "status": "received",
       "itemMode": "existing",
       "inventoryItemId": "itm-web-1783931436295-yln0s3",
       "inventoryUnit": "cartons",
       "itemName": "Pipette 10 ml",
       "requestedQuantity": 2,
-      "receivedQuantity": 0,
+      "receivedQuantity": 2,
       "priority": "critique",
       "notes": "",
       "requestedBy": "Enora",
@@ -22248,9 +22248,9 @@
       "orderedBy": "Enora",
       "orderedAt": "02/12/2026 15:05",
       "orderedAtRaw": "2026-12-02T14:05:48.618Z",
-      "receivedBy": "",
-      "receivedAt": "",
-      "receivedAtRaw": "",
+      "receivedBy": "Enora",
+      "receivedAt": "09/12/2026 14:27",
+      "receivedAtRaw": "2026-12-09T13:27:00.024Z",
       "newItemData": null
     },
     {
@@ -41323,6 +41323,12 @@
     }
   ],
   "history": [
+    {
+      "date": "09/12/2026 14:27",
+      "user": "Enora",
+      "action": "Commande reçue",
+      "detail": "Enora a marqué Pipette 10 ml comme arrivé."
+    },
     {
       "date": "09/12/2026 14:26",
       "user": "Enora",

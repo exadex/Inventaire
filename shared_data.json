@@ -390,7 +390,7 @@
       "unit": "Boite",
       "minStock": null,
       "hasMinimumStock": false,
-      "usageProfile": "normal",
+      "usageProfile": "routine",
       "placements": [
         {
           "id": "placement-7bd9c8e6-f811-4920-ae6b-9d3c6632e467",
@@ -41324,6 +41324,12 @@
   ],
   "history": [
     {
+      "date": "09/12/2026 14:28",
+      "user": "Enora",
+      "action": "Item modifié",
+      "detail": "Enora a modifié Boite de stockage."
+    },
+    {
       "date": "09/12/2026 14:27",
       "user": "Enora",
       "action": "Commande reçue",
@@ -58826,5 +58832,5 @@
     "iv": "frNcX9CjeDYhX8Cw",
     "verifier": "GJAbEL/M9X7H9mcx+LWX4TDXKpSk+/UIUfa4m95aTN6iwpXZHu2F2863qskIAuDayj7Yiu1NziGcog=="
   },
-  "updatedAt": "2026-12-02T13:21:59.222Z"
+  "updatedAt": "2026-12-09T13:28:16.570Z"
 }

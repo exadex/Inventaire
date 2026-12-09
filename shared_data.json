@@ -21610,6 +21610,31 @@
   ],
   "orders": [
     {
+      "id": "ord-1796822916602",
+      "status": "requested",
+      "itemMode": "existing",
+      "inventoryItemId": "web-1793027963589",
+      "inventoryUnit": "Boite",
+      "itemName": "Boite de stockage",
+      "reference": "972015",
+      "referenceType": "primary",
+      "referenceIndex": null,
+      "requestedQuantity": 20,
+      "receivedQuantity": 0,
+      "priority": "critique",
+      "notes": "",
+      "requestedBy": "Enora",
+      "requestedAt": "09/12/2026 14:28",
+      "requestedAtRaw": "2026-12-09T13:28:36.603Z",
+      "orderedBy": "",
+      "orderedAt": "",
+      "orderedAtRaw": "",
+      "receivedBy": "",
+      "receivedAt": "",
+      "receivedAtRaw": "",
+      "newItemData": null
+    },
+    {
       "id": "ord-1796740474032",
       "status": "received",
       "itemMode": "existing",
@@ -41323,6 +41348,12 @@
     }
   ],
   "history": [
+    {
+      "date": "09/12/2026 14:28",
+      "user": "Enora",
+      "action": "Demande créée",
+      "detail": "Enora a créé une demande pour Boite de stockage."
+    },
     {
       "date": "09/12/2026 14:28",
       "user": "Enora",

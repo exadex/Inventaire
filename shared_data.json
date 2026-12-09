@@ -21611,7 +21611,7 @@
   "orders": [
     {
       "id": "ord-1796822916602",
-      "status": "requested",
+      "status": "ordered",
       "itemMode": "existing",
       "inventoryItemId": "web-1793027963589",
       "inventoryUnit": "Boite",
@@ -21626,9 +21626,9 @@
       "requestedBy": "Enora",
       "requestedAt": "09/12/2026 14:28",
       "requestedAtRaw": "2026-12-09T13:28:36.603Z",
-      "orderedBy": "",
-      "orderedAt": "",
-      "orderedAtRaw": "",
+      "orderedBy": "Enora",
+      "orderedAt": "09/12/2026 14:28",
+      "orderedAtRaw": "2026-12-09T13:28:58.618Z",
       "receivedBy": "",
       "receivedAt": "",
       "receivedAtRaw": "",
@@ -41348,6 +41348,12 @@
     }
   ],
   "history": [
+    {
+      "date": "09/12/2026 14:28",
+      "user": "Enora",
+      "action": "Commande effectuée",
+      "detail": "Enora a marqué Boite de stockage comme commandé."
+    },
     {
       "date": "09/12/2026 14:28",
       "user": "Enora",

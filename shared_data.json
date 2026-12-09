@@ -21636,7 +21636,7 @@
     },
     {
       "id": "ord-1796740474032",
-      "status": "invoiced",
+      "status": "received",
       "itemMode": "existing",
       "inventoryItemId": "itm-web-1783931436294-hbrov0",
       "inventoryUnit": "mg",
@@ -21658,9 +21658,9 @@
       "receivedAt": "09/12/2026 14:25",
       "receivedAtRaw": "2026-12-09T13:25:25.887Z",
       "newItemData": null,
-      "invoiceReceivedAt": "09/12/2026 14:30",
-      "invoiceReceivedAtRaw": "2026-12-09T13:30:48.064Z",
-      "invoiceReceivedBy": "Enora"
+      "invoiceReceivedAt": "",
+      "invoiceReceivedAtRaw": "",
+      "invoiceReceivedBy": ""
     },
     {
       "id": "ord-1794911729167",
@@ -41370,6 +41370,12 @@
     }
   ],
   "history": [
+    {
+      "date": "09/12/2026 14:34",
+      "user": "Enora",
+      "action": "Commande remise en arrivée",
+      "detail": "Enora a remis Liraglutide dans les arrivées."
+    },
     {
       "date": "09/12/2026 14:34",
       "action": "Réception de commande",

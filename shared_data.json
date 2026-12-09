@@ -4828,7 +4828,7 @@
       "id": "itm-CSV-0023",
       "name": "Bouchon Luer Lock",
       "category": "Procédé ExAdEx L2",
-      "quantity": 2,
+      "quantity": 4,
       "unit": "Boite",
       "minStock": 0,
       "location": "Bureau",
@@ -22226,7 +22226,23 @@
       "receivedAtRaw": "2026-12-09T13:26:44.836Z",
       "newItemData": null,
       "modifiedAtRaw": "2026-10-26T15:02:37.248Z",
-      "modifiedBy": "Elina"
+      "modifiedBy": "Elina",
+      "inventoryReceiptTargetQuantity": 2,
+      "addedToInventoryQuantity": 2,
+      "addedToInventory": true,
+      "addedToInventoryAtRaw": "2026-12-09T13:37:19.624Z",
+      "addedToInventoryAt": "09/12/2026 14:37",
+      "inventoryReceiptOperations": [
+        {
+          "operationId": "order-receipt-ord-1793018524226-1796823438222-mjhd08a383",
+          "quantity": 2,
+          "before": 2,
+          "after": 4,
+          "at": "2026-12-09T13:37:19.624Z",
+          "user": "Enora",
+          "orderId": "ord-1793018524226"
+        }
+      ]
     },
     {
       "id": "ord-1793017950764",
@@ -41490,6 +41506,18 @@
     {
       "date": "09/12/2026 14:37",
       "action": "Réception de commande",
+      "detail": "Réception de commande : stock 2 → 4 (+2) · Commande ord-1793018524226",
+      "user": "Enora",
+      "itemId": "itm-CSV-0023",
+      "orderId": "ord-1793018524226",
+      "operationId": "order-receipt-ord-1793018524226-1796823438222-mjhd08a383",
+      "before": 2,
+      "quantity": 2,
+      "after": 4
+    },
+    {
+      "date": "09/12/2026 14:37",
+      "action": "Réception de commande",
       "detail": "Réception de commande : stock 0 → 5 (+5) · Commande ord-1791882780771",
       "user": "Enora",
       "itemId": "itm-CSV-0071",
@@ -58502,6 +58530,49 @@
       "correctionReason": "",
       "orderId": "ord-1791882780771",
       "orderReference": "ord-1791882780771"
+    },
+    {
+      "id": "movement-mxg6a77s-2219098660-1735442287",
+      "operationId": "order-receipt-ord-1793018524226-1796823438222-mjhd08a383",
+      "itemId": "itm-CSV-0023",
+      "timestamp": "2026-12-09T13:37:19.624Z",
+      "userId": "enora",
+      "userName": "Enora",
+      "userEmoji": "🧪",
+      "userInitials": "",
+      "type": "order_received",
+      "entityType": "item",
+      "entityId": "",
+      "containerId": "",
+      "containerLabel": "",
+      "containerStatusBefore": "",
+      "containerStatusAfter": "",
+      "beforeQuantity": null,
+      "afterQuantity": null,
+      "beforeCapacity": null,
+      "afterCapacity": null,
+      "unitBefore": "",
+      "unitAfter": "",
+      "unitStatesBefore": null,
+      "unitStatesAfter": null,
+      "automatic": false,
+      "automaticOpen": false,
+      "automaticFinish": false,
+      "containerTransitions": [],
+      "preparationId": "",
+      "before": 2,
+      "after": 4,
+      "quantity": 2,
+      "difference": 2,
+      "unit": "boîtes",
+      "sourceEquivalentConsumed": 0,
+      "sourceUnit": "",
+      "fromLocation": "",
+      "toLocation": "",
+      "comment": "Réception de commande — Stock 2 → 4 (+2) — Commande ord-1793018524226",
+      "correctionReason": "",
+      "orderId": "ord-1793018524226",
+      "orderReference": "ord-1793018524226"
     }
   ],
   "sourcingPatients": [],
@@ -59331,5 +59402,5 @@
     "iv": "frNcX9CjeDYhX8Cw",
     "verifier": "GJAbEL/M9X7H9mcx+LWX4TDXKpSk+/UIUfa4m95aTN6iwpXZHu2F2863qskIAuDayj7Yiu1NziGcog=="
   },
-  "updatedAt": "2026-12-09T13:37:01.797Z"
+  "updatedAt": "2026-12-09T13:37:19.624Z"
 }

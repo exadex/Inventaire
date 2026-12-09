@@ -22445,13 +22445,13 @@
     },
     {
       "id": "ord-1793017506262",
-      "status": "ordered",
+      "status": "received",
       "itemMode": "existing",
       "inventoryItemId": "web-1787650981533",
       "inventoryUnit": "cartons",
       "itemName": "Plaque 48 puits - Dutscher",
       "requestedQuantity": 2,
-      "receivedQuantity": 0,
+      "receivedQuantity": 2,
       "priority": "critique",
       "notes": "",
       "requestedBy": "Enora",
@@ -22460,9 +22460,9 @@
       "orderedBy": "Enora",
       "orderedAt": "02/12/2026 15:05",
       "orderedAtRaw": "2026-12-02T14:05:48.618Z",
-      "receivedBy": "",
-      "receivedAt": "",
-      "receivedAtRaw": "",
+      "receivedBy": "Enora",
+      "receivedAt": "09/12/2026 14:27",
+      "receivedAtRaw": "2026-12-09T13:27:17.401Z",
       "newItemData": null
     },
     {
@@ -41323,6 +41323,12 @@
     }
   ],
   "history": [
+    {
+      "date": "09/12/2026 14:27",
+      "user": "Enora",
+      "action": "Commande reçue",
+      "detail": "Enora a marqué Plaque 48 puits - Dutscher comme arrivé."
+    },
     {
       "date": "09/12/2026 14:27",
       "user": "Enora",

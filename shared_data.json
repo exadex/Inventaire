@@ -22085,13 +22085,13 @@
     },
     {
       "id": "ord-1793018605732",
-      "status": "ordered",
+      "status": "received",
       "itemMode": "existing",
       "inventoryItemId": "itm-CSV-0047",
       "inventoryUnit": "carton",
       "itemName": "Seringue 20mL - luer Lock",
       "requestedQuantity": 1,
-      "receivedQuantity": 0,
+      "receivedQuantity": 1,
       "priority": "pas urgent",
       "notes": "",
       "requestedBy": "Enora",
@@ -22100,9 +22100,9 @@
       "orderedBy": "Enora",
       "orderedAt": "02/12/2026 15:05",
       "orderedAtRaw": "2026-12-02T14:05:48.618Z",
-      "receivedBy": "",
-      "receivedAt": "",
-      "receivedAtRaw": "",
+      "receivedBy": "Enora",
+      "receivedAt": "09/12/2026 14:26",
+      "receivedAtRaw": "2026-12-09T13:26:15.390Z",
       "newItemData": null,
       "modifiedAtRaw": "2026-10-28T08:37:07.172Z",
       "modifiedBy": "Enora"
@@ -41323,6 +41323,12 @@
     }
   ],
   "history": [
+    {
+      "date": "09/12/2026 14:26",
+      "user": "Enora",
+      "action": "Commande reçue",
+      "detail": "Enora a marqué Seringue 20mL - luer Lock comme arrivé."
+    },
     {
       "date": "09/12/2026 14:25",
       "user": "Enora",

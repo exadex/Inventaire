@@ -21999,13 +21999,13 @@
     },
     {
       "id": "ord-1793019441837",
-      "status": "ordered",
+      "status": "received",
       "itemMode": "existing",
       "inventoryItemId": "web-1793019406291",
       "inventoryUnit": "Carton",
       "itemName": "Sabot de pesée",
       "requestedQuantity": 1,
-      "receivedQuantity": 0,
+      "receivedQuantity": 1,
       "priority": "pas urgent",
       "notes": "",
       "requestedBy": "Enora",
@@ -22014,9 +22014,9 @@
       "orderedBy": "Enora",
       "orderedAt": "02/12/2026 15:05",
       "orderedAtRaw": "2026-12-02T14:05:48.618Z",
-      "receivedBy": "",
-      "receivedAt": "",
-      "receivedAtRaw": "",
+      "receivedBy": "Enora",
+      "receivedAt": "09/12/2026 14:27",
+      "receivedAtRaw": "2026-12-09T13:27:30.269Z",
       "newItemData": null,
       "modifiedAtRaw": "2026-10-26T15:02:09.684Z",
       "modifiedBy": "Elina"
@@ -41323,6 +41323,12 @@
     }
   ],
   "history": [
+    {
+      "date": "09/12/2026 14:27",
+      "user": "Enora",
+      "action": "Commande reçue",
+      "detail": "Enora a marqué Sabot de pesée comme arrivé."
+    },
     {
       "date": "09/12/2026 14:27",
       "user": "Enora",

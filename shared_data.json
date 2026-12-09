@@ -22530,13 +22530,13 @@
     },
     {
       "id": "ord-1792742834368",
-      "status": "ordered",
+      "status": "received",
       "itemMode": "existing",
       "inventoryItemId": "itm-CSV-0123",
       "inventoryUnit": "unités",
       "itemName": "XTT Cell Proliferation Kit II",
       "requestedQuantity": 2,
-      "receivedQuantity": 0,
+      "receivedQuantity": 2,
       "priority": "pas urgent",
       "notes": "",
       "requestedBy": "Enora",
@@ -22545,9 +22545,9 @@
       "orderedBy": "Enora",
       "orderedAt": "02/12/2026 14:43",
       "orderedAtRaw": "2026-12-02T13:43:57.054Z",
-      "receivedBy": "",
-      "receivedAt": "",
-      "receivedAtRaw": "",
+      "receivedBy": "Enora",
+      "receivedAt": "09/12/2026 14:29",
+      "receivedAtRaw": "2026-12-09T13:29:16.965Z",
       "newItemData": null,
       "modifiedAtRaw": "2026-10-26T12:48:56.778Z",
       "modifiedBy": "Enora"
@@ -41348,6 +41348,12 @@
     }
   ],
   "history": [
+    {
+      "date": "09/12/2026 14:29",
+      "user": "Enora",
+      "action": "Commande reçue",
+      "detail": "Enora a marqué XTT Cell Proliferation Kit II comme arrivé."
+    },
     {
       "date": "09/12/2026 14:28",
       "user": "Enora",

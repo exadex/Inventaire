@@ -22691,13 +22691,13 @@
     },
     {
       "id": "ord-1791882625653",
-      "status": "ordered",
+      "status": "received",
       "itemMode": "existing",
       "inventoryItemId": "itm-CSV-0068",
       "inventoryUnit": "Boites",
       "itemName": "Gants L2 - S",
       "requestedQuantity": 5,
-      "receivedQuantity": 0,
+      "receivedQuantity": 5,
       "priority": "pas urgent",
       "notes": "",
       "requestedBy": "Elina",
@@ -22706,9 +22706,9 @@
       "orderedBy": "Enora",
       "orderedAt": "02/12/2026 15:05",
       "orderedAtRaw": "2026-12-02T14:05:48.618Z",
-      "receivedBy": "",
-      "receivedAt": "",
-      "receivedAtRaw": "",
+      "receivedBy": "Enora",
+      "receivedAt": "09/12/2026 14:25",
+      "receivedAtRaw": "2026-12-09T13:25:58.046Z",
       "newItemData": null
     },
     {
@@ -41323,6 +41323,12 @@
     }
   ],
   "history": [
+    {
+      "date": "09/12/2026 14:25",
+      "user": "Enora",
+      "action": "Commande reçue",
+      "detail": "Enora a marqué Gants L2 - S comme arrivé."
+    },
     {
       "date": "09/12/2026 14:25",
       "user": "Enora",

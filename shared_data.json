@@ -2389,7 +2389,7 @@
       "id": "web-1787650981533",
       "name": "Plaque 48 puits - Dutscher",
       "category": "Procédé ExAdEx L2",
-      "quantity": 2,
+      "quantity": 4,
       "unit": "cartons",
       "minStock": 0,
       "usageProfile": "routine",
@@ -2453,7 +2453,7 @@
         "closedByLocation": [
           {
             "location": "Réserve",
-            "quantity": 2
+            "quantity": 4
           }
         ],
         "closedContainers": [
@@ -2481,6 +2481,32 @@
             "createdAt": "2026-08-25T09:43:01.533Z",
             "updatedAt": "2026-08-25T09:43:01.533Z",
             "updatedBy": "Caroline",
+            "version": 1
+          },
+          {
+            "id": "closed-container-mxg69fy6-3187175985-4001648583",
+            "label": "carton fermé nº3",
+            "location": "Réserve",
+            "remaining": 50,
+            "capacity": 50,
+            "unitKey": "plaque",
+            "status": "closed",
+            "createdAt": "2026-12-09T13:36:44.285Z",
+            "updatedAt": "2026-12-09T13:36:44.285Z",
+            "updatedBy": "enora",
+            "version": 1
+          },
+          {
+            "id": "closed-container-mxg69fy6-1431745847-1840890297",
+            "label": "carton fermé nº4",
+            "location": "Réserve",
+            "remaining": 50,
+            "capacity": 50,
+            "unitKey": "plaque",
+            "status": "closed",
+            "createdAt": "2026-12-09T13:36:44.285Z",
+            "updatedAt": "2026-12-09T13:36:44.285Z",
+            "updatedBy": "enora",
             "version": 1
           }
         ],
@@ -22550,7 +22576,23 @@
       "receivedBy": "Enora",
       "receivedAt": "09/12/2026 14:27",
       "receivedAtRaw": "2026-12-09T13:27:17.401Z",
-      "newItemData": null
+      "newItemData": null,
+      "inventoryReceiptTargetQuantity": 2,
+      "addedToInventoryQuantity": 2,
+      "addedToInventory": true,
+      "addedToInventoryAtRaw": "2026-12-09T13:36:44.286Z",
+      "addedToInventoryAt": "09/12/2026 14:36",
+      "inventoryReceiptOperations": [
+        {
+          "operationId": "order-receipt-ord-1793017506262-1796823402720-yz8ik1lc96r",
+          "quantity": 2,
+          "before": 2,
+          "after": 4,
+          "at": "2026-12-09T13:36:44.286Z",
+          "user": "Enora",
+          "orderId": "ord-1793017506262"
+        }
+      ]
     },
     {
       "id": "ord-1793013128876",
@@ -41432,6 +41474,18 @@
     {
       "date": "09/12/2026 14:36",
       "action": "Réception de commande",
+      "detail": "Réception de commande : stock 2 → 4 (+2) · Commande ord-1793017506262",
+      "user": "Enora",
+      "itemId": "web-1787650981533",
+      "orderId": "ord-1793017506262",
+      "operationId": "order-receipt-ord-1793017506262-1796823402720-yz8ik1lc96r",
+      "before": 2,
+      "quantity": 2,
+      "after": 4
+    },
+    {
+      "date": "09/12/2026 14:36",
+      "action": "Réception de commande",
       "detail": "Réception de commande : stock 2.5 → 4.5 (+2) · Commande ord-1793017798690",
       "user": "Enora",
       "itemId": "itm-web-1783931436295-yln0s3",
@@ -58334,6 +58388,49 @@
       "correctionReason": "",
       "orderId": "ord-1793017798690",
       "orderReference": "ord-1793017798690"
+    },
+    {
+      "id": "movement-mxg69fy6-4173304385-3641306825",
+      "operationId": "order-receipt-ord-1793017506262-1796823402720-yz8ik1lc96r",
+      "itemId": "web-1787650981533",
+      "timestamp": "2026-12-09T13:36:44.286Z",
+      "userId": "enora",
+      "userName": "Enora",
+      "userEmoji": "🧪",
+      "userInitials": "",
+      "type": "order_received",
+      "entityType": "item",
+      "entityId": "",
+      "containerId": "",
+      "containerLabel": "",
+      "containerStatusBefore": "",
+      "containerStatusAfter": "",
+      "beforeQuantity": null,
+      "afterQuantity": null,
+      "beforeCapacity": null,
+      "afterCapacity": null,
+      "unitBefore": "",
+      "unitAfter": "",
+      "unitStatesBefore": null,
+      "unitStatesAfter": null,
+      "automatic": false,
+      "automaticOpen": false,
+      "automaticFinish": false,
+      "containerTransitions": [],
+      "preparationId": "",
+      "before": 2,
+      "after": 4,
+      "quantity": 2,
+      "difference": 2,
+      "unit": "",
+      "sourceEquivalentConsumed": 0,
+      "sourceUnit": "",
+      "fromLocation": "",
+      "toLocation": "Réserve",
+      "comment": "Réception de commande — Stock 2 → 4 (+2) — Commande ord-1793017506262",
+      "correctionReason": "",
+      "orderId": "ord-1793017506262",
+      "orderReference": "ord-1793017506262"
     }
   ],
   "sourcingPatients": [],
@@ -59163,5 +59260,5 @@
     "iv": "frNcX9CjeDYhX8Cw",
     "verifier": "GJAbEL/M9X7H9mcx+LWX4TDXKpSk+/UIUfa4m95aTN6iwpXZHu2F2863qskIAuDayj7Yiu1NziGcog=="
   },
-  "updatedAt": "2026-12-09T13:36:26.421Z"
+  "updatedAt": "2026-12-09T13:36:44.286Z"
 }

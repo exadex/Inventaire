@@ -22109,13 +22109,13 @@
     },
     {
       "id": "ord-1793018524226",
-      "status": "ordered",
+      "status": "received",
       "itemMode": "existing",
       "inventoryItemId": "itm-CSV-0023",
       "inventoryUnit": "Boite",
       "itemName": "Bouchon Luer Lock",
       "requestedQuantity": 2,
-      "receivedQuantity": 0,
+      "receivedQuantity": 2,
       "priority": "pas urgent",
       "notes": "",
       "requestedBy": "Enora",
@@ -22124,9 +22124,9 @@
       "orderedBy": "Enora",
       "orderedAt": "02/12/2026 15:05",
       "orderedAtRaw": "2026-12-02T14:05:48.618Z",
-      "receivedBy": "",
-      "receivedAt": "",
-      "receivedAtRaw": "",
+      "receivedBy": "Enora",
+      "receivedAt": "09/12/2026 14:26",
+      "receivedAtRaw": "2026-12-09T13:26:44.836Z",
       "newItemData": null,
       "modifiedAtRaw": "2026-10-26T15:02:37.248Z",
       "modifiedBy": "Elina"
@@ -41323,6 +41323,12 @@
     }
   ],
   "history": [
+    {
+      "date": "09/12/2026 14:26",
+      "user": "Enora",
+      "action": "Commande reçue",
+      "detail": "Enora a marqué Bouchon Luer Lock comme arrivé."
+    },
     {
       "date": "09/12/2026 14:26",
       "user": "Enora",

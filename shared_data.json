@@ -6745,7 +6745,7 @@
       "id": "itm-CSV-0071",
       "name": "Gants - S",
       "category": "Procédé ExAdEx L2",
-      "quantity": 0,
+      "quantity": 5,
       "unit": "Boite",
       "minStock": 0,
       "location": "Bureau",
@@ -22819,7 +22819,23 @@
       "receivedAtRaw": "2026-12-09T13:25:46.067Z",
       "newItemData": null,
       "modifiedAtRaw": "2026-10-28T08:36:07.521Z",
-      "modifiedBy": "Enora"
+      "modifiedBy": "Enora",
+      "inventoryReceiptTargetQuantity": 5,
+      "addedToInventoryQuantity": 5,
+      "addedToInventory": true,
+      "addedToInventoryAtRaw": "2026-12-09T13:37:01.797Z",
+      "addedToInventoryAt": "09/12/2026 14:37",
+      "inventoryReceiptOperations": [
+        {
+          "operationId": "order-receipt-ord-1791882780771-1796823420291-xhxvdt4x91",
+          "quantity": 5,
+          "before": 0,
+          "after": 5,
+          "at": "2026-12-09T13:37:01.797Z",
+          "user": "Enora",
+          "orderId": "ord-1791882780771"
+        }
+      ]
     },
     {
       "id": "ord-1791882625653",
@@ -41472,6 +41488,18 @@
   ],
   "history": [
     {
+      "date": "09/12/2026 14:37",
+      "action": "Réception de commande",
+      "detail": "Réception de commande : stock 0 → 5 (+5) · Commande ord-1791882780771",
+      "user": "Enora",
+      "itemId": "itm-CSV-0071",
+      "orderId": "ord-1791882780771",
+      "operationId": "order-receipt-ord-1791882780771-1796823420291-xhxvdt4x91",
+      "before": 0,
+      "quantity": 5,
+      "after": 5
+    },
+    {
       "date": "09/12/2026 14:36",
       "action": "Réception de commande",
       "detail": "Réception de commande : stock 2 → 4 (+2) · Commande ord-1793017506262",
@@ -58431,6 +58459,49 @@
       "correctionReason": "",
       "orderId": "ord-1793017506262",
       "orderReference": "ord-1793017506262"
+    },
+    {
+      "id": "movement-mxg69tgl-1795377369-1151734724",
+      "operationId": "order-receipt-ord-1791882780771-1796823420291-xhxvdt4x91",
+      "itemId": "itm-CSV-0071",
+      "timestamp": "2026-12-09T13:37:01.797Z",
+      "userId": "enora",
+      "userName": "Enora",
+      "userEmoji": "🧪",
+      "userInitials": "",
+      "type": "order_received",
+      "entityType": "item",
+      "entityId": "",
+      "containerId": "",
+      "containerLabel": "",
+      "containerStatusBefore": "",
+      "containerStatusAfter": "",
+      "beforeQuantity": null,
+      "afterQuantity": null,
+      "beforeCapacity": null,
+      "afterCapacity": null,
+      "unitBefore": "",
+      "unitAfter": "",
+      "unitStatesBefore": null,
+      "unitStatesAfter": null,
+      "automatic": false,
+      "automaticOpen": false,
+      "automaticFinish": false,
+      "containerTransitions": [],
+      "preparationId": "",
+      "before": 0,
+      "after": 5,
+      "quantity": 5,
+      "difference": 5,
+      "unit": "boîtes",
+      "sourceEquivalentConsumed": 0,
+      "sourceUnit": "",
+      "fromLocation": "",
+      "toLocation": "",
+      "comment": "Réception de commande — Stock 0 → 5 (+5) — Commande ord-1791882780771",
+      "correctionReason": "",
+      "orderId": "ord-1791882780771",
+      "orderReference": "ord-1791882780771"
     }
   ],
   "sourcingPatients": [],
@@ -59260,5 +59331,5 @@
     "iv": "frNcX9CjeDYhX8Cw",
     "verifier": "GJAbEL/M9X7H9mcx+LWX4TDXKpSk+/UIUfa4m95aTN6iwpXZHu2F2863qskIAuDayj7Yiu1NziGcog=="
   },
-  "updatedAt": "2026-12-09T13:36:44.286Z"
+  "updatedAt": "2026-12-09T13:37:01.797Z"
 }

@@ -2399,10 +2399,17 @@
           "roomId": "room-reserve",
           "locationId": null,
           "sublocationId": null
+        },
+        {
+          "id": "placement-3e2a59c9-c9dc-43d7-acea-fdfd478b75c9",
+          "roomId": "room-culture-l1",
+          "locationId": "location-393c2f65-430c-41a3-b9be-8fdfaf9b9eef",
+          "sublocationId": null
         }
       ],
       "locations": [
-        "Réserve"
+        "Réserve",
+        "Culture L1"
       ],
       "location": "Réserve",
       "tags": [
@@ -10419,8 +10426,7 @@
       "minStock": 1,
       "location": "Réserve",
       "locations": [
-        "Réserve",
-        "Laboratoire → Placards"
+        "Réserve"
       ],
       "tags": [
         "Pipette"
@@ -41520,6 +41526,12 @@
   ],
   "history": [
     {
+      "date": "09/12/2026 14:39",
+      "user": "Enora",
+      "action": "Item modifié",
+      "detail": "Enora a modifié Plaque 48 puits - Dutscher."
+    },
+    {
       "date": "09/12/2026 14:37",
       "action": "Réception de commande",
       "detail": "Réception de commande : stock 0 → 1 (+1) · Commande ord-1793019441837",
@@ -59473,5 +59485,5 @@
     "iv": "frNcX9CjeDYhX8Cw",
     "verifier": "GJAbEL/M9X7H9mcx+LWX4TDXKpSk+/UIUfa4m95aTN6iwpXZHu2F2863qskIAuDayj7Yiu1NziGcog=="
   },
-  "updatedAt": "2026-12-09T13:37:56.857Z"
+  "updatedAt": "2026-12-09T13:39:28.316Z"
 }

@@ -15070,7 +15070,7 @@
       "id": "itm-web-1783931436295-f3pe9l",
       "name": "OneScript RT Mix for qPCR w/gDNAOut (OwiScript)",
       "category": "Biomol",
-      "quantity": 4,
+      "quantity": 7,
       "unit": "unités",
       "minStock": 0,
       "location": "-20°C blanc labo",
@@ -22128,7 +22128,23 @@
       "receivedAtRaw": "2026-12-10T11:55:04.810Z",
       "newItemData": null,
       "modifiedAtRaw": "2026-10-28T08:38:04.867Z",
-      "modifiedBy": "Enora"
+      "modifiedBy": "Enora",
+      "inventoryReceiptTargetQuantity": 3,
+      "addedToInventoryQuantity": 3,
+      "addedToInventory": true,
+      "addedToInventoryAtRaw": "2026-12-10T11:55:29.705Z",
+      "addedToInventoryAt": "10/12/2026 12:55",
+      "inventoryReceiptOperations": [
+        {
+          "operationId": "order-receipt-ord-1793023386396-1796903728658-ohpf8w5b52n",
+          "quantity": 3,
+          "before": 4,
+          "after": 7,
+          "at": "2026-12-10T11:55:29.705Z",
+          "user": "Enora",
+          "orderId": "ord-1793023386396"
+        }
+      ]
     },
     {
       "id": "ord-1793019441837",
@@ -41558,6 +41574,18 @@
     {
       "date": "10/12/2026 12:55",
       "action": "Réception de commande",
+      "detail": "Réception de commande : stock 4 → 7 (+3) · Commande ord-1793023386396",
+      "user": "Enora",
+      "itemId": "itm-web-1783931436295-f3pe9l",
+      "orderId": "ord-1793023386396",
+      "operationId": "order-receipt-ord-1793023386396-1796903728658-ohpf8w5b52n",
+      "before": 4,
+      "quantity": 3,
+      "after": 7
+    },
+    {
+      "date": "10/12/2026 12:55",
+      "action": "Réception de commande",
       "detail": "Réception de commande : stock 4 → 9 (+5) · Commande ord-1793023740065",
       "user": "Enora",
       "itemId": "itm-web-1783931436295-005quu",
@@ -58765,6 +58793,49 @@
       "correctionReason": "",
       "orderId": "ord-1793023740065",
       "orderReference": "ord-1793023740065"
+    },
+    {
+      "id": "movement-mxhi33ft-2570514004-655970135",
+      "operationId": "order-receipt-ord-1793023386396-1796903728658-ohpf8w5b52n",
+      "itemId": "itm-web-1783931436295-f3pe9l",
+      "timestamp": "2026-12-10T11:55:29.705Z",
+      "userId": "enora",
+      "userName": "Enora",
+      "userEmoji": "🧪",
+      "userInitials": "",
+      "type": "order_received",
+      "entityType": "item",
+      "entityId": "",
+      "containerId": "",
+      "containerLabel": "",
+      "containerStatusBefore": "",
+      "containerStatusAfter": "",
+      "beforeQuantity": null,
+      "afterQuantity": null,
+      "beforeCapacity": null,
+      "afterCapacity": null,
+      "unitBefore": "",
+      "unitAfter": "",
+      "unitStatesBefore": null,
+      "unitStatesAfter": null,
+      "automatic": false,
+      "automaticOpen": false,
+      "automaticFinish": false,
+      "containerTransitions": [],
+      "preparationId": "",
+      "before": 4,
+      "after": 7,
+      "quantity": 3,
+      "difference": 3,
+      "unit": "unités",
+      "sourceEquivalentConsumed": 0,
+      "sourceUnit": "",
+      "fromLocation": "",
+      "toLocation": "",
+      "comment": "Réception de commande — Stock 4 → 7 (+3) — Commande ord-1793023386396",
+      "correctionReason": "",
+      "orderId": "ord-1793023386396",
+      "orderReference": "ord-1793023386396"
     }
   ],
   "sourcingPatients": [],
@@ -59594,5 +59665,5 @@
     "iv": "frNcX9CjeDYhX8Cw",
     "verifier": "GJAbEL/M9X7H9mcx+LWX4TDXKpSk+/UIUfa4m95aTN6iwpXZHu2F2863qskIAuDayj7Yiu1NziGcog=="
   },
-  "updatedAt": "2026-12-10T11:55:20.798Z"
+  "updatedAt": "2026-12-10T11:55:29.705Z"
 }

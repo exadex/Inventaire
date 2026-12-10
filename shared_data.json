@@ -22068,13 +22068,13 @@
     },
     {
       "id": "ord-1793023740065",
-      "status": "ordered",
+      "status": "received",
       "itemMode": "existing",
       "inventoryItemId": "itm-web-1783931436295-005quu",
       "inventoryUnit": "unités",
       "itemName": "ONEGreen FAST qPCR Premix (sybr green)",
       "requestedQuantity": 5,
-      "receivedQuantity": 0,
+      "receivedQuantity": 5,
       "priority": "pas urgent",
       "notes": "",
       "requestedBy": "Elina",
@@ -22083,9 +22083,9 @@
       "orderedBy": "Enora",
       "orderedAt": "03/12/2026 10:21",
       "orderedAtRaw": "2026-12-03T09:21:07.758Z",
-      "receivedBy": "",
-      "receivedAt": "",
-      "receivedAtRaw": "",
+      "receivedBy": "Enora",
+      "receivedAt": "10/12/2026 12:54",
+      "receivedAtRaw": "2026-12-10T11:54:57.363Z",
       "newItemData": null,
       "modifiedAtRaw": "2026-10-28T08:37:32.358Z",
       "modifiedBy": "Enora"
@@ -41539,6 +41539,12 @@
     }
   ],
   "history": [
+    {
+      "date": "10/12/2026 12:54",
+      "user": "Enora",
+      "action": "Commande reçue",
+      "detail": "Enora a marqué ONEGreen FAST qPCR Premix (sybr green) comme arrivé."
+    },
     {
       "date": "09/12/2026 14:40",
       "user": "Enora",

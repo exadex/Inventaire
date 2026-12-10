@@ -22092,13 +22092,13 @@
     },
     {
       "id": "ord-1793023386396",
-      "status": "ordered",
+      "status": "received",
       "itemMode": "existing",
       "inventoryItemId": "itm-web-1783931436295-f3pe9l",
       "inventoryUnit": "unités",
       "itemName": "OneScript RT Mix for qPCR w/gDNAOut (OwiScript)",
       "requestedQuantity": 3,
-      "receivedQuantity": 0,
+      "receivedQuantity": 3,
       "priority": "pas urgent",
       "notes": "",
       "requestedBy": "Elina",
@@ -22107,9 +22107,9 @@
       "orderedBy": "Enora",
       "orderedAt": "03/12/2026 10:21",
       "orderedAtRaw": "2026-12-03T09:21:07.758Z",
-      "receivedBy": "",
-      "receivedAt": "",
-      "receivedAtRaw": "",
+      "receivedBy": "Enora",
+      "receivedAt": "10/12/2026 12:55",
+      "receivedAtRaw": "2026-12-10T11:55:04.810Z",
       "newItemData": null,
       "modifiedAtRaw": "2026-10-28T08:38:04.867Z",
       "modifiedBy": "Enora"
@@ -41539,6 +41539,12 @@
     }
   ],
   "history": [
+    {
+      "date": "10/12/2026 12:55",
+      "user": "Enora",
+      "action": "Commande reçue",
+      "detail": "Enora a marqué OneScript RT Mix for qPCR w/gDNAOut (OwiScript) comme arrivé."
+    },
     {
       "date": "10/12/2026 12:54",
       "user": "Enora",

@@ -15613,7 +15613,7 @@
       "id": "itm-web-1783931436295-005quu",
       "name": "ONEGreen FAST qPCR Premix (sybr green)",
       "category": "Biomol",
-      "quantity": 4,
+      "quantity": 9,
       "unit": "unités",
       "minStock": 0,
       "location": "-80°C",
@@ -15665,15 +15665,15 @@
         "trackingUnit": "unités",
         "quantityStep": 1,
         "precision": 0,
-        "closedByLocation": [],
-        "closedContainers": [],
-        "openContainers": [],
         "unitStates": {
           "closed": 4,
           "open": 0,
           "updatedAt": "2026-10-26T14:06:23.047Z",
           "updatedBy": "elina"
-        }
+        },
+        "closedByLocation": [],
+        "closedContainers": [],
+        "openContainers": []
       },
       "aliquotTracking": {
         "version": 1,
@@ -22088,7 +22088,23 @@
       "receivedAtRaw": "2026-12-10T11:54:57.363Z",
       "newItemData": null,
       "modifiedAtRaw": "2026-10-28T08:37:32.358Z",
-      "modifiedBy": "Enora"
+      "modifiedBy": "Enora",
+      "inventoryReceiptTargetQuantity": 5,
+      "addedToInventoryQuantity": 5,
+      "addedToInventory": true,
+      "addedToInventoryAtRaw": "2026-12-10T11:55:20.798Z",
+      "addedToInventoryAt": "10/12/2026 12:55",
+      "inventoryReceiptOperations": [
+        {
+          "operationId": "order-receipt-ord-1793023740065-1796903719796-mkezjqeltkm",
+          "quantity": 5,
+          "before": 4,
+          "after": 9,
+          "at": "2026-12-10T11:55:20.798Z",
+          "user": "Enora",
+          "orderId": "ord-1793023740065"
+        }
+      ]
     },
     {
       "id": "ord-1793023386396",
@@ -41541,6 +41557,18 @@
   "history": [
     {
       "date": "10/12/2026 12:55",
+      "action": "Réception de commande",
+      "detail": "Réception de commande : stock 4 → 9 (+5) · Commande ord-1793023740065",
+      "user": "Enora",
+      "itemId": "itm-web-1783931436295-005quu",
+      "orderId": "ord-1793023740065",
+      "operationId": "order-receipt-ord-1793023740065-1796903719796-mkezjqeltkm",
+      "before": 4,
+      "quantity": 5,
+      "after": 9
+    },
+    {
+      "date": "10/12/2026 12:55",
       "user": "Enora",
       "action": "Commande reçue",
       "detail": "Enora a marqué OneScript RT Mix for qPCR w/gDNAOut (OwiScript) comme arrivé."
@@ -58694,6 +58722,49 @@
       "correctionReason": "",
       "orderId": "ord-1793019441837",
       "orderReference": "ord-1793019441837"
+    },
+    {
+      "id": "movement-mxhi2wke-4146679136-1872593001",
+      "operationId": "order-receipt-ord-1793023740065-1796903719796-mkezjqeltkm",
+      "itemId": "itm-web-1783931436295-005quu",
+      "timestamp": "2026-12-10T11:55:20.798Z",
+      "userId": "enora",
+      "userName": "Enora",
+      "userEmoji": "🧪",
+      "userInitials": "",
+      "type": "order_received",
+      "entityType": "item",
+      "entityId": "",
+      "containerId": "",
+      "containerLabel": "",
+      "containerStatusBefore": "",
+      "containerStatusAfter": "",
+      "beforeQuantity": null,
+      "afterQuantity": null,
+      "beforeCapacity": null,
+      "afterCapacity": null,
+      "unitBefore": "",
+      "unitAfter": "",
+      "unitStatesBefore": null,
+      "unitStatesAfter": null,
+      "automatic": false,
+      "automaticOpen": false,
+      "automaticFinish": false,
+      "containerTransitions": [],
+      "preparationId": "",
+      "before": 4,
+      "after": 9,
+      "quantity": 5,
+      "difference": 5,
+      "unit": "unités",
+      "sourceEquivalentConsumed": 0,
+      "sourceUnit": "",
+      "fromLocation": "",
+      "toLocation": "",
+      "comment": "Réception de commande — Stock 4 → 9 (+5) — Commande ord-1793023740065",
+      "correctionReason": "",
+      "orderId": "ord-1793023740065",
+      "orderReference": "ord-1793023740065"
     }
   ],
   "sourcingPatients": [],
@@ -59523,5 +59594,5 @@
     "iv": "frNcX9CjeDYhX8Cw",
     "verifier": "GJAbEL/M9X7H9mcx+LWX4TDXKpSk+/UIUfa4m95aTN6iwpXZHu2F2863qskIAuDayj7Yiu1NziGcog=="
   },
-  "updatedAt": "2026-12-09T13:40:58.335Z"
+  "updatedAt": "2026-12-10T11:55:20.798Z"
 }

@@ -1,0 +1,1448 @@
+[
+  {
+    "date": "13/10/2026 16:09",
+    "user": "Elina",
+    "action": "Contact modifié",
+    "detail": "Elina a modifié le contact Dutscher."
+  },
+  {
+    "date": "13/10/2026 16:06",
+    "user": "Elina",
+    "action": "Demande supprimée",
+    "detail": "Elina a supprimé la demande pour test."
+  },
+  {
+    "date": "13/10/2026 16:06",
+    "user": "Elina",
+    "action": "Commande rouverte",
+    "detail": "Elina a renvoyé test vers \"À demander\"."
+  },
+  {
+    "date": "13/10/2026 16:06",
+    "user": "Elina",
+    "action": "Réception annulée",
+    "detail": "Elina a renvoyé test vers \"Commandé\"."
+  },
+  {
+    "date": "13/10/2026 16:05",
+    "user": "Elina",
+    "action": "Commande reçue",
+    "detail": "Elina a marqué test comme arrivé."
+  },
+  {
+    "date": "13/10/2026 16:05",
+    "user": "Elina",
+    "action": "Commande effectuée",
+    "detail": "Elina a marqué test comme commandé."
+  },
+  {
+    "date": "13/10/2026 16:04",
+    "user": "Elina",
+    "action": "Demande créée",
+    "detail": "Elina a créé une demande pour test."
+  },
+  {
+    "date": "13/10/2026 15:58",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Zymoclean Gel RNA Recovery Kit w/ Zymo-Spin IC Columns (Capped) 50 preps."
+  },
+  {
+    "date": "13/10/2026 15:55",
+    "user": "Elina",
+    "action": "Item supprimé",
+    "detail": "Elina a supprimé herpes de l'inventaire."
+  },
+  {
+    "date": "13/10/2026 15:32",
+    "user": "Elina",
+    "action": "Demande créée",
+    "detail": "Elina a créé une demande pour Cones filtrés 20uL."
+  },
+  {
+    "date": "13/10/2026 15:31",
+    "user": "Elina",
+    "action": "Demande créée",
+    "detail": "Elina a créé une demande pour Cones non filtrés 200µL."
+  },
+  {
+    "date": "13/10/2026 15:31",
+    "user": "Elina",
+    "action": "Demande créée",
+    "detail": "Elina a créé une demande pour Cones filtrés 200µL."
+  },
+  {
+    "date": "13/10/2026 15:30",
+    "user": "Elina",
+    "action": "Demande créée",
+    "detail": "Elina a créé une demande pour Cones non-filtrés 10µL."
+  },
+  {
+    "date": "13/10/2026 15:29",
+    "user": "Elina",
+    "action": "Demande créée",
+    "detail": "Elina a créé une demande pour cônes 10uL filtrés."
+  },
+  {
+    "date": "13/10/2026 15:28",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Cones filtrés 20uL."
+  },
+  {
+    "date": "13/10/2026 15:21",
+    "user": "Elina",
+    "action": "Demande créée",
+    "detail": "Elina a créé une demande pour cliptip 300 ext low retention."
+  },
+  {
+    "date": "13/10/2026 15:20",
+    "user": "Elina",
+    "action": "Demande supprimée",
+    "detail": "Elina a supprimé la demande pour cliptip 300 ext low retention."
+  },
+  {
+    "date": "13/10/2026 15:02",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Cones non-filtrés 10µL."
+  },
+  {
+    "date": "13/10/2026 15:01",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Cones non-filtrés 1000µL."
+  },
+  {
+    "date": "13/10/2026 14:24",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié cell disques."
+  },
+  {
+    "id": "history-operation-mv6ikn1j-570075378-2672737788",
+    "operationId": "operation-mv6ikn1j-570075378-2672737788",
+    "date": "13/10/2026 12:04",
+    "action": "Comptage / Ajustement",
+    "detail": "Elina · Seringue 10ml · Stock précédent : 1 carton · Stock compté : 3 carton · Écart : +2 carton · Note : Inventaire 13/10/2026",
+    "user": "Elina",
+    "itemId": "itm-CSV-0045",
+    "type": "recounted",
+    "previousQuantity": 1,
+    "countedQuantity": 3,
+    "difference": 2,
+    "unit": "carton",
+    "note": "Inventaire 13/10/2026"
+  },
+  {
+    "date": "13/10/2026 12:03",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Seringue 10ml."
+  },
+  {
+    "id": "history-operation-mv6iickd-3257263245-2419482389",
+    "operationId": "operation-mv6iickd-3257263245-2419482389",
+    "date": "13/10/2026 12:02",
+    "action": "Comptage / Ajustement",
+    "detail": "Elina · Seringue 10ml · Stock précédent : 3 carton · Stock compté : 1 carton · Écart : -2 carton · Note : Inventaire 13/10/26",
+    "user": "Elina",
+    "itemId": "itm-CSV-0045",
+    "type": "recounted",
+    "previousQuantity": 3,
+    "countedQuantity": 1,
+    "difference": -2,
+    "unit": "carton",
+    "note": "Inventaire 13/10/26"
+  },
+  {
+    "date": "13/10/2026 12:01",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Seringue 10ml."
+  },
+  {
+    "date": "13/10/2026 12:00",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Seringue 10ml."
+  },
+  {
+    "date": "13/10/2026 11:59",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Seringue 10ml."
+  },
+  {
+    "date": "13/10/2026 11:57",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Filtres 0,45 µm."
+  },
+  {
+    "date": "13/10/2026 11:56",
+    "user": "Elina",
+    "action": "Item supprimé",
+    "detail": "Elina a supprimé filtre 0,45 de l'inventaire."
+  },
+  {
+    "date": "13/10/2026 11:55",
+    "user": "Elina",
+    "action": "Item supprimé",
+    "detail": "Elina a supprimé Filtre - tamis cellulaire Pluristrainer. Porosité 60 de l'inventaire."
+  },
+  {
+    "date": "13/10/2026 11:55",
+    "user": "Elina",
+    "action": "Item supprimé",
+    "detail": "Elina a supprimé Galls microfibre filtre 2,5 cm de l'inventaire."
+  },
+  {
+    "date": "13/10/2026 11:54",
+    "user": "Elina",
+    "action": "Item supprimé",
+    "detail": "Elina a supprimé SERINGUE BD PLASTIPAK 3 PCS 20ml LUER LOCK STERILE GAMMA x192 de l'inventaire."
+  },
+  {
+    "date": "13/10/2026 11:53",
+    "user": "Elina",
+    "action": "Item supprimé",
+    "detail": "Elina a supprimé Seringue 100ml de l'inventaire."
+  },
+  {
+    "date": "13/10/2026 11:53",
+    "user": "Elina",
+    "action": "Item supprimé",
+    "detail": "Elina a supprimé Seringue 1ml soft jet de l'inventaire."
+  },
+  {
+    "id": "history-operation-mv6i5m5q-3563076563-1101229707",
+    "operationId": "operation-mv6i5m5q-3563076563-1101229707",
+    "date": "13/10/2026 11:52",
+    "action": "Comptage / Ajustement",
+    "detail": "Elina · Seringue 50mL - luer lock · Stock précédent : 1 cartons · Stock compté : 0,6 cartons · Écart : -0,4 cartons · Note : Inventaire du 13/10/2026",
+    "user": "Elina",
+    "itemId": "itm-CSV-0051",
+    "type": "recounted",
+    "previousQuantity": 1,
+    "countedQuantity": 0.6,
+    "difference": -0.4,
+    "unit": "cartons",
+    "note": "Inventaire du 13/10/2026"
+  },
+  {
+    "date": "13/10/2026 11:52",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Seringue 50mL - luer lock."
+  },
+  {
+    "date": "13/10/2026 11:49",
+    "user": "Elina",
+    "action": "Item supprimé",
+    "detail": "Elina a supprimé Seringues 3 pièces Luer Lock Euromedis*50 de l'inventaire."
+  },
+  {
+    "date": "13/10/2026 11:48",
+    "user": "Elina",
+    "action": "Item supprimé",
+    "detail": "Elina a supprimé Seringues 3 pièces luer lock 20 ml / bte de 50 de l'inventaire."
+  },
+  {
+    "id": "history-operation-mv6hzom7-1546447838-2473278373",
+    "operationId": "operation-mv6hzom7-1546447838-2473278373",
+    "date": "13/10/2026 11:48",
+    "action": "Comptage / Ajustement",
+    "detail": "Elina · Réservoir à réactifs · Stock précédent : 1 cartons · Stock compté : 0,56 cartons · Écart : -0,44 cartons · Note : Inventaire du 13/10/2026",
+    "user": "Elina",
+    "itemId": "web-1791884856174",
+    "type": "recounted",
+    "previousQuantity": 1,
+    "countedQuantity": 0.56,
+    "difference": -0.44,
+    "unit": "cartons",
+    "note": "Inventaire du 13/10/2026"
+  },
+  {
+    "date": "13/10/2026 11:47",
+    "user": "Elina",
+    "action": "Item ajouté",
+    "detail": "Elina a ajouté Réservoir à réactifs dans Biomol."
+  },
+  {
+    "date": "13/10/2026 11:46",
+    "user": "Elina",
+    "action": "Demande créée",
+    "detail": "Elina a créé une demande pour Falcon fac 15 mL."
+  },
+  {
+    "date": "13/10/2026 11:45",
+    "user": "Elina",
+    "action": "Demande supprimée",
+    "detail": "Elina a supprimé la demande pour Réservoir à réactifs."
+  },
+  {
+    "date": "13/10/2026 11:44",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Falcon 15."
+  },
+  {
+    "date": "13/10/2026 11:41",
+    "user": "Elina",
+    "action": "Demande créée",
+    "detail": "Elina a créé une demande pour Zymoclean Gel RNA Recovery Kit w/ Zymo-Spin IC Columns (Capped) 50 preps."
+  },
+  {
+    "date": "13/10/2026 11:40",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Zymoclean Gel RNA Recovery Kit w/ Zymo-Spin IC Columns (Capped) 50 preps."
+  },
+  {
+    "id": "history-operation-mv6hp8yz-1688838129-3813154428",
+    "operationId": "operation-mv6hp8yz-1688838129-3813154428",
+    "date": "13/10/2026 11:39",
+    "action": "Comptage / Ajustement",
+    "detail": "Elina · Zymoclean Gel RNA Recovery Kit w/ Zymo-Spin IC Columns (Capped) 50 preps · Stock précédent : 0 unités · Stock compté : 2 unités · Écart : +2 unités · Note : Inventaire du 13/10/2026",
+    "user": "Elina",
+    "itemId": "itm-web-1783931436295-cxs8eq",
+    "type": "recounted",
+    "previousQuantity": 0,
+    "countedQuantity": 2,
+    "difference": 2,
+    "unit": "unités",
+    "note": "Inventaire du 13/10/2026"
+  },
+  {
+    "id": "history-operation-mv6hojum-3700565691-2055610575",
+    "operationId": "operation-mv6hojum-3700565691-2055610575",
+    "date": "13/10/2026 11:39",
+    "action": "Comptage / Ajustement",
+    "detail": "Elina · plaques 96 puits fonds ronds · Stock précédent : 1 cartons · Stock compté : 0,43 cartons · Écart : -0,57 cartons · Note : Inventaire du 13/10/2026",
+    "user": "Elina",
+    "itemId": "web-1791884339893",
+    "type": "recounted",
+    "previousQuantity": 1,
+    "countedQuantity": 0.43,
+    "difference": -0.57,
+    "unit": "cartons",
+    "note": "Inventaire du 13/10/2026"
+  },
+  {
+    "date": "13/10/2026 11:38",
+    "user": "Elina",
+    "action": "Item ajouté",
+    "detail": "Elina a ajouté plaques 96 puits fonds ronds dans Qualité."
+  },
+  {
+    "date": "13/10/2026 11:37",
+    "user": "Elina",
+    "action": "Item supprimé",
+    "detail": "Elina a supprimé Plaque 96 puits applied OPTIQUE de l'inventaire."
+  },
+  {
+    "date": "13/10/2026 11:37",
+    "user": "Elina",
+    "action": "Item supprimé",
+    "detail": "Elina a supprimé Plaque optique 96 puits lecture rapide de l'inventaire."
+  },
+  {
+    "date": "13/10/2026 11:23",
+    "user": "Elina",
+    "action": "Item ajouté",
+    "detail": "Elina a ajouté Essuie-tout dans Procédé ExAdEx L2."
+  },
+  {
+    "id": "history-operation-mv6gziv5-325679021-2155403029",
+    "operationId": "operation-mv6gziv5-325679021-2155403029",
+    "date": "13/10/2026 11:19",
+    "action": "Comptage / Ajustement",
+    "detail": "Elina · Barrettes ELISA · Stock précédent : 0 Cartons · Stock compté : 2 Cartons · Écart : +2 Cartons · Note : Inventaire du 13/10/2026",
+    "user": "Elina",
+    "itemId": "itm-web-1783931436295-60n9jt",
+    "type": "recounted",
+    "previousQuantity": 0,
+    "countedQuantity": 2,
+    "difference": 2,
+    "unit": "Cartons",
+    "note": "Inventaire du 13/10/2026"
+  },
+  {
+    "date": "13/10/2026 11:19",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Barrettes ELISA."
+  },
+  {
+    "id": "history-operation-mv6gx4kj-2036170517-2478457352",
+    "operationId": "operation-mv6gx4kj-2036170517-2478457352",
+    "date": "13/10/2026 11:18",
+    "action": "Comptage / Ajustement",
+    "detail": "Elina · cliptip 300 ext low retention · Stock précédent : 1 cartons · Stock compté : 0,625 cartons · Écart : -0,375 cartons · Note : Inventaire du 13/10/2026",
+    "user": "Elina",
+    "itemId": "itm-CSV-0082",
+    "type": "recounted",
+    "previousQuantity": 1,
+    "countedQuantity": 0.625,
+    "difference": -0.375,
+    "unit": "cartons",
+    "note": "Inventaire du 13/10/2026"
+  },
+  {
+    "date": "13/10/2026 11:17",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié cliptip 300 ext low retention."
+  },
+  {
+    "date": "13/10/2026 11:15",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Gants L2 - M."
+  },
+  {
+    "date": "13/10/2026 11:15",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Gants - XS."
+  },
+  {
+    "date": "13/10/2026 11:15",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Gants - M."
+  },
+  {
+    "date": "13/10/2026 11:15",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Gants - L."
+  },
+  {
+    "date": "13/10/2026 11:14",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Gants L2 - L."
+  },
+  {
+    "date": "13/10/2026 11:14",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Gants - S."
+  },
+  {
+    "date": "13/10/2026 11:14",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Gants - taille S."
+  },
+  {
+    "date": "13/10/2026 11:14",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Gants - taille L."
+  },
+  {
+    "date": "13/10/2026 11:13",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Gants - taille M."
+  },
+  {
+    "id": "history-operation-mv6grfey-684071891-1171480310",
+    "operationId": "operation-mv6grfey-684071891-1171480310",
+    "date": "13/10/2026 11:13",
+    "action": "Comptage / Ajustement",
+    "detail": "Elina · Gants - taille L · Stock précédent : 4 unités · Stock compté : 0 unités · Écart : -4 unités · Note : Inventaire du 13/10/2026",
+    "user": "Elina",
+    "itemId": "itm-CSV-0073",
+    "type": "recounted",
+    "previousQuantity": 4,
+    "countedQuantity": 0,
+    "difference": -4,
+    "unit": "unités",
+    "note": "Inventaire du 13/10/2026"
+  },
+  {
+    "id": "history-operation-mv6gr758-2018553634-3936701397",
+    "operationId": "operation-mv6gr758-2018553634-3936701397",
+    "date": "13/10/2026 11:13",
+    "action": "Comptage / Ajustement",
+    "detail": "Elina · Gants - taille M · Stock précédent : 5 unités · Stock compté : 0 unités · Écart : -5 unités · Note : Inventaire du 13/10/2026",
+    "user": "Elina",
+    "itemId": "itm-CSV-0072",
+    "type": "recounted",
+    "previousQuantity": 5,
+    "countedQuantity": 0,
+    "difference": -5,
+    "unit": "unités",
+    "note": "Inventaire du 13/10/2026"
+  },
+  {
+    "date": "13/10/2026 11:13",
+    "user": "Elina",
+    "action": "Demande créée",
+    "detail": "Elina a créé une demande pour Gants - taille S."
+  },
+  {
+    "id": "history-operation-mv6gpvh2-15235640-3328956393",
+    "operationId": "operation-mv6gpvh2-15235640-3328956393",
+    "date": "13/10/2026 11:12",
+    "action": "Comptage / Ajustement",
+    "detail": "Elina · Gants - taille S · Stock précédent : 6 Boites · Stock compté : 0 Boites · Écart : -6 Boites · Note : Inventaire du 13/10/2026",
+    "user": "Elina",
+    "itemId": "itm-CSV-0071",
+    "type": "recounted",
+    "previousQuantity": 6,
+    "countedQuantity": 0,
+    "difference": -6,
+    "unit": "Boites",
+    "note": "Inventaire du 13/10/2026"
+  },
+  {
+    "date": "13/10/2026 11:12",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Gants - taille S."
+  },
+  {
+    "date": "13/10/2026 11:11",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Gants - taille XS."
+  },
+  {
+    "id": "history-operation-mv6gos74-2696720859-2024930414",
+    "operationId": "operation-mv6gos74-2696720859-2024930414",
+    "date": "13/10/2026 11:11",
+    "action": "Comptage / Ajustement",
+    "detail": "Elina · Gants - taille XS · Stock précédent : 3 unités · Stock compté : 0 unités · Écart : -3 unités · Note : Inventaire du 13/10/2026",
+    "user": "Elina",
+    "itemId": "itm-CSV-0070",
+    "type": "recounted",
+    "previousQuantity": 3,
+    "countedQuantity": 0,
+    "difference": -3,
+    "unit": "unités",
+    "note": "Inventaire du 13/10/2026"
+  },
+  {
+    "id": "history-operation-mv6go8mj-2221169736-3679165528",
+    "operationId": "operation-mv6go8mj-2221169736-3679165528",
+    "date": "13/10/2026 11:11",
+    "action": "Comptage / Ajustement",
+    "detail": "Elina · Gants L2 - XS · Stock précédent : 4 unités · Stock compté : 3 unités · Écart : -1 unités · Note : Inventaire du 13/10/2026",
+    "user": "Elina",
+    "itemId": "itm-CSV-0069",
+    "type": "recounted",
+    "previousQuantity": 4,
+    "countedQuantity": 3,
+    "difference": -1,
+    "unit": "unités",
+    "note": "Inventaire du 13/10/2026"
+  },
+  {
+    "date": "13/10/2026 11:10",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Gants L2 - XS."
+  },
+  {
+    "date": "13/10/2026 11:10",
+    "user": "Elina",
+    "action": "Demande créée",
+    "detail": "Elina a créé une demande pour Gants L2 - S."
+  },
+  {
+    "date": "13/10/2026 11:09",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Gants L2 - taille M."
+  },
+  {
+    "date": "13/10/2026 11:09",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Gants L2 - S."
+  },
+  {
+    "id": "history-operation-mv6glyft-1511723672-1729646645",
+    "operationId": "operation-mv6glyft-1511723672-1729646645",
+    "date": "13/10/2026 11:09",
+    "action": "Comptage / Ajustement",
+    "detail": "Elina · Gants L2 - S · Stock précédent : 6 unités · Stock compté : 3 unités · Écart : -3 unités · Note : Inventaire du 13/10/2026",
+    "user": "Elina",
+    "itemId": "itm-CSV-0068",
+    "type": "recounted",
+    "previousQuantity": 6,
+    "countedQuantity": 3,
+    "difference": -3,
+    "unit": "unités",
+    "note": "Inventaire du 13/10/2026"
+  },
+  {
+    "date": "13/10/2026 11:09",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Gants L2 - taille M."
+  },
+  {
+    "date": "13/10/2026 11:08",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Gants L2 - taille L."
+  },
+  {
+    "date": "13/10/2026 11:07",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Gants Chimiques - L."
+  },
+  {
+    "date": "13/10/2026 11:06",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Gants chimiques - M."
+  },
+  {
+    "id": "history-operation-mv6gic87-2346262602-1201471047",
+    "operationId": "operation-mv6gic87-2346262602-1201471047",
+    "date": "13/10/2026 11:06",
+    "action": "Comptage / Ajustement",
+    "detail": "Elina · Gants chimiques - S · Stock précédent : 2 boites · Stock compté : 0 boites · Écart : -2 boites · Note : Inventaire du 13/10/2026",
+    "user": "Elina",
+    "itemId": "itm-CSV-0074",
+    "type": "recounted",
+    "previousQuantity": 2,
+    "countedQuantity": 0,
+    "difference": -2,
+    "unit": "boites",
+    "note": "Inventaire du 13/10/2026"
+  },
+  {
+    "date": "13/10/2026 11:06",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Gants chimiques - S."
+  },
+  {
+    "date": "13/10/2026 11:05",
+    "user": "Elina",
+    "action": "Item ajouté",
+    "detail": "Elina a ajouté Gants chimiques - M dans Procédé ExAdEx L2."
+  },
+  {
+    "date": "13/10/2026 11:03",
+    "user": "Elina",
+    "action": "Item ajouté",
+    "detail": "Elina a ajouté Gants Chimiques - L dans Procédé ExAdEx L2."
+  },
+  {
+    "date": "13/10/2026 11:01",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Gants L2 - taille L."
+  },
+  {
+    "date": "13/10/2026 10:57",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Plaque 6 puits ULA Dutscher."
+  },
+  {
+    "id": "history-operation-mv6g2ha7-3974719034-1207013529",
+    "operationId": "operation-mv6g2ha7-3974719034-1207013529",
+    "date": "13/10/2026 10:54",
+    "action": "Comptage / Ajustement",
+    "detail": "Elina · Plaque Corning 24 puits ULA · Stock précédent : 1,458 cartons · Stock compté : 2,458 cartons · Écart : +1 cartons · Note : Inventaire du 13/10/2026",
+    "user": "Elina",
+    "itemId": "itm-web-1783931436295-qpxakb",
+    "type": "recounted",
+    "previousQuantity": 1.458333,
+    "countedQuantity": 2.458333,
+    "difference": 1,
+    "unit": "cartons",
+    "note": "Inventaire du 13/10/2026"
+  },
+  {
+    "date": "13/10/2026 10:53",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Plaque Corning 24 puits ULA."
+  },
+  {
+    "id": "history-operation-mv6fxo16-616822737-3800119387",
+    "operationId": "operation-mv6fxo16-616822737-3800119387",
+    "date": "13/10/2026 10:50",
+    "action": "Comptage / Ajustement",
+    "detail": "Elina · Plaques 96 puits ULA · Stock précédent : 1 cartons · Stock compté : 1,417 cartons · Écart : +0,417 cartons · Note : Inventaire du 13/10/2026",
+    "user": "Elina",
+    "itemId": "web-1791881388576",
+    "type": "recounted",
+    "previousQuantity": 1,
+    "countedQuantity": 1.416667,
+    "difference": 0.416667,
+    "unit": "cartons",
+    "note": "Inventaire du 13/10/2026"
+  },
+  {
+    "date": "13/10/2026 10:49",
+    "user": "Elina",
+    "action": "Item ajouté",
+    "detail": "Elina a ajouté Plaques 96 puits ULA dans Procédé ExAdEx L2."
+  },
+  {
+    "id": "history-operation-mv6frrqu-1760423295-2325313801",
+    "operationId": "operation-mv6frrqu-1760423295-2325313801",
+    "date": "13/10/2026 10:45",
+    "action": "Comptage / Ajustement",
+    "detail": "Elina · Seringue 20mL - BD 3P Cone luer Lock · Stock précédent : 2,5 cartons · Stock compté : 1,55 cartons · Écart : -0,95 cartons · Note : Inventaire du 13/10/2026",
+    "user": "Elina",
+    "itemId": "itm-CSV-0047",
+    "type": "recounted",
+    "previousQuantity": 2.5,
+    "countedQuantity": 1.55,
+    "difference": -0.95,
+    "unit": "cartons",
+    "note": "Inventaire du 13/10/2026"
+  },
+  {
+    "id": "history-operation-mv6fmogu-3812165086-3772049016",
+    "operationId": "operation-mv6fmogu-3812165086-3772049016",
+    "date": "13/10/2026 10:41",
+    "action": "Comptage / Ajustement",
+    "detail": "Elina · REDUCTEUR SU 1.4MM · Stock précédent : 5 Boites · Stock compté : 3 Boites · Écart : -2 Boites · Note : Inventaire du 13/10/2026",
+    "user": "Elina",
+    "itemId": "itm-CSV-0004",
+    "type": "recounted",
+    "previousQuantity": 5,
+    "countedQuantity": 3,
+    "difference": -2,
+    "unit": "Boites",
+    "note": "Inventaire du 13/10/2026"
+  },
+  {
+    "id": "history-operation-mv6fm85z-2417839007-1807516572",
+    "operationId": "operation-mv6fm85z-2417839007-1807516572",
+    "date": "13/10/2026 10:41",
+    "action": "Comptage / Ajustement",
+    "detail": "Elina · REDUCTEUR SU 1.2MM · Stock précédent : 3 boites · Stock compté : 4 boites · Écart : +1 boites · Note : Inventaire du 13/10/2026",
+    "user": "Elina",
+    "itemId": "web-1785252073452",
+    "type": "recounted",
+    "previousQuantity": 3,
+    "countedQuantity": 4,
+    "difference": 1,
+    "unit": "boites",
+    "note": "Inventaire du 13/10/2026"
+  },
+  {
+    "id": "history-operation-mv6flces-3160888040-143946130",
+    "operationId": "operation-mv6flces-3160888040-143946130",
+    "date": "13/10/2026 10:40",
+    "action": "Comptage / Ajustement",
+    "detail": "Elina · REDUCTEUR SU 2.4MM · Stock précédent : 6 Boites · Stock compté : 3 Boites · Écart : -3 Boites · Note : Inventaire du 13/10/2026",
+    "user": "Elina",
+    "itemId": "itm-CSV-0005",
+    "type": "recounted",
+    "previousQuantity": 6,
+    "countedQuantity": 3,
+    "difference": -3,
+    "unit": "Boites",
+    "note": "Inventaire du 13/10/2026"
+  },
+  {
+    "id": "history-operation-mv6fkze9-4175666829-2361097488",
+    "operationId": "operation-mv6fkze9-4175666829-2361097488",
+    "date": "13/10/2026 10:40",
+    "action": "Comptage / Ajustement",
+    "detail": "Elina · REDUCTEUR SU 1.2MM · Stock précédent : 5 boites · Stock compté : 3 boites · Écart : -2 boites · Note : Inventaire du 13/10/2026",
+    "user": "Elina",
+    "itemId": "web-1785252073452",
+    "type": "recounted",
+    "previousQuantity": 5,
+    "countedQuantity": 3,
+    "difference": -2,
+    "unit": "boites",
+    "note": "Inventaire du 13/10/2026"
+  },
+  {
+    "id": "history-operation-mv6f9ytq-1696839109-3298600745",
+    "operationId": "operation-mv6f9ytq-1696839109-3298600745",
+    "date": "13/10/2026 10:32",
+    "action": "Comptage / Ajustement",
+    "detail": "Elina · Bouchon Luer Lock · Stock précédent : 0 Boite · Stock compté : 2 Boite · Écart : +2 Boite · Note : Inventaire du 13/10/2026",
+    "user": "Elina",
+    "itemId": "itm-CSV-0023",
+    "type": "recounted",
+    "previousQuantity": 0,
+    "countedQuantity": 2,
+    "difference": 2,
+    "unit": "Boite",
+    "note": "Inventaire du 13/10/2026"
+  },
+  {
+    "date": "13/10/2026 10:27",
+    "user": "Elina",
+    "action": "Demande créée",
+    "detail": "Elina a créé une demande pour SupplementPack containing all media supplements as individual vials."
+  },
+  {
+    "date": "13/10/2026 10:15",
+    "user": "Elina",
+    "action": "Item supprimé",
+    "detail": "Elina a supprimé Bouchon BD Luer - Lok™ avec protection mâle/femelle de l'inventaire."
+  },
+  {
+    "date": "13/10/2026 10:15",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Bouchon Luer Lock."
+  },
+  {
+    "date": "13/10/2026 10:14",
+    "user": "Elina",
+    "action": "Item supprimé",
+    "detail": "Elina a supprimé BD luer lock caps de l'inventaire."
+  },
+  {
+    "date": "13/10/2026 10:14",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Bouchon Luer Lock."
+  },
+  {
+    "date": "13/10/2026 10:13",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Bouchon Luer Lock."
+  },
+  {
+    "date": "13/10/2026 10:12",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Bouchon Luer Lock."
+  },
+  {
+    "date": "13/10/2026 10:12",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Bouchon Luer Lock."
+  },
+  {
+    "date": "13/10/2026 10:10",
+    "user": "Elina",
+    "action": "Item supprimé",
+    "detail": "Elina a supprimé Bouchon ler lock st de l'inventaire."
+  },
+  {
+    "date": "13/10/2026 10:09",
+    "user": "Elina",
+    "action": "Item supprimé",
+    "detail": "Elina a supprimé BD Luer-Lok™ cap with membrane latex-free de l'inventaire."
+  },
+  {
+    "date": "13/10/2026 10:04",
+    "user": "Elina",
+    "action": "Contact ajouté",
+    "detail": "Elina a ajouté le contact Labo Plus."
+  },
+  {
+    "date": "13/10/2026 10:02",
+    "user": "Elina",
+    "action": "Item supprimé",
+    "detail": "Elina a supprimé Cones filtrés 1000µL Thermo de l'inventaire."
+  },
+  {
+    "date": "13/10/2026 10:01",
+    "user": "Elina",
+    "action": "Item supprimé",
+    "detail": "Elina a supprimé Plaques 48 puits de l'inventaire."
+  },
+  {
+    "date": "13/10/2026 09:57",
+    "user": "Elina",
+    "action": "Item supprimé",
+    "detail": "Elina a supprimé Microtube 0,5ml de l'inventaire."
+  },
+  {
+    "date": "13/10/2026 09:55",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié REDUCTEUR SU 1.4MM."
+  },
+  {
+    "date": "13/10/2026 09:55",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié REDUCTEUR SU 1.2MM."
+  },
+  {
+    "date": "13/10/2026 09:55",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié REDUCTEUR SU 2.4MM."
+  },
+  {
+    "date": "13/10/2026 09:53",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié REDUCTEUR SU 1.2MM."
+  },
+  {
+    "date": "13/10/2026 09:51",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Milieu de montage Fluoromount-G avec DAPI."
+  },
+  {
+    "date": "13/10/2026 09:49",
+    "user": "Elina",
+    "action": "Demande créée",
+    "detail": "Elina a créé une demande pour Qiazol."
+  },
+  {
+    "date": "13/10/2026 09:48",
+    "user": "Elina",
+    "action": "Demande créée",
+    "detail": "Elina a créé une demande pour Sabot de pesée."
+  },
+  {
+    "date": "13/10/2026 09:46",
+    "user": "Elina",
+    "action": "Demande supprimée",
+    "detail": "Elina a supprimé la demande pour Cupules de pesée."
+  },
+  {
+    "date": "13/10/2026 09:44",
+    "user": "Elina",
+    "action": "Demande créée",
+    "detail": "Elina a créé une demande pour Réservoir à réactifs."
+  },
+  {
+    "date": "13/10/2026 09:42",
+    "user": "Elina",
+    "action": "Demande supprimée",
+    "detail": "Elina a supprimé la demande pour Rack autoclavable."
+  },
+  {
+    "date": "13/10/2026 09:38",
+    "user": "Elina",
+    "action": "Demande créée",
+    "detail": "Elina a créé une demande pour Pipette multicanaux 200µL."
+  },
+  {
+    "date": "13/10/2026 09:33",
+    "user": "Elina",
+    "action": "Demande créée",
+    "detail": "Elina a créé une demande pour Rack autoclavable."
+  },
+  {
+    "date": "13/10/2026 09:32",
+    "user": "Elina",
+    "action": "Demande créée",
+    "detail": "Elina a créé une demande pour Cupules de pesée."
+  },
+  {
+    "date": "13/10/2026 09:31",
+    "user": "Elina",
+    "action": "Demande créée",
+    "detail": "Elina a créé une demande pour Milieu de montage Fluoromount-G avec DAPI."
+  },
+  {
+    "date": "13/10/2026 09:30",
+    "user": "Elina",
+    "action": "Item supprimé",
+    "detail": "Elina a supprimé Invitrogen™ eBioscience™ Fluoromount-G™, with DAPI de l'inventaire."
+  },
+  {
+    "date": "13/10/2026 09:28",
+    "user": "Elina",
+    "action": "Demande créée",
+    "detail": "Elina a créé une demande pour cliptip 300 ext low retention."
+  },
+  {
+    "date": "12/10/2026 15:46",
+    "user": "Elina",
+    "action": "Demande créée",
+    "detail": "Elina a créé une demande pour Cones non-filtrés 1000µL."
+  },
+  {
+    "date": "12/10/2026 15:45",
+    "user": "Elina",
+    "action": "Demande créée",
+    "detail": "Elina a créé une demande pour Cones filtrés 1000µL Sarstedt."
+  },
+  {
+    "date": "12/10/2026 15:41",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Cones filtrés 200µL."
+  },
+  {
+    "id": "history-operation-mv5alnz3-482217684-3468586370",
+    "operationId": "operation-mv5alnz3-482217684-3468586370",
+    "date": "12/10/2026 15:33",
+    "action": "Comptage / Ajustement",
+    "detail": "Elina · boites carrées · Stock précédent : 1 cartons · Stock compté : 1,475 cartons · Écart : +0,475 cartons · Note : Inventaire 12/10/2026",
+    "user": "Elina",
+    "itemId": "web-1791811954343",
+    "type": "recounted",
+    "previousQuantity": 1,
+    "countedQuantity": 1.475,
+    "difference": 0.475,
+    "unit": "cartons",
+    "note": "Inventaire 12/10/2026"
+  },
+  {
+    "date": "12/10/2026 15:32",
+    "user": "Elina",
+    "action": "Item ajouté",
+    "detail": "Elina a ajouté boites carrées dans Procédé ExAdEx L2."
+  },
+  {
+    "id": "history-operation-mv5agar6-1274258230-300119619",
+    "operationId": "operation-mv5agar6-1274258230-300119619",
+    "date": "12/10/2026 15:29",
+    "action": "Comptage / Ajustement",
+    "detail": "Elina · Cones filtrés 20uL · Stock précédent : 3 cartons · Stock compté : 2 cartons · Écart : -1 cartons · Note : Inventaire 12/10/2026",
+    "user": "Elina",
+    "itemId": "itm-CSV-0078",
+    "type": "recounted",
+    "previousQuantity": 3,
+    "countedQuantity": 2,
+    "difference": -1,
+    "unit": "cartons",
+    "note": "Inventaire 12/10/2026"
+  },
+  {
+    "date": "12/10/2026 15:28",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Cones filtrés 20uL."
+  },
+  {
+    "date": "12/10/2026 15:27",
+    "user": "Elina",
+    "action": "Item supprimé",
+    "detail": "Elina a supprimé cones filtrés 20µL de l'inventaire."
+  },
+  {
+    "id": "history-operation-mv5adxnf-2368443830-3419466556",
+    "operationId": "operation-mv5adxnf-2368443830-3419466556",
+    "date": "12/10/2026 15:27",
+    "action": "Comptage / Ajustement",
+    "detail": "Elina · Cones filtrés 200µL · Stock précédent : 3,5 cartons · Stock compté : 2,5 cartons · Écart : -1 cartons · Note : Inventaire 12/10/2026",
+    "user": "Elina",
+    "itemId": "itm-CSV-0077",
+    "type": "recounted",
+    "previousQuantity": 3.5,
+    "countedQuantity": 2.5,
+    "difference": -1,
+    "unit": "cartons",
+    "note": "Inventaire 12/10/2026"
+  },
+  {
+    "date": "12/10/2026 15:25",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Cones filtrés 200µL."
+  },
+  {
+    "date": "12/10/2026 15:24",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Cones filtrés 200µL."
+  },
+  {
+    "id": "history-operation-mv5a8gnz-1052685852-1619562817",
+    "operationId": "operation-mv5a8gnz-1052685852-1619562817",
+    "date": "12/10/2026 15:23",
+    "action": "Comptage / Ajustement",
+    "detail": "Elina · Cones filtrés 1000µL Sarstedt · Stock précédent : 0,5 cartons · Stock compté : 0,75 cartons · Écart : +0,25 cartons · Note : Inventaire 12/10/2026",
+    "user": "Elina",
+    "itemId": "itm-web-1783931436295-kwjv0i",
+    "type": "recounted",
+    "previousQuantity": 0.5,
+    "countedQuantity": 0.75,
+    "difference": 0.25,
+    "unit": "cartons",
+    "note": "Inventaire 12/10/2026"
+  },
+  {
+    "id": "history-operation-mv5a7y48-3307254416-2052143403",
+    "operationId": "operation-mv5a7y48-3307254416-2052143403",
+    "date": "12/10/2026 15:22",
+    "action": "Comptage / Ajustement",
+    "detail": "Elina · Cones filtrés 1000µL Sarstedt · Stock précédent : 0,75 cartons · Stock compté : 0,5 cartons · Écart : -0,25 cartons · Note : Inventaire 12/10/2026",
+    "user": "Elina",
+    "itemId": "itm-web-1783931436295-kwjv0i",
+    "type": "recounted",
+    "previousQuantity": 0.75,
+    "countedQuantity": 0.5,
+    "difference": -0.25,
+    "unit": "cartons",
+    "note": "Inventaire 12/10/2026"
+  },
+  {
+    "id": "history-operation-mv5a6qb2-303592108-3168518824",
+    "operationId": "operation-mv5a6qb2-303592108-3168518824",
+    "date": "12/10/2026 15:21",
+    "action": "Comptage / Ajustement",
+    "detail": "Elina · Cones filtrés 1000µL Sarstedt · Stock précédent : 1,5 cartons · Stock compté : 0,75 cartons · Écart : -0,75 cartons · Note : 11973466",
+    "user": "Elina",
+    "itemId": "itm-web-1783931436295-kwjv0i",
+    "type": "recounted",
+    "previousQuantity": 1.5,
+    "countedQuantity": 0.75,
+    "difference": -0.75,
+    "unit": "cartons",
+    "note": "11973466"
+  },
+  {
+    "date": "12/10/2026 15:21",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Cones filtrés 1000µL Sarstedt."
+  },
+  {
+    "date": "12/10/2026 15:20",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Cones filtrés 1000µL Sarstedt."
+  },
+  {
+    "date": "12/10/2026 15:19",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Cones filtrés 1000µL Thermo."
+  },
+  {
+    "date": "12/10/2026 15:18",
+    "user": "Elina",
+    "action": "Item ajouté",
+    "detail": "Elina a ajouté Microtubes 0.5mL dans Procédé ExAdEx L2."
+  },
+  {
+    "id": "history-operation-mv59xwh9-273032846-452396557",
+    "operationId": "operation-mv59xwh9-273032846-452396557",
+    "date": "12/10/2026 15:14",
+    "action": "Comptage / Ajustement",
+    "detail": "Elina · cônes 10uL filtrés · Stock précédent : 1 cartons · Stock compté : 1,5 cartons · Écart : +0,5 cartons · Note : Inventaire 12/09/2026",
+    "user": "Elina",
+    "itemId": "web-1791810854422",
+    "type": "recounted",
+    "previousQuantity": 1,
+    "countedQuantity": 1.5,
+    "difference": 0.5,
+    "unit": "cartons",
+    "note": "Inventaire 12/09/2026"
+  },
+  {
+    "date": "12/10/2026 15:14",
+    "user": "Elina",
+    "action": "Item ajouté",
+    "detail": "Elina a ajouté cônes 10uL filtrés dans Procédé ExAdEx L2."
+  },
+  {
+    "date": "12/10/2026 15:08",
+    "user": "Elina",
+    "action": "Item ajouté",
+    "detail": "Elina a ajouté qPcr tubes 8 strip dans Biomol."
+  },
+  {
+    "id": "history-operation-mv59jyqg-2596156197-961625230",
+    "operationId": "operation-mv59jyqg-2596156197-961625230",
+    "date": "12/10/2026 15:04",
+    "action": "Comptage / Ajustement",
+    "detail": "Elina · Boîte C.C 100 mm, standard · Stock précédent : 0,767 cartons · Stock compté : 1,567 cartons · Écart : +0,8 cartons · Note : Inventaire 12/09/2026",
+    "user": "Elina",
+    "itemId": "itm-web-1783931436294-6j33l2",
+    "type": "recounted",
+    "previousQuantity": 0.766667,
+    "countedQuantity": 1.566667,
+    "difference": 0.8,
+    "unit": "cartons",
+    "note": "Inventaire 12/09/2026"
+  },
+  {
+    "id": "history-operation-mv59gnth-1166043185-1786816457",
+    "operationId": "operation-mv59gnth-1166043185-1786816457",
+    "date": "12/10/2026 15:01",
+    "action": "Comptage / Ajustement",
+    "detail": "Elina · boite ø 60 · Stock précédent : 0,714 cartons · Stock compté : 1,429 cartons · Écart : +0,714 cartons · Note : Inventaire 12/09/2026",
+    "user": "Elina",
+    "itemId": "itm-web-1783931436294-qxduy0",
+    "type": "recounted",
+    "previousQuantity": 0.714286,
+    "countedQuantity": 1.428571,
+    "difference": 0.714285,
+    "unit": "cartons",
+    "note": "Inventaire 12/09/2026"
+  },
+  {
+    "date": "12/10/2026 14:58",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié boite ø 60."
+  },
+  {
+    "date": "12/10/2026 14:58",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié boite ø 150."
+  },
+  {
+    "id": "history-operation-mv599vmk-3074880079-1677056314",
+    "operationId": "operation-mv599vmk-3074880079-1677056314",
+    "date": "12/10/2026 14:56",
+    "action": "Comptage / Ajustement",
+    "detail": "Elina · boite ø 60 · Stock précédent : 0,893 cartons · Stock compté : 0,714 cartons · Écart : -0,179 cartons · Note : Inventaire 12/09/2026",
+    "user": "Elina",
+    "itemId": "itm-web-1783931436294-qxduy0",
+    "type": "recounted",
+    "previousQuantity": 0.892857,
+    "countedQuantity": 0.714286,
+    "difference": -0.178571,
+    "unit": "cartons",
+    "note": "Inventaire 12/09/2026"
+  },
+  {
+    "id": "history-operation-mv5976dv-1740197054-1806785552",
+    "operationId": "operation-mv5976dv-1740197054-1806785552",
+    "date": "12/10/2026 14:54",
+    "action": "Comptage / Ajustement",
+    "detail": "Elina · Cones non filtrés 200µL · Stock précédent : 5 cartons · Stock compté : 3,6 cartons · Écart : -1,4 cartons · Note : Inventaire 12/09/2026",
+    "user": "Elina",
+    "itemId": "itm-web-1783931436295-osftkk",
+    "type": "recounted",
+    "previousQuantity": 5,
+    "countedQuantity": 3.6,
+    "difference": -1.4,
+    "unit": "cartons",
+    "note": "Inventaire 12/09/2026"
+  },
+  {
+    "date": "12/10/2026 14:53",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Cones non filtrés 200µL."
+  },
+  {
+    "id": "history-operation-mv594ky2-2764555558-1833402828",
+    "operationId": "operation-mv594ky2-2764555558-1833402828",
+    "date": "12/10/2026 14:52",
+    "action": "Comptage / Ajustement",
+    "detail": "Elina · Cones non-filtrés 10µL · Stock précédent : 2 cartons · Stock compté : 0,4 cartons · Écart : -1,6 cartons · Note : Inventaire 12/09/2026",
+    "user": "Elina",
+    "itemId": "itm-CSV-0081",
+    "type": "recounted",
+    "previousQuantity": 2,
+    "countedQuantity": 0.4,
+    "difference": -1.6,
+    "unit": "cartons",
+    "note": "Inventaire 12/09/2026"
+  },
+  {
+    "date": "12/10/2026 14:51",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Cones non-filtrés 10µL."
+  },
+  {
+    "date": "12/10/2026 14:50",
+    "user": "Elina",
+    "action": "Item supprimé",
+    "detail": "Elina a supprimé Filter tip, 10 µl, transparent, Biosphere® plus, 96 piece(s)/box de l'inventaire."
+  },
+  {
+    "id": "history-operation-mv592goy-270819557-1480906531",
+    "operationId": "operation-mv592goy-270819557-1480906531",
+    "date": "12/10/2026 14:50",
+    "action": "Comptage / Ajustement",
+    "detail": "Elina · Cones non-filtrés 1000µL · Stock précédent : 0 cartons · Stock compté : 0,5 cartons · Écart : +0,5 cartons · Note : Inventaire 12/09/2026",
+    "user": "Elina",
+    "itemId": "itm-CSV-0192",
+    "type": "recounted",
+    "previousQuantity": 0,
+    "countedQuantity": 0.5,
+    "difference": 0.5,
+    "unit": "cartons",
+    "note": "Inventaire 12/09/2026"
+  },
+  {
+    "date": "12/10/2026 14:50",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Cones non-filtrés 1000µL."
+  },
+  {
+    "id": "history-operation-mv58ywyu-1003421030-1099599205",
+    "operationId": "operation-mv58ywyu-1003421030-1099599205",
+    "date": "12/10/2026 14:47",
+    "action": "Comptage / Ajustement",
+    "detail": "Elina · Pipette stérile Pasteur 3 ml (a commander de preference) · Stock précédent : 0,5 sacs · Stock compté : 1 sacs · Écart : +0,5 sacs · Note : Inventaire 12/09/2026",
+    "user": "Elina",
+    "itemId": "itm-web-1783931436295-ytshf4",
+    "type": "recounted",
+    "previousQuantity": 0.5,
+    "countedQuantity": 1,
+    "difference": 0.5,
+    "unit": "sacs",
+    "note": "Inventaire 12/09/2026"
+  },
+  {
+    "id": "history-operation-mv58uze9-3051510568-1084991838",
+    "operationId": "operation-mv58uze9-3051510568-1084991838",
+    "date": "12/10/2026 14:44",
+    "action": "Comptage / Ajustement",
+    "detail": "Elina · Boîte C.C 100 mm, standard · Stock précédent : 0,933 cartons · Stock compté : 0,767 cartons · Écart : -0,167 cartons · Note : Inventaire 12/09/2026",
+    "user": "Elina",
+    "itemId": "itm-web-1783931436294-6j33l2",
+    "type": "recounted",
+    "previousQuantity": 0.933333,
+    "countedQuantity": 0.766667,
+    "difference": -0.166666,
+    "unit": "cartons",
+    "note": "Inventaire 12/09/2026"
+  },
+  {
+    "date": "12/10/2026 14:42",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié boite ø 35."
+  },
+  {
+    "id": "history-operation-mv58qis1-980445440-1951094139",
+    "operationId": "operation-mv58qis1-980445440-1951094139",
+    "date": "12/10/2026 14:41",
+    "action": "Comptage / Ajustement",
+    "detail": "Elina · Pipette 5 ml · Stock précédent : 2,3 cartons · Stock compté : 1,8 cartons · Écart : -0,5 cartons · Note : Inventaire 12/09/2026",
+    "user": "Elina",
+    "itemId": "itm-web-1783931436295-7pfrox",
+    "type": "recounted",
+    "previousQuantity": 2.3,
+    "countedQuantity": 1.8,
+    "difference": -0.5,
+    "unit": "cartons",
+    "note": "Inventaire 12/09/2026"
+  },
+  {
+    "id": "history-operation-mv58oznx-834860325-464544206",
+    "operationId": "operation-mv58oznx-834860325-464544206",
+    "date": "12/10/2026 14:39",
+    "action": "Comptage / Ajustement",
+    "detail": "Elina · Pipette 10 ml · Stock précédent : 2,8 cartons · Stock compté : 2,5 cartons · Écart : -0,3 cartons · Note : Inventaire 12/09/2026",
+    "user": "Elina",
+    "itemId": "itm-web-1783931436295-yln0s3",
+    "type": "recounted",
+    "previousQuantity": 2.8,
+    "countedQuantity": 2.5,
+    "difference": -0.3,
+    "unit": "cartons",
+    "note": "Inventaire 12/09/2026"
+  },
+  {
+    "id": "history-operation-mv58k3qg-1462156848-3286015560",
+    "operationId": "operation-mv58k3qg-1462156848-3286015560",
+    "date": "12/10/2026 14:36",
+    "action": "Comptage / Ajustement",
+    "detail": "Elina · Falcon 50 · Stock précédent : 3,667 cartons · Stock compté : 3,583 cartons · Écart : -0,083 cartons · Note : Inventaire 12/09/2026",
+    "user": "Elina",
+    "itemId": "itm-web-1783931436295-cwj79e",
+    "type": "recounted",
+    "previousQuantity": 3.666667,
+    "countedQuantity": 3.583333,
+    "difference": -0.083334,
+    "unit": "cartons",
+    "note": "Inventaire 12/09/2026"
+  },
+  {
+    "date": "12/10/2026 14:35",
+    "user": "Elina",
+    "action": "Localisation ajoutée",
+    "detail": "Elina a ajouté Salle culture L1."
+  },
+  {
+    "id": "history-operation-mv58is1i-64230190-827204059",
+    "operationId": "operation-mv58is1i-64230190-827204059",
+    "date": "12/10/2026 14:35",
+    "action": "Comptage / Ajustement",
+    "detail": "Elina · Falcon 50 · Stock précédent : 1,667 cartons · Stock compté : 3,667 cartons · Écart : +2 cartons · Note : Inventaire 12/09/2026",
+    "user": "Elina",
+    "itemId": "itm-web-1783931436295-cwj79e",
+    "type": "recounted",
+    "previousQuantity": 1.666667,
+    "countedQuantity": 3.666667,
+    "difference": 2,
+    "unit": "cartons",
+    "note": "Inventaire 12/09/2026"
+  },
+  {
+    "id": "history-operation-mv58f78i-1787159412-1993492904",
+    "operationId": "operation-mv58f78i-1787159412-1993492904",
+    "date": "12/10/2026 14:32",
+    "action": "Comptage / Ajustement",
+    "detail": "Elina · Microtube 1,5mL · Stock précédent : 1,4 cartons · Stock compté : 1,3 cartons · Écart : -0,1 cartons · Note : Inventaire 12/09/2026",
+    "user": "Elina",
+    "itemId": "itm-web-1783931436295-wncvj7",
+    "type": "recounted",
+    "previousQuantity": 1.4,
+    "countedQuantity": 1.3,
+    "difference": -0.1,
+    "unit": "cartons",
+    "note": "Inventaire 12/09/2026"
+  },
+  {
+    "date": "12/10/2026 13:41",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Blouse L2."
+  },
+  {
+    "date": "12/10/2026 13:41",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Blouse L2."
+  },
+  {
+    "date": "12/10/2026 13:40",
+    "user": "Elina",
+    "action": "Demande créée",
+    "detail": "Elina a créé une demande pour Primer TBP Fw."
+  },
+  {
+    "date": "12/10/2026 13:33",
+    "user": "Elina",
+    "action": "Item supprimé",
+    "detail": "Elina a supprimé XTT Assay Kit prêt à l'emplois de l'inventaire."
+  },
+  {
+    "date": "12/10/2026 13:33",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié XTT Cell Proliferation Kit II."
+  },
+  {
+    "date": "12/10/2026 13:32",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié XTT Cell Proliferation Kit II."
+  },
+  {
+    "id": "history-operation-mv568opw-2275685234-3956581351",
+    "operationId": "operation-mv568opw-2275685234-3956581351",
+    "date": "12/10/2026 13:31",
+    "action": "Comptage / Ajustement",
+    "detail": "Elina · XTT Cell Proliferation Kit II · Stock précédent : 0 unités · Stock compté : 2 unités · Écart : +2 unités · Note : Compté le 12/10/2026",
+    "user": "Elina",
+    "itemId": "itm-CSV-0123",
+    "type": "recounted",
+    "previousQuantity": 0,
+    "countedQuantity": 2,
+    "difference": 2,
+    "unit": "unités",
+    "note": "Compté le 12/10/2026"
+  }
+]

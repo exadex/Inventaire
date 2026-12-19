@@ -1,0 +1,1196 @@
+[
+  {
+    "id": "history-operation-mvgc5lh8-82891815-3844992163",
+    "operationId": "operation-mvgc5lh8-82891815-3844992163",
+    "date": "20/10/2026 09:02",
+    "action": "Comptage / Ajustement",
+    "detail": "Enora · Plaque 48 puits - Thermo · Stock précédent : 1 unités · Stock compté : 0,92 unités · Écart : -0,08 unités · Note : sortie de stock 20 10 2026",
+    "user": "Enora",
+    "itemId": "web-1787650829308",
+    "type": "recounted",
+    "previousQuantity": 1,
+    "countedQuantity": 0.92,
+    "difference": -0.08,
+    "unit": "unités",
+    "note": "sortie de stock 20 10 2026"
+  },
+  {
+    "date": "19/10/2026 09:25",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié PBS."
+  },
+  {
+    "date": "19/10/2026 09:25",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié PBS."
+  },
+  {
+    "date": "19/10/2026 09:25",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Robinet Blanc 3 voies BD Connecta - Boîte de 100."
+  },
+  {
+    "date": "16/10/2026 16:42",
+    "user": "Elina",
+    "action": "Commande rouverte",
+    "detail": "Elina a renvoyé EGM / EBM vers \"À demander\"."
+  },
+  {
+    "date": "16/10/2026 16:42",
+    "user": "Elina",
+    "action": "Commande effectuée",
+    "detail": "Elina a marqué EGM / EBM comme commandé."
+  },
+  {
+    "date": "16/10/2026 16:08",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Plaque multi puits culture suspension, 24 puits."
+  },
+  {
+    "id": "history-operation-mvb1lb5r-3206697532-3866844212",
+    "operationId": "operation-mvb1lb5r-3206697532-3866844212",
+    "date": "16/10/2026 16:07",
+    "action": "Comptage / Ajustement",
+    "detail": "Elina · Glucose Uptake-Glo™ Assay · Stock précédent : 3 kits · Stock compté : 0,6 kits · Écart : -2,4 kits · Note : Inventaire 16/10/2026",
+    "user": "Elina",
+    "itemId": "itm-web-1783931436295-0te4tf",
+    "type": "recounted",
+    "previousQuantity": 3,
+    "countedQuantity": 0.6,
+    "difference": -2.4,
+    "unit": "kits",
+    "note": "Inventaire 16/10/2026"
+  },
+  {
+    "date": "16/10/2026 16:06",
+    "user": "Elina",
+    "action": "Facture reçue",
+    "detail": "Elina a marqué Glucose Uptake-Glo™ Assay comme facture reçue."
+  },
+  {
+    "date": "16/10/2026 16:06",
+    "action": "Réception de commande",
+    "detail": "Réception de commande : stock 2 → 3 (+1) · Commande ord-1792134891680",
+    "user": "Elina",
+    "itemId": "itm-web-1783931436295-0te4tf",
+    "orderId": "ord-1792134891680",
+    "operationId": "order-receipt-ord-1792134891680-1792159572033-gj506w907x",
+    "before": 2,
+    "quantity": 1,
+    "after": 3
+  },
+  {
+    "date": "16/10/2026 16:05",
+    "user": "Elina",
+    "action": "Commande remise en arrivée",
+    "detail": "Elina a remis Glucose Uptake-Glo™ Assay dans les arrivées."
+  },
+  {
+    "date": "16/10/2026 16:03",
+    "user": "Elina",
+    "action": "Facture reçue",
+    "detail": "Elina a marqué Glucose Uptake-Glo™ Assay comme facture reçue."
+  },
+  {
+    "date": "16/10/2026 16:02",
+    "user": "Elina",
+    "action": "Demande créée",
+    "detail": "Elina a créé une demande pour EGM / EBM."
+  },
+  {
+    "id": "history-operation-mvb0qekn-3626603566-2971598639",
+    "operationId": "operation-mvb0qekn-3626603566-2971598639",
+    "date": "16/10/2026 15:43",
+    "action": "Comptage / Ajustement",
+    "detail": "Elina · Combitips 25mL Stérile · Stock précédent : 5 Carton · Stock compté : 5 Carton · Écart : 0 Carton · Note : Inventaire 16/10/2026",
+    "user": "Elina",
+    "itemId": "web-1792137890432",
+    "type": "recounted",
+    "previousQuantity": 5,
+    "countedQuantity": 5,
+    "difference": 0,
+    "unit": "Carton",
+    "note": "Inventaire 16/10/2026"
+  },
+  {
+    "date": "16/10/2026 15:15",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Flacon pour culture en suspension, 250ml, PS,bch vissant avec filtre blanc, transparent, CELLSTAR."
+  },
+  {
+    "id": "history-operation-mvaxwlmq-1219753740-3487845281",
+    "operationId": "operation-mvaxwlmq-1219753740-3487845281",
+    "date": "16/10/2026 14:24",
+    "action": "Stock mis à jour",
+    "detail": "Elina · preparation_corrected · PBS · Inventaire 16/10/2026",
+    "user": "Elina",
+    "itemId": "web-1792142654343"
+  },
+  {
+    "id": "history-operation-mvatel25-4100268730-2648142555",
+    "operationId": "operation-mvatel25-4100268730-2648142555",
+    "date": "16/10/2026 12:18",
+    "action": "Stock mis à jour",
+    "detail": "Elina · aliquots_prepared · PBS · Inventaire 16/10/2026",
+    "user": "Elina",
+    "itemId": "web-1792142654343"
+  },
+  {
+    "date": "16/10/2026 12:17",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié PBS."
+  },
+  {
+    "date": "16/10/2026 11:48",
+    "user": "Enora",
+    "action": "Item ajouté",
+    "detail": "Enora a ajouté Dexamethasone dans Culture Cell."
+  },
+  {
+    "date": "16/10/2026 11:46",
+    "user": "Enora",
+    "action": "Demande supprimée",
+    "detail": "Enora a supprimé la demande pour BSA free fatty acid - pour collagénase."
+  },
+  {
+    "date": "16/10/2026 11:46",
+    "user": "Enora",
+    "action": "Item modifié",
+    "detail": "Enora a modifié BSA free fatty acid - pour collagénase."
+  },
+  {
+    "date": "16/10/2026 11:45",
+    "user": "Enora",
+    "action": "Demande créée",
+    "detail": "Enora a créé une demande pour BSA free fatty acid - pour collagénase."
+  },
+  {
+    "date": "16/10/2026 11:44",
+    "user": "Enora",
+    "action": "Item modifié",
+    "detail": "Enora a modifié BSA free fatty acid - pour collagénase."
+  },
+  {
+    "date": "16/10/2026 11:43",
+    "user": "Enora",
+    "action": "Item modifié",
+    "detail": "Enora a modifié ACL -eBioscience™ 10X RBC Lysis Buffer (Multi-species) 50 ml."
+  },
+  {
+    "date": "16/10/2026 11:40",
+    "user": "Enora",
+    "action": "Item modifié",
+    "detail": "Enora a modifié EGM SupplementMix 2+ Individuel."
+  },
+  {
+    "date": "16/10/2026 11:39",
+    "user": "Enora",
+    "action": "Item modifié",
+    "detail": "Enora a modifié EGM / EBM."
+  },
+  {
+    "date": "16/10/2026 11:37",
+    "user": "Enora",
+    "action": "Item modifié",
+    "detail": "Enora a modifié EGM SupplementMix 2+ (seul)."
+  },
+  {
+    "date": "16/10/2026 11:37",
+    "user": "Enora",
+    "action": "Item modifié",
+    "detail": "Enora a modifié EGM SupplementMix 2+ (seul)."
+  },
+  {
+    "id": "history-operation-mvaru2i9-2699070651-3288190857",
+    "operationId": "operation-mvaru2i9-2699070651-3288190857",
+    "date": "16/10/2026 11:34",
+    "action": "Comptage / Ajustement",
+    "detail": "Enora · EGM SupplementPack - Tubes individuels · Stock précédent : 6 tubes · Stock compté : 1 tubes · Écart : -5 tubes · Note : Inventaire 16/10",
+    "user": "Enora",
+    "itemId": "itm-web-1783931436295-56643c",
+    "type": "recounted",
+    "previousQuantity": 6,
+    "countedQuantity": 1,
+    "difference": -5,
+    "unit": "tubes",
+    "note": "Inventaire 16/10"
+  },
+  {
+    "date": "16/10/2026 11:34",
+    "user": "Enora",
+    "action": "Item modifié",
+    "detail": "Enora a modifié EGM SupplementPack - Tubes individuels."
+  },
+  {
+    "id": "history-operation-mvarpc95-1744258116-1801143084",
+    "operationId": "operation-mvarpc95-1744258116-1801143084",
+    "date": "16/10/2026 11:30",
+    "action": "Comptage / Ajustement",
+    "detail": "Enora · EGM / EBM · Stock précédent : 0 bouteilles · Stock compté : 3 bouteilles · Écart : +3 bouteilles · Note : Inventaire du 16/10/2026",
+    "user": "Enora",
+    "itemId": "itm-CSV-0018",
+    "type": "recounted",
+    "previousQuantity": 0,
+    "countedQuantity": 3,
+    "difference": 3,
+    "unit": "bouteilles",
+    "note": "Inventaire du 16/10/2026"
+  },
+  {
+    "date": "16/10/2026 11:30",
+    "user": "Enora",
+    "action": "Item modifié",
+    "detail": "Enora a modifié EGM / EBM."
+  },
+  {
+    "id": "history-operation-mvaro69l-2467445717-1772174376",
+    "operationId": "operation-mvaro69l-2467445717-1772174376",
+    "date": "16/10/2026 11:30",
+    "action": "Comptage / Ajustement",
+    "detail": "Enora · EGM / EBM · Stock précédent : 7 bouteilles · Stock compté : 0 bouteilles · Écart : -7 bouteilles · Note : inventaire 16/10/2026",
+    "user": "Enora",
+    "itemId": "itm-CSV-0018",
+    "type": "recounted",
+    "previousQuantity": 7,
+    "countedQuantity": 0,
+    "difference": -7,
+    "unit": "bouteilles",
+    "note": "inventaire 16/10/2026"
+  },
+  {
+    "date": "16/10/2026 11:29",
+    "user": "Enora",
+    "action": "Item modifié",
+    "detail": "Enora a modifié EGM / EBM."
+  },
+  {
+    "date": "16/10/2026 11:27",
+    "user": "Enora",
+    "action": "Item modifié",
+    "detail": "Enora a modifié PBS."
+  },
+  {
+    "date": "16/10/2026 11:27",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé PBS de l'inventaire."
+  },
+  {
+    "date": "16/10/2026 11:26",
+    "user": "Enora",
+    "action": "Item modifié",
+    "detail": "Enora a modifié PBS."
+  },
+  {
+    "date": "16/10/2026 11:26",
+    "user": "Enora",
+    "action": "Item modifié",
+    "detail": "Enora a modifié PBS."
+  },
+  {
+    "date": "16/10/2026 11:24",
+    "user": "Enora",
+    "action": "Item ajouté",
+    "detail": "Enora a ajouté PBS dans Procédé ExAdEx L2."
+  },
+  {
+    "id": "history-operation-mvard0u8-4212348138-1118343214",
+    "operationId": "operation-mvard0u8-4212348138-1118343214",
+    "date": "16/10/2026 11:21",
+    "action": "Comptage / Ajustement",
+    "detail": "Enora · PBS · Stock précédent : 0 poches · Stock compté : 0 poches · Écart : 0 poches · Note : Inventaire",
+    "user": "Enora",
+    "itemId": "itm-web-1783931436295-c9o2wm",
+    "type": "recounted",
+    "previousQuantity": 0,
+    "countedQuantity": 0,
+    "difference": 0,
+    "unit": "poches",
+    "note": "Inventaire"
+  },
+  {
+    "date": "16/10/2026 11:20",
+    "user": "Enora",
+    "action": "Item modifié",
+    "detail": "Enora a modifié PBS."
+  },
+  {
+    "id": "history-operation-mvaraab2-1931933759-3208730069",
+    "operationId": "operation-mvaraab2-1931933759-3208730069",
+    "date": "16/10/2026 11:19",
+    "action": "Comptage / Ajustement",
+    "detail": "Enora · PBS · Stock précédent : 5 bouteilles · Stock compté : 0 bouteilles · Écart : -5 bouteilles · Note : Inventaire du 16/10/2026",
+    "user": "Enora",
+    "itemId": "itm-web-1783931436295-c9o2wm",
+    "type": "recounted",
+    "previousQuantity": 5,
+    "countedQuantity": 0,
+    "difference": -5,
+    "unit": "bouteilles",
+    "note": "Inventaire du 16/10/2026"
+  },
+  {
+    "id": "history-operation-mvar4mje-675450089-3063053986",
+    "operationId": "operation-mvar4mje-675450089-3063053986",
+    "date": "16/10/2026 11:14",
+    "action": "Comptage / Ajustement",
+    "detail": "Enora · DMEM/F12 (1:1) W GLUT-I · Stock précédent : 5 Bouteilles · Stock compté : 4 Bouteilles · Écart : -1 Bouteilles · Note : Inventaire du 16/10/2026",
+    "user": "Enora",
+    "itemId": "itm-web-1783931436294-y4uvlu",
+    "type": "recounted",
+    "previousQuantity": 5,
+    "countedQuantity": 4,
+    "difference": -1,
+    "unit": "Bouteilles",
+    "note": "Inventaire du 16/10/2026"
+  },
+  {
+    "id": "history-operation-mvar4a97-127671663-2707600865",
+    "operationId": "operation-mvar4a97-127671663-2707600865",
+    "date": "16/10/2026 11:14",
+    "action": "Comptage / Ajustement",
+    "detail": "Enora · DMEM/F12 (1:1) W GLUT-I · Stock précédent : 7 Bouteilles · Stock compté : 5 Bouteilles · Écart : -2 Bouteilles · Note : Inventaire du 16/10/2026",
+    "user": "Enora",
+    "itemId": "itm-web-1783931436294-y4uvlu",
+    "type": "recounted",
+    "previousQuantity": 7,
+    "countedQuantity": 5,
+    "difference": -2,
+    "unit": "Bouteilles",
+    "note": "Inventaire du 16/10/2026"
+  },
+  {
+    "date": "16/10/2026 11:14",
+    "user": "Enora",
+    "action": "Item modifié",
+    "detail": "Enora a modifié DMEM/F12 (1:1) W GLUT-I."
+  },
+  {
+    "id": "history-operation-mvar2vps-1354220849-2806729666",
+    "operationId": "operation-mvar2vps-1354220849-2806729666",
+    "date": "16/10/2026 11:13",
+    "action": "Comptage / Ajustement",
+    "detail": "Enora · DMEM, high glucose, GlutaMAX · Stock précédent : 0 bouteilles · Stock compté : 12 bouteilles · Écart : +12 bouteilles · Note : Inventaire du 16/10/2026",
+    "user": "Enora",
+    "itemId": "itm-web-1783931436294-h0uujo",
+    "type": "recounted",
+    "previousQuantity": 0,
+    "countedQuantity": 12,
+    "difference": 12,
+    "unit": "bouteilles",
+    "note": "Inventaire du 16/10/2026"
+  },
+  {
+    "date": "16/10/2026 11:13",
+    "user": "Enora",
+    "action": "Item modifié",
+    "detail": "Enora a modifié DMEM, high glucose, GlutaMAX."
+  },
+  {
+    "id": "history-operation-mvar1s1y-1444547870-1401876134",
+    "operationId": "operation-mvar1s1y-1444547870-1401876134",
+    "date": "16/10/2026 11:12",
+    "action": "Comptage / Ajustement",
+    "detail": "Enora · DMEM, high glucose, GlutaMAX™ Supplement, pyruvate · Stock précédent : 24 bouteilles · Stock compté : 0 bouteilles · Écart : -24 bouteilles · Note : Inventaire du 16/10/2026",
+    "user": "Enora",
+    "itemId": "itm-web-1783931436294-h0uujo",
+    "type": "recounted",
+    "previousQuantity": 24,
+    "countedQuantity": 0,
+    "difference": -24,
+    "unit": "bouteilles",
+    "note": "Inventaire du 16/10/2026"
+  },
+  {
+    "date": "16/10/2026 11:09",
+    "user": "Enora",
+    "action": "Item modifié",
+    "detail": "Enora a modifié DMEM, high glucose, GlutaMAX™ Supplement, pyruvate."
+  },
+  {
+    "date": "16/10/2026 11:06",
+    "user": "Enora",
+    "action": "Item modifié",
+    "detail": "Enora a modifié DMEM/F12 (1:1) W GLUT-I."
+  },
+  {
+    "date": "16/10/2026 11:05",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé DMEM - low glucose de l'inventaire."
+  },
+  {
+    "date": "16/10/2026 11:04",
+    "user": "Enora",
+    "action": "Item modifié",
+    "detail": "Enora a modifié DMEM Low glucose + glutamax."
+  },
+  {
+    "id": "history-operation-mvaqqoxd-2485332219-2448718922",
+    "operationId": "operation-mvaqqoxd-2485332219-2448718922",
+    "date": "16/10/2026 11:04",
+    "action": "Comptage / Ajustement",
+    "detail": "Enora · DMEM Low glucose + glutamax · Stock précédent : 5 Bouteille · Stock compté : 2 Bouteille · Écart : -3 Bouteille · Note : Inventaire du 16/10/2026",
+    "user": "Enora",
+    "itemId": "itm-web-1783931436294-t6s1p3",
+    "type": "recounted",
+    "previousQuantity": 5,
+    "countedQuantity": 2,
+    "difference": -3,
+    "unit": "Bouteille",
+    "note": "Inventaire du 16/10/2026"
+  },
+  {
+    "date": "16/10/2026 11:03",
+    "user": "Enora",
+    "action": "Item modifié",
+    "detail": "Enora a modifié DMEM Low glucose + glutamax."
+  },
+  {
+    "date": "16/10/2026 11:02",
+    "user": "Enora",
+    "action": "Item modifié",
+    "detail": "Enora a modifié DMEM glucose free - Pour glucose uptake."
+  },
+  {
+    "date": "16/10/2026 11:01",
+    "user": "Enora",
+    "action": "Item modifié",
+    "detail": "Enora a modifié RPMI 1640 GlutaMAX - Pour lipolyse."
+  },
+  {
+    "date": "16/10/2026 11:00",
+    "user": "Enora",
+    "action": "Item modifié",
+    "detail": "Enora a modifié DMEM sans glucose - Pour glucose uptake."
+  },
+  {
+    "date": "16/10/2026 10:59",
+    "user": "Enora",
+    "action": "Item modifié",
+    "detail": "Enora a modifié RPMI 1640 GlutaMAX - Pour lipolyse."
+  },
+  {
+    "date": "16/10/2026 10:57",
+    "user": "Enora",
+    "action": "Item ajouté",
+    "detail": "Enora a ajouté Nutrient mixture F-10 Ham dans Procédé ExAdEx L2."
+  },
+  {
+    "date": "16/10/2026 10:55",
+    "user": "Enora",
+    "action": "Item ajouté",
+    "detail": "Enora a ajouté RPMI 1640 dans Procédé ExAdEx L2."
+  },
+  {
+    "date": "16/10/2026 10:53",
+    "user": "Enora",
+    "action": "Item modifié",
+    "detail": "Enora a modifié DMEM - low glucose."
+  },
+  {
+    "date": "16/10/2026 10:52",
+    "user": "Enora",
+    "action": "Item ajouté",
+    "detail": "Enora a ajouté Ham's F-12 dans Procédé ExAdEx L2."
+  },
+  {
+    "date": "16/10/2026 10:40",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé T75 de l'inventaire."
+  },
+  {
+    "date": "16/10/2026 10:40",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé T 25 cm²FLACON DE CULTURE ULA COL u INCLINÉ BOUCHON VENTILÉ STÉRILE. de l'inventaire."
+  },
+  {
+    "date": "16/10/2026 10:38",
+    "user": "Enora",
+    "action": "Item modifié",
+    "detail": "Enora a modifié Plaque 24 puits."
+  },
+  {
+    "date": "16/10/2026 10:37",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé Plaque 48 puits fond plats standart de l'inventaire."
+  },
+  {
+    "date": "16/10/2026 10:36",
+    "user": "Enora",
+    "action": "Item modifié",
+    "detail": "Enora a modifié Plaque 48 puits - Dutscher."
+  },
+  {
+    "date": "16/10/2026 10:35",
+    "user": "Enora",
+    "action": "Item modifié",
+    "detail": "Enora a modifié Plaque 24 puits ULA."
+  },
+  {
+    "date": "16/10/2026 10:34",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé Plaque corning 96 puits ULA de l'inventaire."
+  },
+  {
+    "date": "16/10/2026 10:33",
+    "user": "Enora",
+    "action": "Item modifié",
+    "detail": "Enora a modifié Plaque 6 puits ULA Dutscher."
+  },
+  {
+    "date": "16/10/2026 10:32",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé Plaque 6 puits de l'inventaire."
+  },
+  {
+    "date": "16/10/2026 10:32",
+    "user": "Enora",
+    "action": "Item modifié",
+    "detail": "Enora a modifié Plaque 6 puits - Fond plat."
+  },
+  {
+    "date": "16/10/2026 10:32",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé Plaque 24 puits, Repellent, avec LID, stérile de l'inventaire."
+  },
+  {
+    "date": "16/10/2026 10:31",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé Plaque 6 puits, Repellent, avec LID, stérile de l'inventaire."
+  },
+  {
+    "date": "16/10/2026 10:31",
+    "user": "Enora",
+    "action": "Item modifié",
+    "detail": "Enora a modifié Plaque 6 puits."
+  },
+  {
+    "id": "history-operation-mvapapay-87230788-81299821",
+    "operationId": "operation-mvapapay-87230788-81299821",
+    "date": "16/10/2026 10:23",
+    "action": "Comptage / Ajustement",
+    "detail": "Enora · Tamis 40 · Stock précédent : 1 cartons · Stock compté : 2 cartons · Écart : +1 cartons · Note : Inventaire du 16/10/2026",
+    "user": "Enora",
+    "itemId": "itm-CSV-0059",
+    "type": "recounted",
+    "previousQuantity": 1,
+    "countedQuantity": 2,
+    "difference": 1,
+    "unit": "cartons",
+    "note": "Inventaire du 16/10/2026"
+  },
+  {
+    "id": "history-operation-mvap6ruf-1622293976-4145053128",
+    "operationId": "operation-mvap6ruf-1622293976-4145053128",
+    "date": "16/10/2026 10:20",
+    "action": "Comptage / Ajustement",
+    "detail": "Enora · boite ø 35 · Stock précédent : 1 cartons · Stock compté : 0,6 cartons · Écart : -0,4 cartons · Note : Inventaire du 16/10/2026",
+    "user": "Enora",
+    "itemId": "web-1792138802365",
+    "type": "recounted",
+    "previousQuantity": 1,
+    "countedQuantity": 0.6,
+    "difference": -0.4,
+    "unit": "cartons",
+    "note": "Inventaire du 16/10/2026"
+  },
+  {
+    "date": "16/10/2026 10:20",
+    "user": "Enora",
+    "action": "Item ajouté",
+    "detail": "Enora a ajouté boite ø 35 dans Qualité."
+  },
+  {
+    "date": "16/10/2026 10:16",
+    "user": "Enora",
+    "action": "Item ajouté",
+    "detail": "Enora a ajouté Tamis 100µm dans Procédé ExAdEx L2."
+  },
+  {
+    "id": "history-operation-mvaow6cc-1359869471-3494575512",
+    "operationId": "operation-mvaow6cc-1359869471-3494575512",
+    "date": "16/10/2026 10:12",
+    "action": "Comptage / Ajustement",
+    "detail": "Enora · Tamis 40 · Stock précédent : 2 cartons · Stock compté : 1 cartons · Écart : -1 cartons · Note : Inventaire du 16/10/2026",
+    "user": "Enora",
+    "itemId": "itm-CSV-0059",
+    "type": "recounted",
+    "previousQuantity": 2,
+    "countedQuantity": 1,
+    "difference": -1,
+    "unit": "cartons",
+    "note": "Inventaire du 16/10/2026"
+  },
+  {
+    "date": "16/10/2026 10:10",
+    "user": "Enora",
+    "action": "Item modifié",
+    "detail": "Enora a modifié Tamis 40."
+  },
+  {
+    "date": "16/10/2026 10:09",
+    "user": "Enora",
+    "action": "Item modifié",
+    "detail": "Enora a modifié Combitips 25mL Stérile."
+  },
+  {
+    "id": "history-operation-mvaoqqqo-3041620080-4091333699",
+    "operationId": "operation-mvaoqqqo-3041620080-4091333699",
+    "date": "16/10/2026 10:08",
+    "action": "Comptage / Ajustement",
+    "detail": "Enora · Combitips 25mL Stérile · Stock précédent : 1 Carton · Stock compté : 5 Carton · Écart : +4 Carton · Note : Inventaire du 16/10/2026",
+    "user": "Enora",
+    "itemId": "web-1792137890432",
+    "type": "recounted",
+    "previousQuantity": 1,
+    "countedQuantity": 5,
+    "difference": 4,
+    "unit": "Carton",
+    "note": "Inventaire du 16/10/2026"
+  },
+  {
+    "date": "16/10/2026 10:06",
+    "user": "Enora",
+    "action": "Item ajouté",
+    "detail": "Enora a ajouté Combitips 50mL non stérile dans Procédé ExAdEx L2."
+  },
+  {
+    "date": "16/10/2026 10:06",
+    "user": "Enora",
+    "action": "Item ajouté",
+    "detail": "Enora a ajouté Combitips 1,25mL Non stérile dans Procédé ExAdEx L2."
+  },
+  {
+    "date": "16/10/2026 10:04",
+    "user": "Enora",
+    "action": "Item ajouté",
+    "detail": "Enora a ajouté Combitips 25mL Stérile dans Procédé ExAdEx L2."
+  },
+  {
+    "date": "16/10/2026 09:59",
+    "user": "Enora",
+    "action": "Demande supprimée",
+    "detail": "Enora a supprimé la demande pour Test."
+  },
+  {
+    "date": "16/10/2026 09:58",
+    "user": "Enora",
+    "action": "Commande remise en arrivée",
+    "detail": "Enora a remis Glucose Uptake-Glo™ Assay dans les arrivées."
+  },
+  {
+    "date": "16/10/2026 09:57",
+    "user": "Enora",
+    "action": "Facture reçue",
+    "detail": "Enora a marqué Glucose Uptake-Glo™ Assay comme facture reçue."
+  },
+  {
+    "date": "16/10/2026 09:24",
+    "user": "Enora",
+    "action": "Commande remise en arrivée",
+    "detail": "Enora a remis Glucose Uptake-Glo™ Assay dans les arrivées."
+  },
+  {
+    "date": "16/10/2026 09:19",
+    "user": "Enora",
+    "action": "Facture reçue",
+    "detail": "Enora a marqué Glucose Uptake-Glo™ Assay comme facture reçue."
+  },
+  {
+    "date": "16/10/2026 09:19",
+    "user": "Enora",
+    "action": "Commande rouverte",
+    "detail": "Enora a renvoyé Test vers \"À demander\"."
+  },
+  {
+    "date": "16/10/2026 09:19",
+    "user": "Enora",
+    "action": "Réception annulée",
+    "detail": "Enora a renvoyé Test vers \"Commandé\"."
+  },
+  {
+    "date": "16/10/2026 09:18",
+    "user": "Enora",
+    "action": "Commande remise en arrivée",
+    "detail": "Enora a remis Test dans les arrivées."
+  },
+  {
+    "date": "16/10/2026 09:15",
+    "user": "Enora",
+    "action": "Commande reçue",
+    "detail": "Enora a marqué Glucose Uptake-Glo™ Assay comme arrivé."
+  },
+  {
+    "date": "16/10/2026 09:14",
+    "user": "Enora",
+    "action": "Commande effectuée",
+    "detail": "Enora a marqué Glucose Uptake-Glo™ Assay comme commandé."
+  },
+  {
+    "date": "16/10/2026 09:14",
+    "user": "Enora",
+    "action": "Demande créée",
+    "detail": "Enora a créé une demande pour Glucose Uptake-Glo™ Assay."
+  },
+  {
+    "date": "16/10/2026 09:14",
+    "user": "Enora",
+    "action": "Facture reçue",
+    "detail": "Enora a marqué Test comme facture reçue."
+  },
+  {
+    "date": "16/10/2026 09:13",
+    "user": "Enora",
+    "action": "Commande reçue",
+    "detail": "Enora a marqué Test comme arrivé."
+  },
+  {
+    "date": "16/10/2026 09:13",
+    "user": "Enora",
+    "action": "Commande effectuée",
+    "detail": "Enora a marqué Test comme commandé."
+  },
+  {
+    "date": "16/10/2026 09:13",
+    "user": "Enora",
+    "action": "Demande créée",
+    "detail": "Enora a créé une demande pour Test."
+  },
+  {
+    "date": "15/10/2026 16:24",
+    "user": "Enora",
+    "action": "Item modifié",
+    "detail": "Enora a modifié Endothelial Cell Growth Medium 2."
+  },
+  {
+    "date": "15/10/2026 11:58",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Picro Sirius Red Stain Kit."
+  },
+  {
+    "id": "history-operation-mv9d7rky-3918279385-3225025879",
+    "operationId": "operation-mv9d7rky-3918279385-3225025879",
+    "date": "15/10/2026 11:57",
+    "action": "Comptage / Ajustement",
+    "detail": "Elina · Picro Sirius Red Stain Kit · Stock précédent : 0 bouteilles · Stock compté : 0,4 bouteilles · Écart : +0,4 bouteilles · Note : Inventaire 15/10/2026 - Volumes approximatif",
+    "user": "Elina",
+    "itemId": "itm-web-1783931436295-9q0nut",
+    "type": "recounted",
+    "previousQuantity": 0,
+    "countedQuantity": 0.4,
+    "difference": 0.4,
+    "unit": "bouteilles",
+    "note": "Inventaire 15/10/2026 - Volumes approximatif"
+  },
+  {
+    "date": "15/10/2026 11:56",
+    "user": "Elina",
+    "action": "Item modifié",
+    "detail": "Elina a modifié Picro Sirius Red Stain Kit."
+  },
+  {
+    "date": "15/10/2026 11:56",
+    "user": "Elina",
+    "action": "Localisation ajoutée",
+    "detail": "Elina a ajouté Placards."
+  },
+  {
+    "date": "15/10/2026 11:53",
+    "user": "Enora",
+    "action": "Item modifié",
+    "detail": "Enora a modifié Picro Sirius Red Stain Kit."
+  },
+  {
+    "date": "15/10/2026 10:39",
+    "user": "Enora",
+    "action": "Item modifié",
+    "detail": "Enora a modifié Picro Sirius Red Stain Kit."
+  },
+  {
+    "date": "15/10/2026 10:39",
+    "user": "Enora",
+    "action": "Item modifié",
+    "detail": "Enora a modifié Picro Sirius Red Stain Kit."
+  },
+  {
+    "date": "15/10/2026 10:36",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé Solution Acide acétique (kit Picro) de l'inventaire."
+  },
+  {
+    "date": "15/10/2026 10:35",
+    "user": "Enora",
+    "action": "Item modifié",
+    "detail": "Enora a modifié NAC (N-Acetyl-L-Cysteine)."
+  },
+  {
+    "date": "15/10/2026 10:33",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé Glut 4 de l'inventaire."
+  },
+  {
+    "date": "15/10/2026 10:33",
+    "user": "Enora",
+    "action": "Item modifié",
+    "detail": "Enora a modifié Solution Acide acétique (kit Picro)."
+  },
+  {
+    "date": "15/10/2026 10:33",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé IFN2A humain de chez Sigma Aldrich de l'inventaire."
+  },
+  {
+    "date": "15/10/2026 10:32",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé bacterio diam 90 mm avec ou sans ergot sterile de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 12:02",
+    "user": "Elina",
+    "action": "Item supprimé",
+    "detail": "Elina a supprimé M-MLV RT (5) de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 11:47",
+    "user": "Elina",
+    "action": "Item supprimé",
+    "detail": "Elina a supprimé eagle medium sans glu de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 11:46",
+    "user": "Elina",
+    "action": "Item supprimé",
+    "detail": "Elina a supprimé capillaire /tube hematocrite 1,5 mm dia/ 75 mm long de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 11:46",
+    "user": "Elina",
+    "action": "Item supprimé",
+    "detail": "Elina a supprimé Grace Bio-Labs FastWells 9 mm diam. x 1.0 mm depth de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 11:46",
+    "user": "Elina",
+    "action": "Item supprimé",
+    "detail": "Elina a supprimé Grace Bio-Labs FastWells reagent barriers de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 11:45",
+    "user": "Elina",
+    "action": "Item supprimé",
+    "detail": "Elina a supprimé oct componoun tissue de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 11:44",
+    "user": "Elina",
+    "action": "Item supprimé",
+    "detail": "Elina a supprimé Guava instrument cleaning Fluid ( ICF) de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 11:43",
+    "user": "Elina",
+    "action": "Item supprimé",
+    "detail": "Elina a supprimé pile LR42 de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 11:43",
+    "user": "Elina",
+    "action": "Item supprimé",
+    "detail": "Elina a supprimé Pile multicanaux de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 11:41",
+    "user": "Elina",
+    "action": "Item supprimé",
+    "detail": "Elina a supprimé pile plate de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 11:40",
+    "user": "Elina",
+    "action": "Item supprimé",
+    "detail": "Elina a supprimé Pince à bouts plats, arrondis, acier inoxydable de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 11:40",
+    "user": "Elina",
+    "action": "Item supprimé",
+    "detail": "Elina a supprimé pochette carton de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 11:40",
+    "user": "Elina",
+    "action": "Item supprimé",
+    "detail": "Elina a supprimé Portoir multifonctions tubes de culture de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 11:39",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé Marqueur noir ultra fin de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 11:38",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé Portoir Unirack PCR double face coloris bleu de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 11:33",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé Minuteur 3 canaux de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 11:24",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé Cryoboîte blanche en carton ClearLine® - capacité : 100 cryotubes - recouverte d'un film étanche de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 11:23",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé Boîte en ABS pour lame de microscopie - capacité 12 lames de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 11:22",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé Economical box for 25 microscope slides (Blue) de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 11:22",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé Economical box for 100 microscope slides (White) de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 09:47",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé CCT 031374 hydrobromide de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 09:47",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé TB Green qPCR Premix Ex Taq II (Tli RNaseH Plus) (5 x 5 ml) de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 09:46",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé PBS poche cytiva Sangamo (a aliquoter en stérile dans bouteilles 250mL attention P/S) de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 09:46",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé 3 voies seuls, rotation 360° (boite de 100) de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 09:45",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé ETOH de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 09:44",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé Smart ladder de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 09:43",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé Blouse jetable X30 IC 270B WS Labcoat LG (Sterile­only, Double bag) de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 09:43",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé CELLDISC, 4 LAYER, 1000 CM², PS, CLEAR, TC, STANDARD SCREW CAP RED, STERILE de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 09:42",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé Masque médical OP-AIR à élastiques Type II bleu de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 09:42",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé Pour milieu + PBS ? Chercher REF de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 09:41",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé Amphotericin B solution de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 09:41",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé Blouse jetable ENDO protectlab taille XL de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 09:40",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé Sodium Acetate Solution de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 09:39",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé MEM Non-essential Amino Acid Solution (100×) de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 09:39",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé MEM Non-Essential Amino Acids Solution (100X) de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 09:35",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé Rosiglithazone (BRL 49653) de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 09:34",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé F10HAM de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 09:32",
+    "user": "Enora",
+    "action": "Item modifié",
+    "detail": "Enora a modifié Acide ascorbique."
+  },
+  {
+    "date": "14/10/2026 09:30",
+    "user": "Enora",
+    "action": "Item modifié",
+    "detail": "Enora a modifié Acide ascorbique."
+  },
+  {
+    "date": "14/10/2026 09:28",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé Amphotéricine B, MP Biomedicals de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 09:28",
+    "user": "Enora",
+    "action": "Item ajouté",
+    "detail": "Enora a ajouté Heparin dans Procédé ExAdEx L2."
+  },
+  {
+    "date": "14/10/2026 09:24",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé Heparine de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 09:24",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé Portoir pour tubes coniques 50 ml SPL - 132,7 x 249,7 x 48,1 mm de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 09:23",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé Flacon de culture avec capuchon à filtre 25 cm² de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 09:23",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé Supplément GlutaMAX™ de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 09:22",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé Membranes rouges microscopie petites (2mm diameter) de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 09:21",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé Membranes rouges microscopie moyennes (4,5mm diameter) de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 09:21",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé Lames microscopie de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 09:20",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé Portoir pour tubes coniques 15 ml SPL - 104,1 x 127,9 , 48,1 mm de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 09:20",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé Apo -Transferrine humain de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 09:19",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé HUMAN DPP4 QPCR PRIMER PAIRS de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 09:19",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé CL 316,243 hydrate de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 09:19",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé Smart ladder SF de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 09:12",
+    "user": "Enora",
+    "action": "Item supprimé",
+    "detail": "Enora a supprimé test de l'inventaire."
+  },
+  {
+    "date": "14/10/2026 09:12",
+    "user": "Enora",
+    "action": "Item ajouté",
+    "detail": "Enora a ajouté test dans Procédé ExAdEx L2."
+  }
+]
